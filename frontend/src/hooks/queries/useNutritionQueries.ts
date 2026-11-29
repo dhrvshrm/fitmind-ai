@@ -1,3 +1,4 @@
+import type { RecipeRequest } from '../../types/recipe';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { QUERY_KEYS } from '../../constants/queryKeys';
 import { nutritionService } from '../../services/nutritionService';
@@ -146,5 +147,16 @@ export function useLogWater() {
       queryClient.setQueryData<NutritionSummary>(QUERY_KEYS.nutrition.today, (prev) =>
         prev ? { ...prev, water_ml: waterMl } : prev,
       ),
+  });
+}
+
+/** The simplest recipe for a dish and portion; fetched once the dialog opens (cached after). */
+export function useRecipe(request: RecipeRequest | null) {
+  return useQuery({
+    queryKey: QUERY_KEYS.nutrition.recipe(request?.dish ?? '', request?.grams ?? null),
+    queryFn: () => nutritionService.recipe(request as RecipeRequest),
+    enabled: request !== null,
+    staleTime: Infinity,
+    retry: false,
   });
 }

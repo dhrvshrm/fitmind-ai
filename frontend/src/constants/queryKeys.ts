@@ -29,6 +29,8 @@ export const QUERY_KEYS = {
     recoveryTrend: ['dashboard', 'recovery-trend'] as const,
   },
   nutrition: {
+    // Kept outside 'nutrition' so logging a meal doesn't refetch (and re-ask the AI for) recipes.
+    recipe: (dish: string, grams: number | null) => ['recipe', dish, grams] as const,
     all: ['nutrition'] as const,
     today: ['nutrition', 'today'] as const,
     recent: ['nutrition', 'recent'] as const,

@@ -1,3 +1,4 @@
+import type { Recipe, RecipeRequest } from '../types/recipe';
 import { apiClient } from '../lib/apiClient';
 import { NUTRITION_ENDPOINTS } from '../constants/api';
 import type { ApiEnvelope } from '../types/auth';
@@ -83,6 +84,11 @@ export const nutritionService = {
   },
 
   /** Estimates nutrition for a meal described in words. Saves nothing. */
+  async recipe(request: RecipeRequest): Promise<Recipe> {
+    const { data } = await apiClient.post<ApiEnvelope<Recipe>>(NUTRITION_ENDPOINTS.RECIPE, request);
+    return data.data;
+  },
+
   async estimate(text: string): Promise<MealEstimate> {
     const { data } = await apiClient.post<ApiEnvelope<MealEstimate>>(
       NUTRITION_ENDPOINTS.ESTIMATE,

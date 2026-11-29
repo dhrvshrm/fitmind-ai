@@ -70,6 +70,16 @@ class MealUpdateRequest(BaseModel):
     items: Optional[List[MealItem]] = Field(None, max_length=20)
 
 
+class RecipeRequest(BaseModel):
+    """How to cook a dish: its name, and the portion (grams) when known."""
+
+    dish: str = Field(..., min_length=2, max_length=120)
+    grams: Optional[float] = Field(None, gt=0, le=2000)
+    food_id: Optional[str] = Field(None, max_length=80)
+    # The oil or ghee the plan counts for this dish, so the recipe uses the same.
+    oil_tsp: Optional[float] = Field(None, ge=0, le=8)
+
+
 class EstimateRequest(BaseModel):
     """Free-text meal description, e.g. "2 aloo parathas with curd"."""
 

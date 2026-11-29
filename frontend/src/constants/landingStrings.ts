@@ -175,10 +175,6 @@ export const LANDING_STRINGS = {
     soon: 'Soon',
     items: [
       {
-        title: 'Recipes on request',
-        body: 'Ask how to cook anything, from dal to a protein mug cake, scaled to your portion with little oil.',
-      },
-      {
         title: 'Vitamins and minerals',
         body: 'Iron, calcium, B12 and vitamin D for every food you log, against your own daily targets.',
       },
@@ -318,6 +314,10 @@ export const LANDING_STRINGS = {
       {
         q: 'Will my plan suit where I live and the season?',
         a: 'If you want it to. Switch on seasonal eating and add your city or state, and the plan picks fruits and vegetables in season there. Left off, plans use everyday foods found almost anywhere. In a Kashmir winter that means haak, nadru, shalgam and gajar, not bhindi or lauki; a Delhi summer brings lauki, torai and mango. Dal, rice, roti, potato, onion and tomato stay on all year. Each season also gets simple habits, like more water and chaach in summer and warm dals and soups in winter. If you follow taseer (thanda and garam foods), switch it on and winter plans skip cooling foods like cucumber and chaas.',
+      },
+      {
+        q: 'I do not really know how to cook. Can it help?',
+        a: 'Yes. Tap the book icon next to any dish in your meal plan, or ask for anything you like, and you get the simplest way to cook exactly your portion: amounts in grams and katori, a few short steps, and how much oil. It stays within your diet and allergies, and for dishes in our food data the amounts match what your plan counts.',
       },
       {
         q: 'Can I have a cheat meal?',

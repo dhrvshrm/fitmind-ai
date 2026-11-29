@@ -70,6 +70,7 @@ export const NUTRITION_ENDPOINTS = {
   HISTORY: "/nutrition/history",
   WATER: "/nutrition/water",
   ESTIMATE: "/nutrition/estimate",
+  RECIPE: "/nutrition/recipe",
   TRANSCRIBE: "/nutrition/transcribe",
   MEALS_BATCH: "/nutrition/meals/batch",
   FOOD_SEARCH: "/nutrition/foods/search",

@@ -4,6 +4,7 @@ from app.api.v1.endpoints.auth import get_current_user
 from app.models.user import User
 from app.schemas.general import SuccessResponse
 from app.schemas.nutrition import (
+    RecipeRequest,
     EstimateRequest,
     MealBatchRequest,
     MealLogRequest,
@@ -57,6 +58,22 @@ async def estimate_meal(
     """
     estimate = await nutrition_service.estimate_meal(current_user.id, payload.text)
     return {"success": True, "message": "Meal estimated", "data": estimate}
+
+
+@router.post("/recipe", response_model=SuccessResponse)
+async def get_recipe(payload: RecipeRequest, current_user: User = Depends(get_current_user)) -> dict:
+    """The simplest way to cook a portion of a dish, within the user's diet and allergies.
+
+    Information only: it never changes what is logged or planned.
+    """
+    from app.nutrition.recipes import RecipeError
+
+    try:
+        data = await nutrition_service.recipe(current_user.id, payload.dish, payload.grams, payload.food_id,
+                                              payload.oil_tsp)
+    except RecipeError as exc:
+        raise HTTPException(status_code=status.HTTP_503_SERVICE_UNAVAILABLE, detail=str(exc)) from exc
+    return {"success": True, "message": "Recipe", "data": data}
 
 
 @router.post("/transcribe", response_model=SuccessResponse)

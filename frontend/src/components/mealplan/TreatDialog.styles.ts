@@ -43,6 +43,8 @@ export const treatDialogStyles = {
   },
   actions: {
     display: 'flex',
-    justifyContent: 'flex-end',
+    justifyContent: 'space-between',
+    gap: 1,
+    flexWrap: 'wrap',
   },
 };

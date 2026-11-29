@@ -42,6 +42,7 @@ import { DayRoutine } from "./DayRoutine";
 import { PlanMealCard } from "./PlanMealCard";
 import { TodaySoFar } from "./TodaySoFar";
 import { TreatCard } from "./TreatCard";
+import { AskRecipeCard } from "./AskRecipeCard";
 import { SeasonCard } from "./SeasonCard";
 import { SEASON_STRINGS } from "../../constants/seasonStrings";
 import { MessModeCard } from "../mess/MessModeCard";
@@ -246,6 +247,7 @@ export function MealPlanPage() {
           <PlanNotes plan={plan} />
           <SeasonCard />
           <TreatCard />
+          <AskRecipeCard />
           <MessModeCard />
           <FastingModesCard />
           <DayRoutine

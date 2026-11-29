@@ -479,3 +479,35 @@ async def list_user_foods(user_id: str) -> List[Dict[str, Any]]:
 async def delete_user_food(user_id: str, food_id: str) -> None:
     if not await UserFood.delete(user_id, food_id):
         raise NutritionServiceError("Food not found")
+
+
+def diet_text(prefs: Optional[Dict[str, Any]]) -> str:
+    """Diet type, allergies, intolerances and exclusions in words, for a recipe prompt."""
+    from app.nutrition.meal_planner import DIET_LABELS
+
+    prefs = prefs or {}
+    parts = []
+    if DIET_LABELS.get(prefs.get("diet_type") or ""):
+        parts.append(DIET_LABELS[prefs["diet_type"]])
+    if prefs.get("eats_eggs") is False:
+        parts.append("no eggs")
+    if prefs.get("eats_dairy") is False:
+        parts.append("no dairy")
+    for label, key in (("allergic to", "allergies"), ("intolerant to", "intolerances"), ("avoids", "excluded")):
+        if prefs.get(key):
+            parts.append(f"{label} {', '.join(prefs[key])}")
+    return "; ".join(parts)
+
+
+async def recipe(user_id: str, dish: str, grams: Optional[float] = None,
+                 food_id: Optional[str] = None, oil_tsp: Optional[float] = None) -> Dict[str, Any]:
+    """The simplest recipe for a portion of a dish, within the user's diet and allergies.
+
+    Raises:
+        RecipeError: when no recipe can be produced right now.
+    """
+    from app.nutrition import recipes
+
+    user = await User.get_by_id(user_id)
+    diet = diet_text(user.food_preferences if user else None)
+    return await recipes.recipe_for(user_id, dish.strip(), grams, food_id, diet, oil_tsp)

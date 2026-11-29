@@ -1,4 +1,7 @@
 import { useState } from "react";
+import { RECIPE_STRINGS } from "../../constants/recipeStrings";
+import type { RecipeRequest } from "../../types/recipe";
+import { RecipeDialog } from "./RecipeDialog";
 import {
   Box,
   Button,
@@ -18,6 +21,7 @@ import {
   RamenDiningRounded,
   ShoppingBasketRounded,
   RestaurantRounded,
+  MenuBookRounded,
   SwapHorizRounded,
   TuneRounded,
 } from "@mui/icons-material";
@@ -65,6 +69,7 @@ export function PlanMealCard({
   today,
 }: PlanMealCardProps) {
   const [swapTarget, setSwapTarget] = useState<SwapTarget | null>(null);
+  const [recipe, setRecipe] = useState<RecipeRequest | null>(null);
   const regenerate = useRegeneratePlanMeal();
   const logMeal = useLogPlanMeal();
   const busy = locked || regenerate.isPending || logMeal.isPending;
@@ -262,6 +267,25 @@ export function PlanMealCard({
                 }
               />
             )}
+            {/* Only dishes that are cooked (they assume some oil or ghee); fruit or curd needs no recipe. */}
+            {item.source !== "supplement" && (item.cooking_fat?.length ?? 0) > 0 && (
+              <Tooltip title={RECIPE_STRINGS.howToCook(item.name)}>
+                <IconButton
+                  size="small"
+                  aria-label={RECIPE_STRINGS.howToCook(item.name)}
+                  onClick={() =>
+                    setRecipe({
+                      dish: item.name,
+                      grams: item.grams,
+                      food_id: item.food_id,
+                      oil_tsp: (item.cooking_fat ?? []).reduce((sum, fat) => sum + fat.tsp, 0),
+                    })
+                  }
+                >
+                  <MenuBookRounded fontSize="small" />
+                </IconButton>
+              </Tooltip>
+            )}
             {!done && item.source !== "supplement" && (
               <Tooltip title={S.swapAria(item.name)}>
                 <span>
@@ -388,6 +412,7 @@ export function PlanMealCard({
           onClose={() => setSwapTarget(null)}
         />
       )}
+      {recipe && <RecipeDialog request={recipe} onClose={() => setRecipe(null)} />}
     </Card>
   );
 }

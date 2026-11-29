@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import {
   Alert,
   Box,
@@ -13,7 +14,7 @@ import {
   useMediaQuery,
   useTheme,
 } from '@mui/material';
-import { CheckRounded } from '@mui/icons-material';
+import { CheckRounded, MenuBookRounded } from '@mui/icons-material';
 import toast from 'react-hot-toast';
 import { TREAT_STRINGS } from '../../constants/treatStrings';
 import { useLogTreat, useTreats } from '../../hooks/queries/useDietPlanQueries';
@@ -21,6 +22,9 @@ import { queryErrorMessage } from '../../hooks/queries/queryHelpers';
 import { resolveApiError } from '../../lib/apiClient';
 import type { Craving, TreatOption } from '../../types/treat';
 import { ErrorState } from '../ui/ErrorState';
+import { RECIPE_STRINGS } from '../../constants/recipeStrings';
+import type { RecipeRequest } from '../../types/recipe';
+import { RecipeDialog } from './RecipeDialog';
 import { treatDialogStyles as styles } from './TreatDialog.styles';
 
 const S = TREAT_STRINGS.dialog;
@@ -35,9 +39,10 @@ type TreatOptionCardProps = {
   busy: boolean;
   logging: boolean;
   onLog: () => void;
+  onRecipe: () => void;
 };
 
-function TreatOptionCard({ option, busy, logging, onLog }: TreatOptionCardProps) {
+function TreatOptionCard({ option, busy, logging, onLog, onRecipe }: TreatOptionCardProps) {
   return (
     <Box sx={styles.option}>
       <Box sx={styles.header}>
@@ -68,6 +73,14 @@ function TreatOptionCard({ option, busy, logging, onLog }: TreatOptionCardProps)
       </Box>
       <Box sx={styles.actions}>
         <Button
+          size="small"
+          color="inherit"
+          startIcon={<MenuBookRounded />}
+          onClick={onRecipe}
+        >
+          {RECIPE_STRINGS.howToMake}
+        </Button>
+        <Button
           variant="contained"
           size="small"
           onClick={onLog}
@@ -89,6 +102,7 @@ export function TreatDialog({ craving, onClose }: TreatDialogProps) {
   const log = useLogTreat();
   const data = treats.data;
   const error = queryErrorMessage(treats.error, S.loadError);
+  const [recipe, setRecipe] = useState<RecipeRequest | null>(null);
 
   async function handleLog(option: TreatOption) {
     try {
@@ -137,12 +151,16 @@ export function TreatDialog({ craving, onClose }: TreatDialogProps) {
             busy={log.isPending}
             logging={log.isPending && log.variables === option.id}
             onLog={() => handleLog(option)}
+            onRecipe={() =>
+              setRecipe({ dish: option.name, grams: option.items.reduce((sum, item) => sum + item.grams, 0) })
+            }
           />
         ))}
       </DialogContent>
       <DialogActions>
         <Button onClick={onClose}>{S.close}</Button>
       </DialogActions>
+      {recipe && <RecipeDialog request={recipe} onClose={() => setRecipe(null)} />}
     </Dialog>
   );
 }
