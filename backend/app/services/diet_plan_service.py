@@ -224,7 +224,8 @@ def _mess_day(ctx: _Context, slots: List[dict], targets: Dict[str, int], variant
     mess.use_whole_shelf(meals, ctx.shelf, ctx.foods, targets)
     meal_planner.fit_portions(meals, targets, ctx.foods)
     extra = {**meal_planner.bedtime_slot(ctx.user.lifestyle), "source": "shelf"}
-    meal_planner.boost_protein(meals, targets, ctx.shelf, ctx.foods, extra_slot=extra)
+    # A small shelf has few protein foods, so one may come twice (chana at two snacks).
+    meal_planner.boost_protein(meals, targets, ctx.shelf, ctx.foods, extra_slot=extra, same_food_per_day=2)
     meal_planner.trim_fat(meals, targets, ctx.shelf, ctx.foods)
     # A fat swap can take a shelf food out of the day: put any back.
     mess.use_whole_shelf(meals, ctx.shelf, ctx.foods, targets)

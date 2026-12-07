@@ -1,5 +1,5 @@
 """PG and hostel mess mode: mess meals plus no-cook shelf foods."""
-from app.nutrition import food_db, mess
+from app.nutrition import food_db, meal_planner, mess
 from tests.conftest import ONBOARDING, register_and_login
 
 API = "/api/v1"
@@ -187,16 +187,23 @@ def test_only_dal_rice_and_roti_are_refilled_at_the_mess(client, ai_providers):
                 assert item["quantity"] <= plates[item["food_id"]], item["name"]
 
 
-def test_every_food_on_the_shelf_is_used_somewhere(client, ai_providers):
+def test_shelf_foods_are_used_without_crowding_a_meal(client, ai_providers):
     shelf = ["butter", "peanut_butter", "brown_bread", "banana", "dates", "roasted_chana", "peanuts", "milk", "coffee"]
     headers, _ = _student(client, "everything@example.com", shelf=shelf)
     plan = _plan(client, headers)
     used = {i["food_id"] for m in plan["meals"] for i in m["items"]}
-    assert {mess.SHELF[k].food_id for k in shelf} <= used
+    # Shelf foods fill the room there is, but no meal is shaved into spoonfuls of everything,
+    # and a snack has one drink or dairy form (no sattu beside milk).
+    assert len({mess.SHELF[k].food_id for k in shelf} & used) >= 4
+    for meal in plan["meals"]:
+        if meal.get("source") == "shelf":
+            assert len(meal["items"]) <= meal_planner.max_items(meal), meal["id"]
+            dairy = [i for i in meal["items"] if "dairy" in meal_planner.food_kinds(food_db.get_food(i["food_id"]))]
+            assert len(dairy) <= 1, meal["id"]
     # Coffee before training, not a second hot drink with the mess's tea; none late in the day.
     coffee = mess.SHELF["coffee"].food_id
     coffee_meals = [m["id"] for m in plan["meals"] for i in m["items"] if i["food_id"] == coffee]
-    assert coffee_meals and set(coffee_meals) <= {"pre_workout", "mid_morning", "breakfast"}
+    assert set(coffee_meals) <= {"pre_workout", "mid_morning", "breakfast"}
     # One katori of the side dish, whatever it turns out to be.
     for meal in plan["meals"]:
         for item in meal["items"]:

@@ -482,7 +482,7 @@ def build_prompt(
         "Rules:",
         "- Use ONLY foods from the list below, by their exact id.",
         "- Build normal meals: lunch and dinner are a grain (roti, rice, millet) with dal or a curry "
-        "and a sabzi, salad or curd. Breakfast is one main dish with an optional drink or fruit. "
+        "or a sabzi. Breakfast is one main dish with an optional drink or fruit. "
         "Snacks are small: fruit, sprouts, chana, curd, buttermilk, nuts, an egg.",
         "- Reaching the protein target matters most after calories. Every meal and snack has a good "
         "protein source (dal, chana, rajma, sprouts, paneer, curd, tofu, soya, egg, chicken, fish), "
@@ -493,7 +493,10 @@ def build_prompt(
         "- No tea or coffee with dinner or later in the evening; caffeine then hurts sleep.",
         "- servings is how many of the listed serving unit (2 for two roti, 1.5 for one and a half "
         "bowls). Aim near each meal's calories; portions are fine-tuned afterwards.",
-        "- 2 to 4 foods per main meal, 1 or 2 per snack. Don't repeat a dish in the day.",
+        "- Easy for one person cooking at home: at most 3 foods per main meal, 1 or 2 per snack, and "
+        "one dairy item per meal (milk, curd, raita, lassi or chaas, not two of them). Cook once, eat "
+        "twice: dinner uses the same dal or sabzi as lunch. Otherwise don't repeat a dish in the day.",
+        "- Everyday, affordable foods; no tofu or hung curd unless little else gives protein.",
         "",
         "Foods (id | name | serving | per serving):",
         *[_serving_line(f) for f in pool],
@@ -693,6 +696,12 @@ def fit_portions(
                 # A mess serves a fixed katori of sabzi or curd: only refills grow.
                 high = min(high, item.get("max_quantity", high))
                 low = max(low, item.get("min_quantity", low))
+                # Lunch and dinner keep at least a full katori of their dal or curry.
+                # and two roti.
+                if meal["id"] in MAIN_SLOT_IDS and food_role(food) == "protein" and _step(food) < 1:
+                    low = max(low, min(1.0, item["quantity"]))
+                if meal["id"] in MAIN_SLOT_IDS and food.id in PLAIN_GRAIN_IDS and _step(food) == 1:
+                    low = max(low, min(2.0, high))
                 for delta in (_step(food), -_step(food)):
                     if low <= item["quantity"] + delta <= high:
                         steps.append(
@@ -740,16 +749,26 @@ LEAN_PROTEIN_SHARE = (
 )
 MIN_SERVING_PROTEIN = 6.0  # grams in one serving, so an addition is worth it
 MAX_PROTEIN_ADDS = 6
-MAX_SAME_FOOD_PER_DAY = 2
-# Three glasses of milk across a day (breakfast, evening, bed) is ordinary, and
-# tofu is the vegan staple that has to carry most of the protein.
-SAME_FOOD_LIMIT_BY_WORD = {"milk": 3, "tofu": 3}
+MAX_SAME_FOOD_PER_DAY = 1
+# Milk twice a day (breakfast, bed) is ordinary, and tofu is the vegan staple
+# that has to carry most of the protein. Anything else isn't added twice
+# (no roasted chana at both snacks).
+SAME_FOOD_LIMIT_BY_WORD = {"milk": 2, "tofu": 3}
+# Costly or extra prep for someone cooking for themselves: added only when
+# nothing everyday (curd, eggs, chana, paneer, soya) fits.
+COSTLY_WORDS = frozenset({"tofu", "hung"})
 
 
-def _day_limit(food: Food) -> int:
+def _day_limit(food: Food, base: int = MAX_SAME_FOOD_PER_DAY) -> int:
     found = food_tokens(food)
-    return max([MAX_SAME_FOOD_PER_DAY] + [n for word, n in SAME_FOOD_LIMIT_BY_WORD.items() if word in found])
-MAX_MEAL_ITEMS = 5
+    return max([base] + [n for word, n in SAME_FOOD_LIMIT_BY_WORD.items() if word in found])
+# Three things a meal at most (roti, dal, sabzi): fewer dishes, real portions.
+MAX_MEAL_ITEMS = 3
+MAX_SNACK_ITEMS = 2
+
+
+def max_items(meal: dict) -> int:
+    return MAX_SNACK_ITEMS if meal.get("meal_type") == "snack" else MAX_MEAL_ITEMS
 # What sits naturally in each kind of meal (tokens from the food's names).
 BREAKFAST_PROTEIN_WORDS = frozenset(
     {
@@ -877,7 +896,9 @@ def enforce_meal_fit(
     """Take out foods that don't suit their meal (in place); returns how many.
 
     A meal never has two of the same kind of dish (two raitas, two parathas): the
-    first stays. A meal left empty gets the lightest suitable fruit (a banana before a workout).
+    first stays, and only one dairy form (milk, curd, raita, lassi or chaas). A
+    meal keeps at most MAX_MEAL_ITEMS, giving up fruit, drinks and salads first.
+    A meal left empty gets the lightest suitable fruit (a banana before a workout).
     """
     removed = 0
     for meal in meals:
@@ -894,6 +915,9 @@ def enforce_meal_fit(
                 continue
             kinds_in_meal |= kinds
             kept.append(i)
+        while len(kept) > max_items(meal):
+            weakest = _weakest_side({"items": kept}, foods)
+            kept.pop(len(kept) - 1 if weakest is None else weakest)
         removed += len(meal["items"]) - len(kept)
         if not kept and meal["items"]:
             fruit = [f for f in pool if food_role(f) == "fruit" and suits_meal(f, meal)]
@@ -941,12 +965,15 @@ def _fits_slot(food: Food, meal: dict) -> bool:
 # Light before bed; roasted chana is the option for people who skip dairy.
 BEDTIME_PROTEIN_WORDS = frozenset({"milk", "curd", "paneer", "roasted"})
 SAME_KIND_WORDS = frozenset(
-    {"curd", "paneer", "egg", "milk", "tofu", "soya", "soyabean", "chicken", "chana", "chickpeas", "raita"}
+    {"curd", "paneer", "egg", "milk", "tofu", "soya", "soyabean", "chicken", "chana", "chickpeas", "raita",
+     "dahi", "yogurt", "lassi", "chaas", "buttermilk"}
 )
 # Dishes a meal has one of at most: a second raita, paratha or soya dish is a repeat,
 # not variety. Word -> its group (soyabean curry and soya chunk curry are both soya).
 _ONE_PER_MEAL = {
-    "raita": "raita", "salad": "salad", "soup": "soup", "pulao": "rice_dish", "biryani": "rice_dish",
+    "raita": "dairy", "curd": "dairy", "dahi": "dairy", "yogurt": "dairy", "milk": "dairy",
+    "lassi": "dairy", "chaas": "dairy", "buttermilk": "dairy", "sattu": "dairy", "tea": "dairy",
+    "chai": "dairy", "tofu": "paneer", "salad": "salad", "soup": "soup", "pulao": "rice_dish", "biryani": "rice_dish",
     "khichdi": "rice_dish", "paratha": "paratha", "parantha": "paratha", "dosa": "dosa",
     "uttapam": "dosa", "soya": "soya", "soyabean": "soya",
 }
@@ -960,12 +987,12 @@ def same_kinds(food: Food) -> frozenset:
 
 
 # Placeholders for mess mode only (the mess's sabzi or dal), never in an everyday plan.
-MESS_ONLY_IDS = frozenset({"est:mess_sabzi"})
+MESS_ONLY_IDS = frozenset({"est:mess_sabzi", "est:mess_breakfast"})
 # An addition is undone if it pushes the day past these (portions couldn't absorb it).
 MAX_KCAL_OVER = 1.04
 # Protein comes first: fat may run a little over its target (a quarter) to reach it.
 MAX_FAT_OVER = 1.25
-MAX_PROTEIN_TRIES = 30
+MAX_PROTEIN_TRIES = 60
 BEDTIME_ADDS = 2
 
 
@@ -1032,6 +1059,7 @@ def boost_protein(
     foods: Dict[str, Food],
     fixed: Sequence[str] = (),
     extra_slot: Optional[dict] = None,
+    same_food_per_day: int = MAX_SAME_FOOD_PER_DAY,
 ) -> int:
     """Add protein-rich foods until the plan nears its protein target (in place).
 
@@ -1052,6 +1080,7 @@ def boost_protein(
     ]
     added, tries, limit = 0, 0, MAX_PROTEIN_ADDS
     rejected: set = set()
+    costly_ok = False  # tofu or hung curd beside a dal only once nothing everyday is left
     while tries < MAX_PROTEIN_TRIES:
         if added >= limit:
             # Out of additions for the day's meals: a snack before bed can still close the gap.
@@ -1072,14 +1101,13 @@ def boost_protein(
             # Either add the food, or (a full meal, or when adding overshoots) put it in
             # place of the meal's weakest side: fruit, a salad, a drink.
             weakest = _weakest_side(meal, foods)
-            modes = ([None] if len(meal["items"]) < MAX_MEAL_ITEMS else []) + (
+            modes = ([None] if len(meal["items"]) < max_items(meal) else []) + (
                 [weakest] if weakest is not None else []
             )
-            if not modes:
-                continue
             meal_protein = sum(i["nutrients"]["protein"] for i in meal["items"])
             gap = targets["protein"] * meal.get("share", 0) - meal_protein
             in_meal = {i["food_id"] for i in meal["items"]}
+            has_protein = any(food_role(foods[i]) == "protein" for i in in_meal if i in foods)
             # No second curd next to curd, or egg next to egg, in one meal.
             meal_kinds = set().union(
                 *(
@@ -1088,12 +1116,24 @@ def boost_protein(
                     if i["food_id"] in foods
                 )
             )
-            for food, replace in ((f, r) for f in candidates for r in modes):
+            # A leaner, richer dairy may take the place of the meal's dairy (hung curd for curd).
+            dairy_at = next((n for n, i in enumerate(meal["items"])
+                             if i["food_id"] in foods and food_role(foods[i["food_id"]]) == "dairy"
+                             and "dairy" in food_kinds(foods[i["food_id"]])), None)
+            options = [(f, r) for f in candidates for r in modes]
+            if dairy_at is not None:
+                dairy_share = _protein_share(foods[meal["items"][dairy_at]["food_id"]])
+                options += [(f, dairy_at) for f in candidates
+                            if "dairy" in food_kinds(f) and _protein_share(f) > dairy_share + 0.1]
+            for food, replace in options:
+                kinds_left = meal_kinds - ({"dairy"} if replace is not None and replace == dairy_at else set())
                 if (
                     food.id in in_meal
                     or (meal["id"], food.id, replace) in rejected
-                    or times_in_day[food.id] >= _day_limit(food)
-                    or same_kinds(food) & meal_kinds
+                    or times_in_day[food.id] >= _day_limit(food, same_food_per_day)
+                    or same_kinds(food) & kinds_left
+                    # Tofu or hung curd beside a protein dish only as a last resort.
+                    or (has_protein and not costly_ok and food_tokens(food) & COSTLY_WORDS)
                     or not _fits_slot(food, meal)
                 ):
                     continue
@@ -1101,6 +1141,7 @@ def boost_protein(
                 # (curd, eggs, paneer: little cooking), then the meal furthest behind,
                 # then the leanest.
                 rank = (
+                    not (food_tokens(food) & COSTLY_WORDS),
                     food.id not in used,
                     _is_simple(food),
                     _protein_share(food) >= LEAN_PROTEIN_SHARE,
@@ -1111,6 +1152,9 @@ def boost_protein(
                 if best is None or rank > best[0]:
                     best = (rank, meal, food, replace)
         if best is None:
+            if not costly_ok:
+                costly_ok = True
+                continue
             if _open_bedtime(meals, extra_slot, targets):
                 limit = added + BEDTIME_ADDS
                 continue
@@ -1119,9 +1163,14 @@ def boost_protein(
         _, meal, food, replace = best
         backup = copy.deepcopy(meals)
         foods[food.id] = food
+        servings = 1.0
         if replace is not None:
-            meal["items"].pop(replace)
-        meal["items"].append(build_item(food, snap(food, 1.0)))
+            # A swap keeps the calories of what it replaces: more protein, same energy.
+            old_kcal = meal["items"].pop(replace)["nutrients"]["kcal"]
+            serving_kcal = food.per_100g.kcal * food.serving.grams / 100
+            if serving_kcal:
+                servings = old_kcal / serving_kcal
+        meal["items"].append(build_item(food, snap(food, servings)))
         fit_portions(meals, targets, foods, fixed)
         after = _day_totals(meals)
         too_much = after["kcal"] > targets["calories"] * MAX_KCAL_OVER or after[
@@ -1510,6 +1559,12 @@ PROTEIN_DISH_WORDS = frozenset(
         "tikka",
     }
 )
+PLAIN_PULSE_WORDS = frozenset({"lentils", "lentil"})
+# Snacks, breads and soups that the food data tags as protein: not the dal of a meal.
+NOT_A_CURRY_WORDS = frozenset(
+    {"roasted", "pulao", "premix", "mixture", "murmura", "soup", "sandwich", "patties", "parantha",
+     "paratha", "shaslik"}
+)
 DAIRY_SIDE_WORDS = frozenset({"curd", "raita", "chaas", "buttermilk"})
 SNACK_PROTEIN_WORDS = frozenset(
     {"sprouted", "chickpeas", "egg", "curd", "chana", "peanut", "tofu"}
@@ -1541,6 +1596,8 @@ FALLBACK_AVOID_WORDS = frozenset(
         "continental",
         "pizza",
         "noodles",
+        "hung",
+        "filling",
     }
 )
 # Everyday cooked vegetables (sabzi), preferred over salads.
@@ -1572,13 +1629,14 @@ FALLBACK_TEMPLATES: Dict[str, List[str]] = {
     "pre_workout": ["fruit"],
     "breakfast": ["breakfast", "dairy", "fruit"],
     "mid_morning": ["fruit"],
-    "lunch": ["main_grain", "protein_dish", "vegetable_dish", "dairy_side"],
+    "lunch": ["main_grain", "protein_dish", "vegetable_dish"],
     "evening_snack": ["snack_protein", "fruit"],
-    "dinner": ["main_grain", "protein_dish", "vegetable_dish"],
+    # Cook once, eat twice: roti with lunch's dal, and curd (or lunch's sabzi without dairy).
+    "dinner": ["roti|main_grain", "lunch:protein_dish|protein_dish", "dairy_side|lunch:vegetable_dish|vegetable_dish"],
     "bedtime": ["milk"],
     # Ramadan: a filling sehri, iftar opened with dates, a light late meal.
-    "sehri": ["main_grain", "protein_dish", "dairy_side", "fruit"],
-    "iftar": ["dates", "main_grain", "protein_dish", "vegetable_dish"],
+    "sehri": ["main_grain", "protein_dish", "dairy_side"],
+    "iftar": ["dates", "main_grain", "protein_dish"],
     "post_iftar": ["snack_protein", "fruit"],
 }
 # Vrat (Navratri, Ekadashi): fasting staples, vrat vegetables, dairy and fruit.
@@ -1631,11 +1689,13 @@ def _fits(food: Food, kind: str) -> bool:
     if kind == "main_grain":
         return bool(found & MAIN_GRAIN_WORDS) and not (found & DAIRY_SIDE_WORDS)
     if kind == "protein_dish":
-        return role == "protein" and dish and bool(found & PROTEIN_DISH_WORDS)
+        # Plain boiled lentils or chickpeas count: that is dal or chole without the tadka.
+        return (role == "protein" and (dish and bool(found & PROTEIN_DISH_WORDS) or bool(found & PLAIN_PULSE_WORDS))
+                and not found & NOT_A_CURRY_WORDS)
     if kind == "vegetable_dish":
         return role == "vegetable" and dish
     if kind == "dairy_side":
-        return bool(found & DAIRY_SIDE_WORDS) and role in ("dairy", None)
+        return bool(found & DAIRY_SIDE_WORDS) and (role == "dairy" or "raita" in found)
     if kind == "dairy_or_fruit":
         return role in ("dairy", "fruit")
     if kind == "snack_protein":
@@ -1646,6 +1706,8 @@ def _fits(food: Food, kind: str) -> bool:
         )
     if kind == "milk":
         return "milk" in found
+    if kind == "roti":
+        return food.id == food_db.GENERIC_ALIASES["roti"]
     if kind == "dates":
         return "date" in found or "dates" in found
     if kind == "fast_main":
@@ -1663,6 +1725,13 @@ PLAIN_GRAIN_IDS = frozenset(
 )
 
 
+DAL_SERVING_PROTEIN = 7.0  # grams a bowl: rajma, chole, lobia, panchmel dal
+RICH_CURRY_PROTEIN = 15.0  # soya chunk curry, chicken or fish curry
+LEAN_DAL_PROTEIN = 12.0
+LEAN_CURRY_SHARE = 0.3
+BREAKFAST_SERVING_PROTEIN = 7.0
+
+
 def _rank(food: Food, kind: str) -> int:
     """Order within a kind so meals look like normal home meals: plain roti and
     rice first, then other Indian grains; cooked sabzi before salads."""
@@ -1672,7 +1741,31 @@ def _rank(food: Food, kind: str) -> int:
         return 1 if food_tokens(food) & PLAIN_GRAIN_WORDS else 2
     if kind == "vegetable_dish":
         return 0 if food_tokens(food) & SABZI_WORDS else 1
+    if kind == "protein_dish":
+        # With three items a meal, the dal has to carry protein: moong dal over a thin mixed dal.
+        # Lean and rich (soya, chicken, fish, egg curry) first, then rajma, chole,
+        # lobia, paneer; thin dals last.
+        serving = food.per_100g.scaled(food.serving.grams / 100).protein
+        if _protein_share(food) >= LEAN_CURRY_SHARE:
+            if serving >= RICH_CURRY_PROTEIN:
+                return 0
+            if serving >= LEAN_DAL_PROTEIN:
+                return 1  # plain boiled lentils
+        return 2 if serving >= DAL_SERVING_PROTEIN else 3
+    if kind == "breakfast":
+        # Cheela, moong or paneer dishes before plain poha: breakfast carries protein too.
+        serving = food.per_100g.scaled(food.serving.grams / 100).protein
+        per = food.per_100g
+        lean = per.kcal and per.fat * 9 / per.kcal <= 0.4  # not a keema paratha
+        return 0 if serving >= BREAKFAST_SERVING_PROTEIN and lean else 1
+    if kind == "dairy_side":
+        return 0 if food.source in CORE_SOURCES else 1  # plain curd before a dish made with it
     return 0
+
+
+def food_kinds(food: Food) -> frozenset:
+    """Everything a meal holds one of: a dairy form, a soya dish, a raita, a paratha."""
+    return same_kinds(food) | {ONE_PER_MEAL_GROUPS[t] for t in food_tokens(food) & ONE_PER_MEAL_WORDS}
 
 
 def rule_based_pick(
@@ -1689,19 +1782,38 @@ def rule_based_pick(
     """
     templates = FAST_TEMPLATES if fasting_mode in VRAT_MODES else FALLBACK_TEMPLATES
     used: set = set()
+    # What each slot got by kind, so dinner can reuse lunch's dal ("lunch:protein_dish").
+    picked: Dict[str, Dict[str, str]] = {}
     meals = []
     for slot_index, slot in enumerate(slots):
         items = []
-        for kind_index, kind in enumerate(templates.get(slot["id"], ["protein"])):
-            matching = [f for f in pool if f.id not in used and _fits(f, kind)]
-            # Only the best-ranked group (plain roti and rice, cooked sabzi) when there is one.
-            best = min((_rank(f, kind) for f in matching), default=0)
-            options = [f for f in matching if _rank(f, kind) == best][:FALLBACK_CHOICES]
-            if not options:
-                continue
-            food = options[(variant + slot_index + kind_index) % len(options)]
-            used.add(food.id)
-            items.append(PickedItem(food_id=food.id, servings=1))
+        meal_kinds: set = set()  # one dairy form a meal: no curd beside poha with curd
+        for kind_index, choices in enumerate(templates.get(slot["id"], ["protein"])):
+            # "a|b": the first kind that has a food.
+            for kind in choices.split("|"):
+                if ":" in kind:
+                    source, _, wanted = kind.partition(":")
+                    food_id = picked.get(source, {}).get(wanted)
+                    if food_id and all(i.food_id != food_id for i in items):
+                        items.append(PickedItem(food_id=food_id, servings=1))
+                        break
+                    continue
+                # Roti is eaten at lunch and dinner alike; other foods once.
+                matching = [f for f in pool if (f.id not in used or kind == "roti") and _fits(f, kind)
+                            and not food_kinds(f) & meal_kinds]
+                # Only the best-ranked group (plain roti and rice, cooked sabzi) when there is one.
+                best = min((_rank(f, kind) for f in matching), default=0)
+                options = [f for f in matching if _rank(f, kind) == best][:FALLBACK_CHOICES]
+                if not options:
+                    continue
+                food = options[(variant + slot_index + kind_index) % len(options)]
+                used.add(food.id)
+                picked.setdefault(slot["id"], {})[kind] = food.id
+                # Two roti to start with, as at any home meal.
+                servings = 2 if food.id in PLAIN_GRAIN_IDS and _step(food) == 1 else 1
+                items.append(PickedItem(food_id=food.id, servings=servings))
+                meal_kinds |= food_kinds(food)
+                break
         if not items:
             # Every slot needs something; fall back to the best remaining staple.
             spare = next((f for f in pool if f.id not in used), None)
