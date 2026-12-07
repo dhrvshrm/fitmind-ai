@@ -3,7 +3,7 @@ import { STRINGS } from '../../constants/strings';
 import { wordmarkStyles as styles } from './Wordmark.styles';
 
 /** public/brand-logo.png is a wide tile: the infinity mark is wider than it is tall. */
-const LOGO_RATIO = 1.6;
+const LOGO_RATIO = 2;
 
 type WordmarkProps = {
   /** Size of the mark in px; the name scales with it. */
@@ -11,7 +11,7 @@ type WordmarkProps = {
 };
 
 /**
- * The RepEat mark and name: the dumbbell-and-fork infinity on its dark tile,
+ * The RepEat mark and name: a dumbbell linked to a fork on its dark tile,
  * "RepEat" in the display serif and an italic "AI" in brand ink. Used by every top bar.
  */
 export function Wordmark({ size = 32 }: WordmarkProps) {
