@@ -20,9 +20,9 @@ const SECTION_IDS = LINKS.map((link) => link.id);
 /** How far the page scrolls before the bar tightens up. */
 const COMPACT_AFTER_PX = 24;
 
-/** The app's mark alone: the neel tile with the dumbbell (public/favicon.svg). */
+/** The app's mark alone: the dumbbell and fork infinity on its dark tile (public/favicon.png). */
 export function BrandMark({ size = 32 }: { size?: number }) {
-  return <Box component="img" src="/favicon.svg" alt="" width={size} height={size} sx={styles.mark} />;
+  return <Box component="img" src="/favicon.png" alt="" width={size} height={size} sx={styles.mark} />;
 }
 
 /**

@@ -12,12 +12,12 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
-      includeAssets: ['favicon.svg', 'favicon.ico', 'apple-touch-icon-180x180.png'],
+      includeAssets: ['favicon.png', 'brand-logo.png', 'favicon.ico', 'apple-touch-icon-180x180.png'],
       manifest: {
         name: 'RepEat AI',
         short_name: 'RepEat',
         description: 'Fitness and nutrition built for how India eats.',
-        theme_color: '#2f4a8a',
+        theme_color: '#12151f',
         background_color: '#f4f1ea',
         display: 'standalone',
         start_url: '/today',

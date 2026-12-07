@@ -12,7 +12,7 @@ export const wordmarkStyles = {
     (size: number): SxProps<Theme> => ({
       display: 'block',
       flexShrink: 0,
-      borderRadius: `${Math.round(size * 0.28)}px`,
+      borderRadius: `${Math.round(size * 0.24)}px`,
       transition: 'transform 220ms cubic-bezier(0.22, 1, 0.36, 1)',
       'a:hover &, button:hover &': { transform: 'rotate(-8deg) scale(1.05)' },
       '@media (prefers-reduced-motion: reduce)': { transition: 'none' },
