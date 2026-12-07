@@ -40,7 +40,7 @@ The numbers come from proper food databases first: INDB for Indian dishes, USDA 
 
 ### A meal plan that looks like home food
 
-Your daily plan is made of real Indian dishes that fit your targets, diet (veg, eggetarian, non-veg, Jain), allergies, dislikes and budget. Swap any dish, ask for something different, or log a meal straight from the plan. Training in the morning? The day starts with water and a light pre-workout snack and ends with a wind-down before sleep. Rest days drop the pre-workout snack.
+Your daily plan is made of real Indian dishes that fit your targets, diet (veg, eggetarian, non-veg, Jain), allergies, dislikes and budget. It is built for someone cooking for themselves: each meal is three things at most (roti, dal, sabzi), with one dairy item, and dinner reuses the lunch dal or sabzi, so you cook once and eat twice. Protein still lands within about 10% of your target, because portions grow and plain sides make way for protein instead of piling on extra dishes. Swap any dish, ask for something different, or log a meal straight from the plan. Training in the morning? The day starts with water and a light pre-workout snack and ends with a wind-down before sleep. Rest days drop the pre-workout snack.
 
 - **Grocery list:** the week's shopping, built from your plan and grouped by section of the shop.
 - **Fasting and festival modes:** Navratri, Ramadan (sehri and iftar), Ekadashi and Jain Paryushan, each with the right food rules and meal times.

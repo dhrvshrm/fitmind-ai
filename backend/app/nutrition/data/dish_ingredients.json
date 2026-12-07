@@ -425,6 +425,16 @@
    "name": "Roasted chana (bhuna chana)",
    "aisle": "pulses",
    "unit": "g"
+  },
+  "ridge_gourd": {
+   "name": "Ridge gourd (torai)",
+   "aisle": "vegetables",
+   "unit": "g"
+  },
+  "bitter_gourd": {
+   "name": "Bitter gourd (karela)",
+   "aisle": "vegetables",
+   "unit": "g"
   }
  },
  "dishes": {
@@ -2383,6 +2393,134 @@
    ],
    [
     "herbs",
+    0
+   ]
+  ],
+  "est:torai_sabzi": [
+   [
+    "ridge_gourd",
+    88
+   ],
+   [
+    "onion",
+    6
+   ],
+   [
+    "tomato",
+    4
+   ],
+   [
+    "oil",
+    3
+   ],
+   [
+    "spices",
+    0
+   ]
+  ],
+  "est:karela_sabzi": [
+   [
+    "bitter_gourd",
+    80
+   ],
+   [
+    "onion",
+    12
+   ],
+   [
+    "oil",
+    5
+   ],
+   [
+    "spices",
+    0
+   ]
+  ],
+  "est:gajar_matar": [
+   [
+    "carrot",
+    55
+   ],
+   [
+    "green_peas",
+    35
+   ],
+   [
+    "oil",
+    4
+   ],
+   [
+    "spices",
+    0
+   ],
+   [
+    "herbs",
+    0
+   ]
+  ],
+  "est:lauki_sabzi": [
+   [
+    "bottle_gourd",
+    88
+   ],
+   [
+    "onion",
+    5
+   ],
+   [
+    "tomato",
+    4
+   ],
+   [
+    "oil",
+    3
+   ],
+   [
+    "spices",
+    0
+   ]
+  ],
+  "indb:ASC484": [
+   [
+    "poha",
+    25
+   ],
+   [
+    "curd",
+    55
+   ],
+   [
+    "oil",
+    2
+   ],
+   [
+    "spices",
+    0
+   ],
+   [
+    "herbs",
+    0
+   ]
+  ],
+  "indb:OSR103": [
+   [
+    "moong_whole",
+    30
+   ],
+   [
+    "rice",
+    8
+   ],
+   [
+    "onion",
+    5
+   ],
+   [
+    "oil",
+    4
+   ],
+   [
+    "spices",
     0
    ]
   ]

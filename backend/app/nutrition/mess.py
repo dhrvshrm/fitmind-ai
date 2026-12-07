@@ -78,7 +78,6 @@ PLACE_SERVINGS: Dict[str, float] = {"dates": 3, "almonds": 8, "brown_bread": 2, 
 # A shelf food is only added where it keeps the day within these.
 MAX_KCAL_SHARE = 1.04
 MAX_FAT_SHARE = 1.25
-MAX_ITEMS_PER_MEAL = 6
 
 # What the mess serves. Nobody knows the day's menu in advance, so the plate is
 # an average: whatever sabzi is cooked plus chapati, which is always there (and
@@ -130,10 +129,12 @@ def key_of(food_id: str) -> Optional[str]:
 
 
 def use_whole_shelf(meals: List[dict], shelf: Sequence[Food], foods: Dict[str, Food], targets: dict) -> int:
-    """Put every shelf food the day doesn't use yet into a meal it suits (in place).
+    """Put shelf foods the day doesn't use yet into a meal with room (in place).
 
     Someone who keeps peanuts, chana and coffee should see all of them in
-    their day, in the main meals too (chana with lunch). A food goes where it
+    their day, in the main meals too (chana with lunch), but a meal keeps three
+    things at most (two for a snack), so a food with no room is left for
+    another day rather than shaved into a spoonful. A food goes where it
     fits best; if that would push calories or fat too far, the next place is
     tried. Returns how many were placed.
     """
@@ -148,7 +149,12 @@ def use_whole_shelf(meals: List[dict], shelf: Sequence[Food], foods: Dict[str, F
         key = key_of(food.id) or ""
         for slot_id in SHELF_PLACES.get(key, ["evening_snack", "breakfast"]):
             meal = next((m for m in meals if m["id"] == slot_id), None)
-            if meal is None or len(meal["items"]) >= MAX_ITEMS_PER_MEAL or not meal_planner.suits_meal(food, meal):
+            if meal is None or len(meal["items"]) >= meal_planner.max_items(meal) or not meal_planner.suits_meal(food, meal):
+                continue
+            # One drink or dairy form a meal (no milk beside tea or sattu), no second chana.
+            in_meal = set().union(*(meal_planner.food_kinds(foods[i["food_id"]])
+                                    for i in meal["items"] if i["food_id"] in foods))
+            if meal_planner.food_kinds(food) & in_meal:
                 continue
             before = {k: sum(i["nutrients"][k] for m in meals for i in m["items"]) for k in ("kcal", "fat")}
             backup = copy.deepcopy(meals)

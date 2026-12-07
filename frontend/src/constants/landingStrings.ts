@@ -278,6 +278,10 @@ export const LANDING_STRINGS = {
         a: 'Plans support vegetarian, eggetarian, non-vegetarian, vegan and Jain diets, your allergies and dislikes, festival fasting, and optional seasonal eating for where you live.',
       },
       {
+        q: 'Will I spend all evening cooking?',
+        a: 'No. Every meal is three things at most, like roti, dal and sabzi, with one dairy item. Dinner reuses the dal or sabzi from lunch, so you cook once and eat twice, and your protein target is still met.',
+      },
+      {
         q: 'Can I upload my blood test or body scan?',
         a: 'Yes, as a PDF or a photo. You confirm every value before it is saved, and your meals, supplements and workouts adjust. Files are private and can be deleted at any time.',
       },

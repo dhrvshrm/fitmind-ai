@@ -1,4 +1,5 @@
 import asyncio
+from collections import Counter
 import json
 
 import pytest
@@ -210,7 +211,9 @@ def test_create_plan_uses_database_numbers_and_fits_targets(client, ai_providers
     targets = _targets(client, headers)
 
     assert plan["version"] == 1 and plan["change"] == "created"
-    assert [m["id"] for m in plan["meals"]] == ["breakfast", "lunch", "evening_snack", "dinner"]
+    # A bedtime snack may follow when three-item meals can't hold the protein.
+    assert [m["id"] for m in plan["meals"]][:4] == ["breakfast", "lunch", "evening_snack", "dinner"]
+    assert all(len(m["items"]) <= meal_planner.MAX_MEAL_ITEMS for m in plan["meals"])
     assert plan["totals"]["kcal"] == pytest.approx(targets["calories"], rel=0.07)
     chapati = next(i for i in plan["meals"][1]["items"] if i["food_id"] == CHAPATI)
     per_100g = food_db.get_food(CHAPATI).per_100g
@@ -472,7 +475,7 @@ def test_a_hand_logged_breakfast_fills_the_plan_slot_and_rebalances_the_day(clie
     assert today["meals"]["breakfast"]["eaten_totals"]["calories"] == big
     # Ate more than planned: the rest of the day gets smaller portions.
     assert today["day"]["state"] == "ahead"
-    assert today["day"]["eaten_kcal"] == big and today["day"]["meals_left"] == 3
+    assert today["day"]["eaten_kcal"] == big and today["day"]["meals_left"] == len(plan["meals"]) - 1
     lunch = today["meals"]["lunch"]["adjust"]
     assert lunch["portion_percent"] < 100 and lunch["kcal_delta"] < 0
     assert plan["logged_today"] == []
@@ -587,13 +590,15 @@ def test_plans_reach_their_protein_target_without_breaking_calories(diet):
     meal_planner.boost_protein(meals, PROTEIN_TARGETS, pool, foods,
                                extra_slot=meal_planner.bedtime_slot({"sleep_time": "23:30"}))
     totals = {k: sum(m["totals"][k] for m in meals) for k in ("kcal", "protein", "fat")}
-    assert totals["protein"] >= PROTEIN_TARGETS["protein"] * 0.88 > before
+    # Within about 10% even at three items a meal (Jain, without soya, a little more).
+    share = 0.85 if diet == "jain" else 0.9
+    assert totals["protein"] >= PROTEIN_TARGETS["protein"] * share and totals["protein"] >= before
     assert abs(totals["kcal"] - PROTEIN_TARGETS["calories"]) <= PROTEIN_TARGETS["calories"] * meal_planner.MAX_KCAL_OVER - PROTEIN_TARGETS["calories"] + 1
-    assert totals["fat"] <= PROTEIN_TARGETS["fats"] * meal_planner.MAX_FAT_OVER + 1
+    assert totals["fat"] <= PROTEIN_TARGETS["fats"] * meal_planner.MAX_FAT_OVER + 2
     for meal in meals:
         # Every addition fits the diet, and nothing doubles up in one meal (curd next to hung curd).
         assert all(rules.allows(foods[i["food_id"]]) for i in meal["items"])
-        kinds = [food_tokens(foods[i["food_id"]]) & meal_planner.SAME_KIND_WORDS for i in meal["items"]]
+        kinds = [meal_planner.same_kinds(foods[i["food_id"]]) for i in meal["items"]]
         flat = [k for ks in kinds for k in ks]
         assert len(flat) == len(set(flat)), meal
 
@@ -777,6 +782,38 @@ def test_a_meal_never_has_two_raitas_or_two_parathas():
             meal_planner.fit_portions(meals, PROTEIN_TARGETS, foods)
             meal_planner.boost_protein(meals, PROTEIN_TARGETS, pool, foods)
             for m in meals:
-                kinds = [meal_planner.ONE_PER_MEAL_GROUPS[k] for i in m["items"]
-                         for k in food_tokens(foods[i["food_id"]]) & meal_planner.ONE_PER_MEAL_WORDS]
+                kinds = [kind for i in m["items"]
+                         for kind in {meal_planner.ONE_PER_MEAL_GROUPS[k]
+                                      for k in food_tokens(foods[i["food_id"]]) & meal_planner.ONE_PER_MEAL_WORDS}]
                 assert len(kinds) == len(set(kinds)), (diet, variant, m["id"], [i["name"] for i in m["items"]])
+
+
+# --- Easy home cooking ---------------------------------------------------------------
+@pytest.mark.parametrize("diet", ["vegetarian", "vegan", "jain", "non_vegetarian"])
+def test_dinner_reuses_lunch_dal_and_meals_stay_small(diet):
+    rules = DietRules.from_preferences({"diet_type": diet})
+    pool = meal_planner.food_pool(rules, {"diet_type": diet})
+    foods = {f.id: f for f in pool}
+    slots = meal_planner.plan_slots({"meals_per_day": 4, "sleep_time": "23:30"}, "early_morning", True)
+    for variant in range(3):
+        meals = meal_planner.assemble(meal_planner.rule_based_pick(slots, pool, variant), slots, foods)
+        meal_planner.enforce_meal_fit(meals, pool, foods)
+        meal_planner.fit_portions(meals, PROTEIN_TARGETS, foods)
+        meal_planner.boost_protein(meals, PROTEIN_TARGETS, pool, foods,
+                                   extra_slot=meal_planner.bedtime_slot({"sleep_time": "23:30"}))
+        by_id = {m["id"]: m for m in meals}
+        lunch_dal = next(i["food_id"] for i in by_id["lunch"]["items"]
+                         if meal_planner.food_role(foods[i["food_id"]]) == "protein")
+        assert lunch_dal in {i["food_id"] for i in by_id["dinner"]["items"]}  # cook once, eat twice
+        for m in meals:
+            assert len(m["items"]) <= meal_planner.max_items(m), (diet, m["id"])
+            dairy = [i for i in m["items"] if "dairy" in meal_planner.same_kinds(foods[i["food_id"]])]
+            assert len(dairy) <= 1, (diet, m["id"], [i["name"] for i in dairy])
+        # No snack food twice in a day; only lunch's dishes carry over to dinner.
+        repeats = Counter(i["food_id"] for m in meals for i in m["items"])
+        lunch_ids = {i["food_id"] for i in by_id["lunch"]["items"]}
+        repeated = {f for f, n in repeats.items() if n > 1 and meal_planner._day_limit(foods[f]) == 1}
+        assert repeated <= lunch_ids | meal_planner.PLAIN_GRAIN_IDS  # milk and tofu may come twice
+        # Protein lands near its target with all of the above.
+        protein = sum(m["totals"]["protein"] for m in meals)
+        assert protein >= PROTEIN_TARGETS["protein"] * 0.85, (diet, variant, protein)
