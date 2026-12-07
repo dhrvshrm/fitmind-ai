@@ -9,7 +9,6 @@ import { HeroMasthead } from './HeroMasthead';
 import { LandingFooter } from './LandingFooter';
 import { LandingNav } from './LandingNav';
 import { LevelsSection } from './LevelsSection';
-import { NextSection } from './NextSection';
 import { ReportsSection } from './ReportsSection';
 import { PgSection } from './PgSection';
 import { PromisesPage } from './PromisesPage';
@@ -19,7 +18,7 @@ import { landingPageStyles as styles } from './LandingPage.styles';
 /**
  * The public front door, read like a notebook: a masthead, one working day
  * with RepEat, a starting point for every level, reports that change the plan, life in
- * a PG or hostel, supplements on a budget, what is coming next, a page of promises,
+ * a PG or hostel, supplements on a budget, a page of principles,
  * questions, and a closing line. Someone
  * already signed in goes straight to their day.
  */
@@ -37,7 +36,6 @@ export function LandingPage() {
         <ReportsSection />
         <PgSection />
         <SupplementsSection />
-        <NextSection />
         <PromisesPage />
         <FaqColumns />
         <ClosingNote />

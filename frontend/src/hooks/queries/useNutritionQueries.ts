@@ -160,3 +160,8 @@ export function useRecipe(request: RecipeRequest | null) {
     retry: false,
   });
 }
+
+/** Today's vitamins and minerals; refreshes with the rest of nutrition when a meal is logged. */
+export function useMicros() {
+  return useQuery({ queryKey: QUERY_KEYS.nutrition.micros, queryFn: nutritionService.micros });
+}

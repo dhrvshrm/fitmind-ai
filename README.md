@@ -24,6 +24,8 @@ Most calorie apps are built around Western food and barcodes. Indian meals are h
 
 ## What you can do today
 
+A short five-step tour after sign-up shows where everything is: Today, logging food, the meal plan, workouts, and the coach and health reports.
+
 ### See your whole day on one screen
 
 Open the app and Today shows what matters right now: your next meal with a one-tap "I ate this", how much of your calories and protein is left, today's workout, water, and a quick check on how rested you feel. Miss a couple of days and it offers an easy restart, not a guilt trip. The app installs on your phone's home screen and reminds you at your own meal and workout times.
@@ -44,6 +46,7 @@ Your daily plan is made of real Indian dishes that fit your targets, diet (veg, 
 - **Fasting and festival modes:** Navratri, Ramadan (sehri and iftar), Ekadashi and Jain Paryushan, each with the right food rules and meal times.
 - **Night and rotating shifts:** meal times follow your shift, not a 9 to 5.
 - **Food that fits your region and season:** switch on seasonal eating and add your city or state, and the plan prefers what is in season there and leaves out what is hard to find fresh. A Kashmir winter brings haak, nadru and shalgam, not bhindi. Left off, plans use everyday foods found almost anywhere. Staples stay on all year, each season gets simple habits (water and chaach in summer, warm food in winter), and following thandi and garam taseer is an option you can switch on.
+- **Vitamins and minerals:** iron, calcium, magnesium, zinc, vitamins A, C, D and B12, and folate for everything you log, as a daily total against the needs for adults (ICMR-NIN 2020), with a note on how many of your foods have that data.
 - **Recipes on request:** tap the book icon on any dish in your plan or a treat, or ask for anything, and get the simplest way to cook your portion, with amounts in grams and katori, short steps and the oil in teaspoons, within your diet and allergies.
 - **Healthy treat meals:** craving something sweet, a cake, pizza, a burger, tikka or street food? Pick it and get lighter versions like a chocolate protein mug cake, a grilled chicken burger or a paneer roti pizza. Each one fits your diet, allergies and health profile, and once you log it the rest of the day makes room. Two a week is the suggestion.
 
@@ -97,14 +100,6 @@ The chat coach sees your plan, targets, workouts and recovery. Ask it to log a m
 
 ---
 
-## Coming next
-
-These are planned and not built yet.
-
-- **A first-time walkthrough.** Right after sign-up, a short guided tour that shows what each part of the app does and what to do first, second and third: log food, follow the meal plan, do the workout, talk to the coach, set up supplements. A new user should never feel lost.
-- **Vitamins and minerals.** See more than calories and protein: iron, calcium, magnesium, zinc, B12, vitamins A, C and D, both for each food and as a daily total against your targets.
-- **Demo readiness.** End-to-end tests for the main journeys, demo data and error monitoring.
-
 ## Later
 
 - Full data privacy compliance (DPDP) before opening to the public.
@@ -119,7 +114,7 @@ These are planned and not built yet.
 flowchart TD
     A[Landing page] --> B[Sign up]
     B --> C["Onboarding: body, goal, diet, equipment, schedule, mess or shift"]
-    C --> D["First-time walkthrough (coming next)"]
+    C --> D["Five-step welcome tour"]
     D --> E[Today screen]
 
     E --> F[Log food by typing, speaking, barcode or photo]

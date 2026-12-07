@@ -67,6 +67,7 @@ export const NUTRITION_ENDPOINTS = {
   MEAL: "/nutrition/meal",
   meal: (id: string) => `/nutrition/meal/${encodeURIComponent(id)}`,
   TODAY: "/nutrition/today",
+  MICROS: "/nutrition/micros",
   HISTORY: "/nutrition/history",
   WATER: "/nutrition/water",
   ESTIMATE: "/nutrition/estimate",

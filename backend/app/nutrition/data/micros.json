@@ -1,0 +1,7864 @@
+{
+  "indb:ASC001": {
+    "calcium_mg": 14.2,
+    "folate_ug": 0.86,
+    "iron_mg": 0.02,
+    "magnesium_mg": 1.04,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.24,
+    "zinc_mg": 0.04
+  },
+  "indb:ASC002": {
+    "calcium_mg": 20.87,
+    "folate_ug": 1.25,
+    "iron_mg": 0.06,
+    "magnesium_mg": 3.63,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.34,
+    "zinc_mg": 0.06
+  },
+  "indb:ASC003": {
+    "calcium_mg": 58.1,
+    "folate_ug": 3.49,
+    "iron_mg": 0.15,
+    "magnesium_mg": 8.57,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.95,
+    "zinc_mg": 0.19
+  },
+  "indb:ASC004": {
+    "calcium_mg": 1.18,
+    "folate_ug": 0.4,
+    "iron_mg": 0.02,
+    "magnesium_mg": 0.39,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.86,
+    "zinc_mg": 0.01
+  },
+  "indb:ASC005": {
+    "calcium_mg": 7.08,
+    "folate_ug": 5.23,
+    "iron_mg": 0.14,
+    "magnesium_mg": 4.25,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 16.87,
+    "zinc_mg": 0.03
+  },
+  "indb:ASC006": {
+    "calcium_mg": 5.07,
+    "folate_ug": 4.51,
+    "iron_mg": 0.1,
+    "magnesium_mg": 3.2,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.61,
+    "zinc_mg": 0.02
+  },
+  "indb:ASC007": {
+    "calcium_mg": 3.3,
+    "folate_ug": 1.82,
+    "iron_mg": 0.06,
+    "magnesium_mg": 1.88,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.0,
+    "zinc_mg": 0.01
+  },
+  "indb:ASC008": {
+    "calcium_mg": 1.84,
+    "folate_ug": 0.6,
+    "iron_mg": 0.05,
+    "magnesium_mg": 0.73,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.51,
+    "zinc_mg": 0.01
+  },
+  "indb:ASC009": {
+    "calcium_mg": 2.2,
+    "folate_ug": 0.82,
+    "iron_mg": 0.09,
+    "magnesium_mg": 1.86,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.59,
+    "zinc_mg": 0.02
+  },
+  "indb:ASC010": {
+    "calcium_mg": 10.84,
+    "folate_ug": 0.93,
+    "iron_mg": 0.32,
+    "magnesium_mg": 5.28,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.07,
+    "zinc_mg": 0.04
+  },
+  "indb:ASC011": {
+    "calcium_mg": 17.81,
+    "folate_ug": 2.92,
+    "iron_mg": 0.13,
+    "magnesium_mg": 6.59,
+    "vit_a_ug": 10.53,
+    "vit_c_mg": 2.47,
+    "zinc_mg": 0.07
+  },
+  "indb:ASC012": {
+    "calcium_mg": 8.13,
+    "folate_ug": 12.92,
+    "iron_mg": 0.28,
+    "magnesium_mg": 7.62,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.92,
+    "zinc_mg": 0.04
+  },
+  "indb:ASC014": {
+    "calcium_mg": 113.66,
+    "folate_ug": 7.22,
+    "iron_mg": 0.31,
+    "magnesium_mg": 16.05,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.89,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC015": {
+    "calcium_mg": 53.29,
+    "folate_ug": 3.15,
+    "iron_mg": 0.12,
+    "magnesium_mg": 7.26,
+    "vit_a_ug": 3.62,
+    "vit_c_mg": 0.84,
+    "zinc_mg": 0.16
+  },
+  "indb:ASC016": {
+    "calcium_mg": 62.64,
+    "folate_ug": 5.74,
+    "iron_mg": 0.13,
+    "magnesium_mg": 7.92,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.98,
+    "zinc_mg": 0.19
+  },
+  "indb:ASC017": {
+    "calcium_mg": 62.33,
+    "folate_ug": 15.1,
+    "iron_mg": 0.15,
+    "magnesium_mg": 6.17,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.65,
+    "zinc_mg": 0.19
+  },
+  "indb:ASC018": {
+    "calcium_mg": 59.92,
+    "folate_ug": 4.79,
+    "iron_mg": 0.11,
+    "magnesium_mg": 5.14,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.8,
+    "zinc_mg": 0.18
+  },
+  "indb:ASC019": {
+    "calcium_mg": 67.42,
+    "folate_ug": 5.28,
+    "iron_mg": 0.11,
+    "magnesium_mg": 5.3,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.39,
+    "zinc_mg": 0.19
+  },
+  "indb:ASC020": {
+    "calcium_mg": 102.13,
+    "folate_ug": 13.81,
+    "iron_mg": 0.43,
+    "magnesium_mg": 8.99,
+    "vit_a_ug": 32.62,
+    "vit_c_mg": 1.59,
+    "zinc_mg": 0.47
+  },
+  "indb:ASC021": {
+    "calcium_mg": 45.65,
+    "folate_ug": 4.07,
+    "iron_mg": 0.03,
+    "magnesium_mg": 4.38,
+    "vit_a_ug": 6.33,
+    "vit_c_mg": 0.23,
+    "zinc_mg": 0.16
+  },
+  "indb:ASC022": {
+    "calcium_mg": 47.78,
+    "folate_ug": 4.27,
+    "iron_mg": 0.04,
+    "magnesium_mg": 4.84,
+    "vit_a_ug": 6.62,
+    "vit_c_mg": 0.24,
+    "zinc_mg": 0.17
+  },
+  "indb:ASC023": {
+    "calcium_mg": 113.79,
+    "folate_ug": 28.95,
+    "iron_mg": 0.99,
+    "magnesium_mg": 18.86,
+    "vit_a_ug": 97.4,
+    "vit_c_mg": 22.06,
+    "zinc_mg": 0.56
+  },
+  "indb:ASC024": {
+    "calcium_mg": 110.13,
+    "folate_ug": 29.4,
+    "iron_mg": 1.44,
+    "magnesium_mg": 18.88,
+    "vit_a_ug": 190.34,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.77
+  },
+  "indb:ASC025": {
+    "calcium_mg": 87.84,
+    "folate_ug": 21.34,
+    "iron_mg": 1.02,
+    "magnesium_mg": 21.6,
+    "vit_a_ug": 78.85,
+    "vit_c_mg": 2.51,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC026": {
+    "calcium_mg": 199.73,
+    "folate_ug": 21.66,
+    "iron_mg": 1.04,
+    "magnesium_mg": 21.52,
+    "vit_a_ug": 134.35,
+    "vit_c_mg": 6.52,
+    "zinc_mg": 0.91
+  },
+  "indb:ASC027": {
+    "calcium_mg": 191.2,
+    "folate_ug": 20.91,
+    "iron_mg": 1.0,
+    "magnesium_mg": 20.97,
+    "vit_a_ug": 128.58,
+    "vit_c_mg": 5.42,
+    "zinc_mg": 0.87
+  },
+  "indb:ASC028": {
+    "calcium_mg": 89.56,
+    "folate_ug": 19.06,
+    "iron_mg": 1.19,
+    "magnesium_mg": 21.59,
+    "vit_a_ug": 84.92,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.7
+  },
+  "indb:ASC029": {
+    "calcium_mg": 94.03,
+    "folate_ug": 36.28,
+    "iron_mg": 1.58,
+    "magnesium_mg": 56.19,
+    "vit_a_ug": 78.85,
+    "vit_c_mg": 5.2,
+    "zinc_mg": 1.06
+  },
+  "indb:ASC030": {
+    "calcium_mg": 172.04,
+    "folate_ug": 21.69,
+    "iron_mg": 1.2,
+    "magnesium_mg": 20.43,
+    "vit_a_ug": 128.38,
+    "vit_c_mg": 2.12,
+    "zinc_mg": 0.76
+  },
+  "indb:ASC031": {
+    "calcium_mg": 115.68,
+    "folate_ug": 19.82,
+    "iron_mg": 0.86,
+    "magnesium_mg": 18.6,
+    "vit_a_ug": 80.88,
+    "vit_c_mg": 6.83,
+    "zinc_mg": 0.87
+  },
+  "indb:ASC032": {
+    "calcium_mg": 122.44,
+    "folate_ug": 21.16,
+    "iron_mg": 0.77,
+    "magnesium_mg": 18.65,
+    "vit_a_ug": 85.76,
+    "vit_c_mg": 7.24,
+    "zinc_mg": 0.58
+  },
+  "indb:ASC033": {
+    "calcium_mg": 67.75,
+    "folate_ug": 32.44,
+    "iron_mg": 1.36,
+    "magnesium_mg": 13.69,
+    "vit_a_ug": 109.78,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.8
+  },
+  "indb:ASC034": {
+    "calcium_mg": 118.05,
+    "folate_ug": 22.32,
+    "iron_mg": 1.8,
+    "magnesium_mg": 31.49,
+    "vit_a_ug": 89.31,
+    "vit_c_mg": 2.78,
+    "zinc_mg": 0.78
+  },
+  "indb:ASC035": {
+    "calcium_mg": 73.54,
+    "folate_ug": 17.03,
+    "iron_mg": 1.11,
+    "magnesium_mg": 20.81,
+    "vit_a_ug": 64.51,
+    "vit_c_mg": 1.69,
+    "zinc_mg": 1.05
+  },
+  "indb:ASC036": {
+    "calcium_mg": 79.53,
+    "folate_ug": 24.97,
+    "iron_mg": 0.91,
+    "magnesium_mg": 16.7,
+    "vit_a_ug": 78.7,
+    "vit_c_mg": 18.89,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC037": {
+    "calcium_mg": 95.71,
+    "folate_ug": 27.45,
+    "iron_mg": 1.3,
+    "magnesium_mg": 18.11,
+    "vit_a_ug": 124.29,
+    "vit_c_mg": 3.33,
+    "zinc_mg": 0.69
+  },
+  "indb:ASC038": {
+    "calcium_mg": 85.18,
+    "folate_ug": 22.12,
+    "iron_mg": 1.15,
+    "magnesium_mg": 22.74,
+    "vit_a_ug": 81.19,
+    "vit_c_mg": 2.8,
+    "zinc_mg": 0.43
+  },
+  "indb:ASC039": {
+    "calcium_mg": 172.35,
+    "folate_ug": 16.77,
+    "iron_mg": 0.84,
+    "magnesium_mg": 21.16,
+    "vit_a_ug": 139.41,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.8
+  },
+  "indb:ASC040": {
+    "calcium_mg": 169.22,
+    "folate_ug": 19.12,
+    "iron_mg": 0.82,
+    "magnesium_mg": 19.04,
+    "vit_a_ug": 139.41,
+    "vit_c_mg": 8.34,
+    "zinc_mg": 0.78
+  },
+  "indb:ASC041": {
+    "calcium_mg": 64.15,
+    "folate_ug": 23.64,
+    "iron_mg": 1.11,
+    "magnesium_mg": 26.66,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 15.87,
+    "zinc_mg": 0.52
+  },
+  "indb:ASC042": {
+    "calcium_mg": 274.1,
+    "folate_ug": 58.65,
+    "iron_mg": 1.26,
+    "magnesium_mg": 27.81,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.46,
+    "zinc_mg": 1.63
+  },
+  "indb:ASC043": {
+    "calcium_mg": 99.99,
+    "folate_ug": 24.22,
+    "iron_mg": 0.99,
+    "magnesium_mg": 20.67,
+    "vit_a_ug": 18.23,
+    "vit_c_mg": 15.17,
+    "zinc_mg": 0.73
+  },
+  "indb:ASC044": {
+    "calcium_mg": 70.79,
+    "folate_ug": 21.61,
+    "iron_mg": 1.51,
+    "magnesium_mg": 26.19,
+    "vit_a_ug": 1.77,
+    "vit_c_mg": 6.5,
+    "zinc_mg": 1.7
+  },
+  "indb:ASC045": {
+    "calcium_mg": 107.73,
+    "folate_ug": 25.46,
+    "iron_mg": 1.09,
+    "magnesium_mg": 20.02,
+    "vit_a_ug": 97.16,
+    "vit_c_mg": 7.24,
+    "zinc_mg": 0.73
+  },
+  "indb:ASC047": {
+    "calcium_mg": 75.88,
+    "folate_ug": 4.36,
+    "iron_mg": 0.32,
+    "magnesium_mg": 5.18,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.25,
+    "zinc_mg": 0.21
+  },
+  "indb:ASC048": {
+    "calcium_mg": 108.52,
+    "folate_ug": 8.17,
+    "iron_mg": 0.36,
+    "magnesium_mg": 10.23,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.81,
+    "zinc_mg": 0.45
+  },
+  "indb:ASC050": {
+    "calcium_mg": 76.83,
+    "folate_ug": 6.02,
+    "iron_mg": 0.28,
+    "magnesium_mg": 10.97,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.26,
+    "zinc_mg": 0.32
+  },
+  "indb:ASC051": {
+    "calcium_mg": 106.47,
+    "folate_ug": 15.78,
+    "iron_mg": 0.42,
+    "magnesium_mg": 14.98,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC052": {
+    "calcium_mg": 103.15,
+    "folate_ug": 6.98,
+    "iron_mg": 0.62,
+    "magnesium_mg": 15.61,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.45
+  },
+  "indb:ASC053": {
+    "calcium_mg": 103.15,
+    "folate_ug": 6.98,
+    "iron_mg": 0.62,
+    "magnesium_mg": 15.61,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.45
+  },
+  "indb:ASC054": {
+    "calcium_mg": 103.79,
+    "folate_ug": 6.07,
+    "iron_mg": 0.63,
+    "magnesium_mg": 14.18,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.44
+  },
+  "indb:ASC055": {
+    "calcium_mg": 103.79,
+    "folate_ug": 6.07,
+    "iron_mg": 0.63,
+    "magnesium_mg": 14.18,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.44
+  },
+  "indb:ASC056": {
+    "calcium_mg": 17.75,
+    "folate_ug": 16.4,
+    "iron_mg": 0.64,
+    "magnesium_mg": 4.88,
+    "vit_a_ug": 65.56,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.41
+  },
+  "indb:ASC057": {
+    "calcium_mg": 46.4,
+    "folate_ug": 42.89,
+    "iron_mg": 1.69,
+    "magnesium_mg": 12.75,
+    "vit_a_ug": 171.43,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.08
+  },
+  "indb:ASC058": {
+    "calcium_mg": 48.24,
+    "folate_ug": 44.23,
+    "iron_mg": 1.75,
+    "magnesium_mg": 14.79,
+    "vit_a_ug": 176.79,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.12
+  },
+  "indb:ASC059": {
+    "calcium_mg": 64.59,
+    "folate_ug": 36.89,
+    "iron_mg": 1.42,
+    "magnesium_mg": 12.41,
+    "vit_a_ug": 196.17,
+    "vit_c_mg": 0.43,
+    "zinc_mg": 0.96
+  },
+  "indb:ASC060": {
+    "calcium_mg": 164.05,
+    "folate_ug": 35.37,
+    "iron_mg": 1.48,
+    "magnesium_mg": 17.94,
+    "vit_a_ug": 185.54,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.21
+  },
+  "indb:ASC061": {
+    "calcium_mg": 48.4,
+    "folate_ug": 35.3,
+    "iron_mg": 1.35,
+    "magnesium_mg": 10.22,
+    "vit_a_ug": 138.46,
+    "vit_c_mg": 0.21,
+    "zinc_mg": 0.9
+  },
+  "indb:ASC062": {
+    "calcium_mg": 89.91,
+    "folate_ug": 26.8,
+    "iron_mg": 0.91,
+    "magnesium_mg": 14.15,
+    "vit_a_ug": 115.96,
+    "vit_c_mg": 3.16,
+    "zinc_mg": 0.9
+  },
+  "indb:ASC063": {
+    "calcium_mg": 79.49,
+    "folate_ug": 12.84,
+    "iron_mg": 0.69,
+    "magnesium_mg": 13.56,
+    "vit_a_ug": 19.44,
+    "vit_c_mg": 1.19,
+    "zinc_mg": 0.52
+  },
+  "indb:ASC064": {
+    "calcium_mg": 40.96,
+    "folate_ug": 11.08,
+    "iron_mg": 0.93,
+    "magnesium_mg": 16.95,
+    "vit_a_ug": 38.43,
+    "vit_c_mg": 4.2,
+    "zinc_mg": 1.46
+  },
+  "indb:ASC065": {
+    "calcium_mg": 42.89,
+    "folate_ug": 24.39,
+    "iron_mg": 0.79,
+    "magnesium_mg": 19.91,
+    "vit_a_ug": 35.17,
+    "vit_c_mg": 17.61,
+    "zinc_mg": 0.48
+  },
+  "indb:ASC066": {
+    "calcium_mg": 54.06,
+    "folate_ug": 12.8,
+    "iron_mg": 0.52,
+    "magnesium_mg": 11.9,
+    "vit_a_ug": 12.49,
+    "vit_c_mg": 9.85,
+    "zinc_mg": 0.37
+  },
+  "indb:ASC067": {
+    "calcium_mg": 157.22,
+    "folate_ug": 26.87,
+    "iron_mg": 1.12,
+    "magnesium_mg": 22.61,
+    "vit_a_ug": 11.55,
+    "vit_c_mg": 1.02,
+    "zinc_mg": 0.8
+  },
+  "indb:ASC068": {
+    "calcium_mg": 17.16,
+    "folate_ug": 1.3,
+    "iron_mg": 0.3,
+    "magnesium_mg": 0.72,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.31,
+    "zinc_mg": 0.01
+  },
+  "indb:ASC069": {
+    "calcium_mg": 5.08,
+    "folate_ug": 3.35,
+    "iron_mg": 0.12,
+    "magnesium_mg": 2.64,
+    "vit_a_ug": 15.57,
+    "vit_c_mg": 1.82,
+    "zinc_mg": 0.05
+  },
+  "indb:ASC070": {
+    "calcium_mg": 3.57,
+    "folate_ug": 2.71,
+    "iron_mg": 0.18,
+    "magnesium_mg": 4.25,
+    "vit_a_ug": 1.16,
+    "vit_c_mg": 0.22,
+    "zinc_mg": 0.14
+  },
+  "indb:ASC071": {
+    "calcium_mg": 110.2,
+    "folate_ug": 6.91,
+    "iron_mg": 0.19,
+    "magnesium_mg": 8.56,
+    "vit_a_ug": 49.65,
+    "vit_c_mg": 1.85,
+    "zinc_mg": 0.33
+  },
+  "indb:ASC072": {
+    "calcium_mg": 103.53,
+    "folate_ug": 6.81,
+    "iron_mg": 0.22,
+    "magnesium_mg": 8.79,
+    "vit_a_ug": 92.05,
+    "vit_c_mg": 1.72,
+    "zinc_mg": 0.34
+  },
+  "indb:ASC073": {
+    "calcium_mg": 92.74,
+    "folate_ug": 6.65,
+    "iron_mg": 0.27,
+    "magnesium_mg": 9.18,
+    "vit_a_ug": 160.66,
+    "vit_c_mg": 1.5,
+    "zinc_mg": 0.34
+  },
+  "indb:ASC074": {
+    "calcium_mg": 255.14,
+    "folate_ug": 9.28,
+    "iron_mg": 0.31,
+    "magnesium_mg": 14.33,
+    "vit_a_ug": 145.21,
+    "vit_c_mg": 1.2,
+    "zinc_mg": 1.02
+  },
+  "indb:ASC075": {
+    "calcium_mg": 89.49,
+    "folate_ug": 17.98,
+    "iron_mg": 0.65,
+    "magnesium_mg": 9.73,
+    "vit_a_ug": 119.78,
+    "vit_c_mg": 1.27,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC076": {
+    "calcium_mg": 94.1,
+    "folate_ug": 6.98,
+    "iron_mg": 0.22,
+    "magnesium_mg": 9.85,
+    "vit_a_ug": 81.85,
+    "vit_c_mg": 1.53,
+    "zinc_mg": 0.32
+  },
+  "indb:ASC077": {
+    "calcium_mg": 109.03,
+    "folate_ug": 6.65,
+    "iron_mg": 0.44,
+    "magnesium_mg": 14.9,
+    "vit_a_ug": 89.81,
+    "vit_c_mg": 1.67,
+    "zinc_mg": 0.49
+  },
+  "indb:ASC092": {
+    "calcium_mg": 10.68,
+    "folate_ug": 10.13,
+    "iron_mg": 0.43,
+    "magnesium_mg": 7.53,
+    "vit_a_ug": 7.01,
+    "vit_c_mg": 6.26,
+    "zinc_mg": 0.18
+  },
+  "indb:ASC094": {
+    "calcium_mg": 99.79,
+    "folate_ug": 14.61,
+    "iron_mg": 0.32,
+    "magnesium_mg": 15.83,
+    "vit_a_ug": 20.12,
+    "vit_c_mg": 2.69,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC096": {
+    "calcium_mg": 17.22,
+    "folate_ug": 16.23,
+    "iron_mg": 2.28,
+    "magnesium_mg": 69.44,
+    "vit_a_ug": 25.61,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.58
+  },
+  "indb:ASC097": {
+    "calcium_mg": 14.81,
+    "folate_ug": 13.98,
+    "iron_mg": 1.98,
+    "magnesium_mg": 59.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.36
+  },
+  "indb:ASC098": {
+    "calcium_mg": 17.38,
+    "folate_ug": 16.02,
+    "iron_mg": 1.52,
+    "magnesium_mg": 46.11,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 8.54,
+    "zinc_mg": 0.95
+  },
+  "indb:ASC099": {
+    "calcium_mg": 23.75,
+    "folate_ug": 20.73,
+    "iron_mg": 1.39,
+    "magnesium_mg": 41.98,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 8.44,
+    "zinc_mg": 0.88
+  },
+  "indb:ASC100": {
+    "calcium_mg": 22.0,
+    "folate_ug": 25.84,
+    "iron_mg": 1.59,
+    "magnesium_mg": 44.53,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 17.28,
+    "zinc_mg": 0.9
+  },
+  "indb:ASC101": {
+    "calcium_mg": 23.89,
+    "folate_ug": 37.84,
+    "iron_mg": 2.45,
+    "magnesium_mg": 63.15,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.35,
+    "zinc_mg": 1.53
+  },
+  "indb:ASC102": {
+    "calcium_mg": 20.33,
+    "folate_ug": 16.33,
+    "iron_mg": 1.94,
+    "magnesium_mg": 49.59,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.61,
+    "zinc_mg": 1.1
+  },
+  "indb:ASC103": {
+    "calcium_mg": 23.49,
+    "folate_ug": 31.05,
+    "iron_mg": 1.78,
+    "magnesium_mg": 49.23,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 16.43,
+    "zinc_mg": 1.17
+  },
+  "indb:ASC104": {
+    "calcium_mg": 19.35,
+    "folate_ug": 11.49,
+    "iron_mg": 1.8,
+    "magnesium_mg": 43.62,
+    "vit_a_ug": 1.67,
+    "vit_c_mg": 1.8,
+    "zinc_mg": 1.98
+  },
+  "indb:ASC105": {
+    "calcium_mg": 127.65,
+    "folate_ug": 34.11,
+    "iron_mg": 1.7,
+    "magnesium_mg": 48.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.99,
+    "zinc_mg": 1.59
+  },
+  "indb:ASC106": {
+    "calcium_mg": 33.07,
+    "folate_ug": 61.41,
+    "iron_mg": 1.85,
+    "magnesium_mg": 53.3,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 8.08,
+    "zinc_mg": 0.9
+  },
+  "indb:ASC112": {
+    "calcium_mg": 14.98,
+    "folate_ug": 14.0,
+    "iron_mg": 1.96,
+    "magnesium_mg": 59.88,
+    "vit_a_ug": 149.07,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.37
+  },
+  "indb:ASC113": {
+    "calcium_mg": 2.7,
+    "folate_ug": 3.25,
+    "iron_mg": 0.24,
+    "magnesium_mg": 8.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.36
+  },
+  "indb:ASC114": {
+    "calcium_mg": 12.76,
+    "folate_ug": 7.35,
+    "iron_mg": 0.41,
+    "magnesium_mg": 12.3,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.11,
+    "zinc_mg": 0.37
+  },
+  "indb:ASC115": {
+    "calcium_mg": 19.61,
+    "folate_ug": 18.39,
+    "iron_mg": 0.6,
+    "magnesium_mg": 17.6,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.96,
+    "zinc_mg": 0.43
+  },
+  "indb:ASC116": {
+    "calcium_mg": 13.54,
+    "folate_ug": 7.47,
+    "iron_mg": 0.39,
+    "magnesium_mg": 13.23,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.96,
+    "zinc_mg": 0.34
+  },
+  "indb:ASC117": {
+    "calcium_mg": 16.26,
+    "folate_ug": 10.58,
+    "iron_mg": 0.65,
+    "magnesium_mg": 13.05,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.85,
+    "zinc_mg": 0.34
+  },
+  "indb:ASC119": {
+    "calcium_mg": 18.52,
+    "folate_ug": 19.02,
+    "iron_mg": 0.83,
+    "magnesium_mg": 38.11,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.96,
+    "zinc_mg": 0.76
+  },
+  "indb:ASC120": {
+    "calcium_mg": 59.61,
+    "folate_ug": 25.65,
+    "iron_mg": 1.1,
+    "magnesium_mg": 32.27,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.04,
+    "zinc_mg": 0.98
+  },
+  "indb:ASC121": {
+    "calcium_mg": 18.94,
+    "folate_ug": 84.14,
+    "iron_mg": 0.95,
+    "magnesium_mg": 21.62,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.52,
+    "zinc_mg": 0.7
+  },
+  "indb:ASC122": {
+    "calcium_mg": 68.58,
+    "folate_ug": 14.47,
+    "iron_mg": 1.29,
+    "magnesium_mg": 19.12,
+    "vit_a_ug": 1.01,
+    "vit_c_mg": 4.95,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC123": {
+    "calcium_mg": 33.52,
+    "folate_ug": 25.71,
+    "iron_mg": 0.86,
+    "magnesium_mg": 24.37,
+    "vit_a_ug": 0.7,
+    "vit_c_mg": 13.05,
+    "zinc_mg": 0.5
+  },
+  "indb:ASC124": {
+    "calcium_mg": 12.7,
+    "folate_ug": 11.91,
+    "iron_mg": 0.77,
+    "magnesium_mg": 29.94,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.2,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC125": {
+    "calcium_mg": 11.38,
+    "folate_ug": 3.06,
+    "iron_mg": 0.34,
+    "magnesium_mg": 11.13,
+    "vit_a_ug": 35.79,
+    "vit_c_mg": 0.06,
+    "zinc_mg": 0.32
+  },
+  "indb:ASC126": {
+    "calcium_mg": 101.52,
+    "folate_ug": 13.06,
+    "iron_mg": 0.59,
+    "magnesium_mg": 24.28,
+    "vit_a_ug": 7.93,
+    "vit_c_mg": 2.36,
+    "zinc_mg": 0.74
+  },
+  "indb:ASC127": {
+    "calcium_mg": 50.94,
+    "folate_ug": 18.01,
+    "iron_mg": 2.89,
+    "magnesium_mg": 58.32,
+    "vit_a_ug": 28.85,
+    "vit_c_mg": 0.66,
+    "zinc_mg": 1.13
+  },
+  "indb:ASC128": {
+    "calcium_mg": 18.93,
+    "folate_ug": 25.05,
+    "iron_mg": 0.92,
+    "magnesium_mg": 21.13,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 22.37,
+    "zinc_mg": 0.61
+  },
+  "indb:ASC129": {
+    "calcium_mg": 34.7,
+    "folate_ug": 38.95,
+    "iron_mg": 0.99,
+    "magnesium_mg": 18.99,
+    "vit_a_ug": 28.18,
+    "vit_c_mg": 19.18,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC130": {
+    "calcium_mg": 19.55,
+    "folate_ug": 9.62,
+    "iron_mg": 0.41,
+    "magnesium_mg": 9.21,
+    "vit_a_ug": 7.64,
+    "vit_c_mg": 8.63,
+    "zinc_mg": 0.12
+  },
+  "indb:ASC131": {
+    "calcium_mg": 58.57,
+    "folate_ug": 53.75,
+    "iron_mg": 1.23,
+    "magnesium_mg": 32.15,
+    "vit_a_ug": 41.16,
+    "vit_c_mg": 12.78,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC132": {
+    "calcium_mg": 152.68,
+    "folate_ug": 7.43,
+    "iron_mg": 0.25,
+    "magnesium_mg": 10.4,
+    "vit_a_ug": 92.91,
+    "vit_c_mg": 1.54,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC133": {
+    "calcium_mg": 122.01,
+    "folate_ug": 11.77,
+    "iron_mg": 0.54,
+    "magnesium_mg": 19.78,
+    "vit_a_ug": 60.18,
+    "vit_c_mg": 6.11,
+    "zinc_mg": 0.71
+  },
+  "indb:ASC134": {
+    "calcium_mg": 28.33,
+    "folate_ug": 33.17,
+    "iron_mg": 0.99,
+    "magnesium_mg": 21.67,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 28.5,
+    "zinc_mg": 0.39
+  },
+  "indb:ASC135": {
+    "calcium_mg": 26.1,
+    "folate_ug": 29.7,
+    "iron_mg": 0.89,
+    "magnesium_mg": 21.81,
+    "vit_a_ug": 1.21,
+    "vit_c_mg": 24.68,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC136": {
+    "calcium_mg": 99.3,
+    "folate_ug": 23.84,
+    "iron_mg": 0.79,
+    "magnesium_mg": 20.45,
+    "vit_a_ug": 61.17,
+    "vit_c_mg": 6.09,
+    "zinc_mg": 0.73
+  },
+  "indb:ASC138": {
+    "calcium_mg": 67.67,
+    "folate_ug": 23.02,
+    "iron_mg": 0.9,
+    "magnesium_mg": 21.93,
+    "vit_a_ug": 5.97,
+    "vit_c_mg": 6.25,
+    "zinc_mg": 0.67
+  },
+  "indb:ASC139": {
+    "calcium_mg": 55.28,
+    "folate_ug": 13.39,
+    "iron_mg": 0.82,
+    "magnesium_mg": 17.09,
+    "vit_a_ug": 24.04,
+    "vit_c_mg": 7.07,
+    "zinc_mg": 0.89
+  },
+  "indb:ASC140": {
+    "calcium_mg": 119.98,
+    "folate_ug": 11.86,
+    "iron_mg": 0.64,
+    "magnesium_mg": 18.11,
+    "vit_a_ug": 81.45,
+    "vit_c_mg": 0.82,
+    "zinc_mg": 0.8
+  },
+  "indb:ASC141": {
+    "calcium_mg": 53.67,
+    "folate_ug": 48.13,
+    "iron_mg": 1.28,
+    "magnesium_mg": 34.19,
+    "vit_a_ug": 45.57,
+    "vit_c_mg": 10.8,
+    "zinc_mg": 0.43
+  },
+  "indb:ASC142": {
+    "calcium_mg": 88.01,
+    "folate_ug": 14.22,
+    "iron_mg": 1.29,
+    "magnesium_mg": 27.53,
+    "vit_a_ug": 39.97,
+    "vit_c_mg": 0.43,
+    "zinc_mg": 0.8
+  },
+  "indb:ASC144": {
+    "calcium_mg": 8.0,
+    "folate_ug": 11.77,
+    "iron_mg": 0.68,
+    "magnesium_mg": 25.44,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.62
+  },
+  "indb:ASC146": {
+    "calcium_mg": 15.58,
+    "folate_ug": 17.05,
+    "iron_mg": 0.79,
+    "magnesium_mg": 26.62,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.75,
+    "zinc_mg": 0.5
+  },
+  "indb:ASC147": {
+    "calcium_mg": 116.04,
+    "folate_ug": 21.61,
+    "iron_mg": 1.39,
+    "magnesium_mg": 28.14,
+    "vit_a_ug": 11.68,
+    "vit_c_mg": 3.11,
+    "zinc_mg": 1.16
+  },
+  "indb:ASC149": {
+    "calcium_mg": 101.66,
+    "folate_ug": 36.43,
+    "iron_mg": 1.42,
+    "magnesium_mg": 29.55,
+    "vit_a_ug": 16.69,
+    "vit_c_mg": 12.59,
+    "zinc_mg": 1.09
+  },
+  "indb:ASC150": {
+    "calcium_mg": 14.76,
+    "folate_ug": 12.61,
+    "iron_mg": 1.11,
+    "magnesium_mg": 53.51,
+    "vit_a_ug": 146.44,
+    "vit_c_mg": 2.34,
+    "zinc_mg": 0.83
+  },
+  "indb:ASC151": {
+    "calcium_mg": 8.48,
+    "folate_ug": 10.1,
+    "iron_mg": 0.64,
+    "magnesium_mg": 19.19,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.02,
+    "zinc_mg": 0.3
+  },
+  "indb:ASC152": {
+    "calcium_mg": 10.24,
+    "folate_ug": 10.27,
+    "iron_mg": 0.72,
+    "magnesium_mg": 21.32,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.33,
+    "zinc_mg": 0.35
+  },
+  "indb:ASC153": {
+    "calcium_mg": 14.33,
+    "folate_ug": 32.43,
+    "iron_mg": 0.99,
+    "magnesium_mg": 21.16,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.45,
+    "zinc_mg": 0.5
+  },
+  "indb:ASC154": {
+    "calcium_mg": 27.08,
+    "folate_ug": 28.14,
+    "iron_mg": 1.89,
+    "magnesium_mg": 57.16,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.02,
+    "zinc_mg": 0.94
+  },
+  "indb:ASC155": {
+    "calcium_mg": 11.0,
+    "folate_ug": 13.55,
+    "iron_mg": 0.78,
+    "magnesium_mg": 19.72,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.37,
+    "zinc_mg": 0.36
+  },
+  "indb:ASC156": {
+    "calcium_mg": 13.58,
+    "folate_ug": 16.17,
+    "iron_mg": 0.68,
+    "magnesium_mg": 22.53,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.22,
+    "zinc_mg": 0.29
+  },
+  "indb:ASC157": {
+    "calcium_mg": 12.2,
+    "folate_ug": 14.07,
+    "iron_mg": 0.95,
+    "magnesium_mg": 12.74,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.22,
+    "zinc_mg": 0.35
+  },
+  "indb:ASC158": {
+    "calcium_mg": 18.98,
+    "folate_ug": 34.05,
+    "iron_mg": 0.95,
+    "magnesium_mg": 23.14,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.22,
+    "zinc_mg": 0.23
+  },
+  "indb:ASC159": {
+    "calcium_mg": 13.07,
+    "folate_ug": 15.21,
+    "iron_mg": 0.78,
+    "magnesium_mg": 21.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.03,
+    "zinc_mg": 0.33
+  },
+  "indb:ASC160": {
+    "calcium_mg": 38.13,
+    "folate_ug": 32.48,
+    "iron_mg": 1.05,
+    "magnesium_mg": 33.51,
+    "vit_a_ug": 7.52,
+    "vit_c_mg": 5.39,
+    "zinc_mg": 0.55
+  },
+  "indb:ASC161": {
+    "calcium_mg": 53.87,
+    "folate_ug": 72.87,
+    "iron_mg": 2.43,
+    "magnesium_mg": 55.36,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 12.62,
+    "zinc_mg": 1.04
+  },
+  "indb:ASC162": {
+    "calcium_mg": 30.61,
+    "folate_ug": 153.92,
+    "iron_mg": 1.82,
+    "magnesium_mg": 35.09,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.62,
+    "zinc_mg": 0.88
+  },
+  "indb:ASC163": {
+    "calcium_mg": 36.8,
+    "folate_ug": 72.37,
+    "iron_mg": 2.21,
+    "magnesium_mg": 68.62,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 12.62,
+    "zinc_mg": 1.05
+  },
+  "indb:ASC164": {
+    "calcium_mg": 65.13,
+    "folate_ug": 86.63,
+    "iron_mg": 2.79,
+    "magnesium_mg": 62.61,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 12.62,
+    "zinc_mg": 1.06
+  },
+  "indb:ASC165": {
+    "calcium_mg": 47.87,
+    "folate_ug": 93.63,
+    "iron_mg": 2.27,
+    "magnesium_mg": 58.61,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.62,
+    "zinc_mg": 0.87
+  },
+  "indb:ASC167": {
+    "calcium_mg": 30.24,
+    "folate_ug": 26.51,
+    "iron_mg": 1.24,
+    "magnesium_mg": 32.16,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.91,
+    "zinc_mg": 0.47
+  },
+  "indb:ASC169": {
+    "calcium_mg": 40.77,
+    "folate_ug": 155.5,
+    "iron_mg": 1.94,
+    "magnesium_mg": 38.76,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.3,
+    "zinc_mg": 0.93
+  },
+  "indb:ASC170": {
+    "calcium_mg": 16.54,
+    "folate_ug": 16.81,
+    "iron_mg": 0.88,
+    "magnesium_mg": 17.45,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 15.12,
+    "zinc_mg": 0.23
+  },
+  "indb:ASC171": {
+    "calcium_mg": 22.87,
+    "folate_ug": 31.83,
+    "iron_mg": 1.07,
+    "magnesium_mg": 25.22,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 34.77,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC172": {
+    "calcium_mg": 16.45,
+    "folate_ug": 26.4,
+    "iron_mg": 0.86,
+    "magnesium_mg": 22.01,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 53.9,
+    "zinc_mg": 0.25
+  },
+  "indb:ASC173": {
+    "calcium_mg": 45.5,
+    "folate_ug": 45.68,
+    "iron_mg": 1.1,
+    "magnesium_mg": 28.59,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 32.99,
+    "zinc_mg": 0.48
+  },
+  "indb:ASC174": {
+    "calcium_mg": 128.83,
+    "folate_ug": 42.81,
+    "iron_mg": 2.72,
+    "magnesium_mg": 37.1,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 27.17,
+    "zinc_mg": 0.38
+  },
+  "indb:ASC175": {
+    "calcium_mg": 107.8,
+    "folate_ug": 35.81,
+    "iron_mg": 2.53,
+    "magnesium_mg": 38.24,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 33.66,
+    "zinc_mg": 0.37
+  },
+  "indb:ASC177": {
+    "calcium_mg": 17.85,
+    "folate_ug": 28.37,
+    "iron_mg": 0.48,
+    "magnesium_mg": 20.02,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.38,
+    "zinc_mg": 0.23
+  },
+  "indb:ASC178": {
+    "calcium_mg": 17.2,
+    "folate_ug": 14.85,
+    "iron_mg": 0.83,
+    "magnesium_mg": 26.89,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 21.96,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC179": {
+    "calcium_mg": 51.92,
+    "folate_ug": 50.73,
+    "iron_mg": 1.34,
+    "magnesium_mg": 40.93,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.03,
+    "zinc_mg": 0.44
+  },
+  "indb:ASC180": {
+    "calcium_mg": 35.37,
+    "folate_ug": 40.01,
+    "iron_mg": 1.33,
+    "magnesium_mg": 32.97,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 34.63,
+    "zinc_mg": 0.4
+  },
+  "indb:ASC181": {
+    "calcium_mg": 48.63,
+    "folate_ug": 36.22,
+    "iron_mg": 0.84,
+    "magnesium_mg": 26.35,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.55,
+    "zinc_mg": 0.29
+  },
+  "indb:ASC182": {
+    "calcium_mg": 50.65,
+    "folate_ug": 18.65,
+    "iron_mg": 0.82,
+    "magnesium_mg": 22.89,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.48,
+    "zinc_mg": 0.26
+  },
+  "indb:ASC183": {
+    "calcium_mg": 33.74,
+    "folate_ug": 29.21,
+    "iron_mg": 0.82,
+    "magnesium_mg": 27.59,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 16.97,
+    "zinc_mg": 0.25
+  },
+  "indb:ASC184": {
+    "calcium_mg": 86.89,
+    "folate_ug": 57.89,
+    "iron_mg": 1.18,
+    "magnesium_mg": 64.47,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.5,
+    "zinc_mg": 0.47
+  },
+  "indb:ASC185": {
+    "calcium_mg": 20.21,
+    "folate_ug": 28.63,
+    "iron_mg": 0.59,
+    "magnesium_mg": 18.75,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 15.05,
+    "zinc_mg": 0.22
+  },
+  "indb:ASC186": {
+    "calcium_mg": 15.17,
+    "folate_ug": 30.56,
+    "iron_mg": 0.61,
+    "magnesium_mg": 18.8,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 59.16,
+    "zinc_mg": 0.24
+  },
+  "indb:ASC187": {
+    "calcium_mg": 24.37,
+    "folate_ug": 30.89,
+    "iron_mg": 0.75,
+    "magnesium_mg": 23.6,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.04,
+    "zinc_mg": 0.25
+  },
+  "indb:ASC189": {
+    "calcium_mg": 59.16,
+    "folate_ug": 27.61,
+    "iron_mg": 0.62,
+    "magnesium_mg": 18.83,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.83,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC190": {
+    "calcium_mg": 21.1,
+    "folate_ug": 31.77,
+    "iron_mg": 1.02,
+    "magnesium_mg": 27.53,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 25.24,
+    "zinc_mg": 0.56
+  },
+  "indb:ASC191": {
+    "calcium_mg": 105.2,
+    "folate_ug": 45.8,
+    "iron_mg": 1.08,
+    "magnesium_mg": 27.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 21.07,
+    "zinc_mg": 1.01
+  },
+  "indb:ASC192": {
+    "calcium_mg": 22.7,
+    "folate_ug": 30.47,
+    "iron_mg": 0.97,
+    "magnesium_mg": 26.49,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 21.07,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC193": {
+    "calcium_mg": 24.48,
+    "folate_ug": 38.85,
+    "iron_mg": 1.2,
+    "magnesium_mg": 30.42,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 27.99,
+    "zinc_mg": 0.71
+  },
+  "indb:ASC194": {
+    "calcium_mg": 23.62,
+    "folate_ug": 38.02,
+    "iron_mg": 1.2,
+    "magnesium_mg": 30.16,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 27.02,
+    "zinc_mg": 0.71
+  },
+  "indb:ASC195": {
+    "calcium_mg": 189.06,
+    "folate_ug": 47.23,
+    "iron_mg": 0.81,
+    "magnesium_mg": 21.83,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 9.9,
+    "zinc_mg": 1.18
+  },
+  "indb:ASC196": {
+    "calcium_mg": 26.59,
+    "folate_ug": 22.46,
+    "iron_mg": 1.71,
+    "magnesium_mg": 21.82,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 19.77,
+    "zinc_mg": 0.29
+  },
+  "indb:ASC197": {
+    "calcium_mg": 39.65,
+    "folate_ug": 19.82,
+    "iron_mg": 0.75,
+    "magnesium_mg": 19.19,
+    "vit_a_ug": 3.02,
+    "vit_c_mg": 12.25,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC208": {
+    "calcium_mg": 80.2,
+    "folate_ug": 25.52,
+    "iron_mg": 0.62,
+    "magnesium_mg": 19.93,
+    "vit_a_ug": 32.53,
+    "vit_c_mg": 15.55,
+    "zinc_mg": 0.52
+  },
+  "indb:ASC209": {
+    "calcium_mg": 24.61,
+    "folate_ug": 35.56,
+    "iron_mg": 0.83,
+    "magnesium_mg": 20.87,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 33.08,
+    "zinc_mg": 0.29
+  },
+  "indb:ASC210": {
+    "calcium_mg": 78.63,
+    "folate_ug": 52.72,
+    "iron_mg": 1.16,
+    "magnesium_mg": 35.62,
+    "vit_a_ug": 26.67,
+    "vit_c_mg": 18.64,
+    "zinc_mg": 0.5
+  },
+  "indb:ASC211": {
+    "calcium_mg": 90.06,
+    "folate_ug": 12.75,
+    "iron_mg": 0.5,
+    "magnesium_mg": 21.18,
+    "vit_a_ug": 86.95,
+    "vit_c_mg": 15.15,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC212": {
+    "calcium_mg": 85.59,
+    "folate_ug": 33.41,
+    "iron_mg": 0.76,
+    "magnesium_mg": 25.04,
+    "vit_a_ug": 47.78,
+    "vit_c_mg": 19.09,
+    "zinc_mg": 0.77
+  },
+  "indb:ASC213": {
+    "calcium_mg": 26.24,
+    "folate_ug": 24.14,
+    "iron_mg": 0.32,
+    "magnesium_mg": 15.57,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 15.87,
+    "zinc_mg": 0.24
+  },
+  "indb:ASC215": {
+    "calcium_mg": 113.25,
+    "folate_ug": 90.37,
+    "iron_mg": 1.85,
+    "magnesium_mg": 54.13,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.38,
+    "zinc_mg": 0.68
+  },
+  "indb:ASC217": {
+    "calcium_mg": 134.41,
+    "folate_ug": 90.78,
+    "iron_mg": 2.43,
+    "magnesium_mg": 55.11,
+    "vit_a_ug": 50.77,
+    "vit_c_mg": 42.12,
+    "zinc_mg": 0.65
+  },
+  "indb:ASC219": {
+    "calcium_mg": 31.9,
+    "folate_ug": 32.27,
+    "iron_mg": 1.01,
+    "magnesium_mg": 36.4,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 28.25,
+    "zinc_mg": 0.4
+  },
+  "indb:ASC220": {
+    "calcium_mg": 103.88,
+    "folate_ug": 26.19,
+    "iron_mg": 0.46,
+    "magnesium_mg": 18.73,
+    "vit_a_ug": 12.07,
+    "vit_c_mg": 2.33,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC221": {
+    "calcium_mg": 125.38,
+    "folate_ug": 30.3,
+    "iron_mg": 0.62,
+    "magnesium_mg": 18.29,
+    "vit_a_ug": 92.19,
+    "vit_c_mg": 11.89,
+    "zinc_mg": 0.76
+  },
+  "indb:ASC222": {
+    "calcium_mg": 170.59,
+    "folate_ug": 41.32,
+    "iron_mg": 0.85,
+    "magnesium_mg": 23.01,
+    "vit_a_ug": 45.94,
+    "vit_c_mg": 11.49,
+    "zinc_mg": 1.06
+  },
+  "indb:ASC223": {
+    "calcium_mg": 183.96,
+    "folate_ug": 38.2,
+    "iron_mg": 0.77,
+    "magnesium_mg": 22.08,
+    "vit_a_ug": 37.62,
+    "vit_c_mg": 7.03,
+    "zinc_mg": 1.06
+  },
+  "indb:ASC226": {
+    "calcium_mg": 91.53,
+    "folate_ug": 36.81,
+    "iron_mg": 0.65,
+    "magnesium_mg": 22.4,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 26.98,
+    "zinc_mg": 0.66
+  },
+  "indb:ASC227": {
+    "calcium_mg": 112.33,
+    "folate_ug": 15.4,
+    "iron_mg": 1.77,
+    "magnesium_mg": 21.0,
+    "vit_a_ug": 3.56,
+    "vit_c_mg": 5.26,
+    "zinc_mg": 0.3
+  },
+  "indb:ASC228": {
+    "calcium_mg": 96.88,
+    "folate_ug": 80.52,
+    "iron_mg": 2.38,
+    "magnesium_mg": 54.93,
+    "vit_a_ug": 1.73,
+    "vit_c_mg": 18.13,
+    "zinc_mg": 0.38
+  },
+  "indb:ASC229": {
+    "calcium_mg": 35.6,
+    "folate_ug": 24.76,
+    "iron_mg": 1.35,
+    "magnesium_mg": 27.29,
+    "vit_a_ug": 2.68,
+    "vit_c_mg": 16.18,
+    "zinc_mg": 1.48
+  },
+  "indb:ASC230": {
+    "calcium_mg": 49.89,
+    "folate_ug": 15.98,
+    "iron_mg": 1.25,
+    "magnesium_mg": 22.07,
+    "vit_a_ug": 19.41,
+    "vit_c_mg": 5.87,
+    "zinc_mg": 1.65
+  },
+  "indb:ASC231": {
+    "calcium_mg": 52.53,
+    "folate_ug": 7.39,
+    "iron_mg": 0.85,
+    "magnesium_mg": 15.88,
+    "vit_a_ug": 18.05,
+    "vit_c_mg": 1.06,
+    "zinc_mg": 1.14
+  },
+  "indb:ASC232": {
+    "calcium_mg": 88.61,
+    "folate_ug": 2.81,
+    "iron_mg": 1.66,
+    "magnesium_mg": 8.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.04,
+    "zinc_mg": 0.1
+  },
+  "indb:ASC233": {
+    "calcium_mg": 28.24,
+    "folate_ug": 5.25,
+    "iron_mg": 0.93,
+    "magnesium_mg": 17.47,
+    "vit_a_ug": 3.31,
+    "vit_c_mg": 0.04,
+    "zinc_mg": 0.47
+  },
+  "indb:ASC234": {
+    "calcium_mg": 118.61,
+    "folate_ug": 20.46,
+    "iron_mg": 1.63,
+    "magnesium_mg": 18.38,
+    "vit_a_ug": 110.97,
+    "vit_c_mg": 2.25,
+    "zinc_mg": 0.5
+  },
+  "indb:ASC239": {
+    "calcium_mg": 21.3,
+    "folate_ug": 11.21,
+    "iron_mg": 0.84,
+    "magnesium_mg": 20.37,
+    "vit_a_ug": 36.13,
+    "vit_c_mg": 10.31,
+    "zinc_mg": 1.35
+  },
+  "indb:ASC240": {
+    "calcium_mg": 27.29,
+    "folate_ug": 15.61,
+    "iron_mg": 0.87,
+    "magnesium_mg": 21.89,
+    "vit_a_ug": 4.07,
+    "vit_c_mg": 6.77,
+    "zinc_mg": 0.56
+  },
+  "indb:ASC241": {
+    "calcium_mg": 44.33,
+    "folate_ug": 12.68,
+    "iron_mg": 0.9,
+    "magnesium_mg": 22.02,
+    "vit_a_ug": 8.72,
+    "vit_c_mg": 2.74,
+    "zinc_mg": 0.71
+  },
+  "indb:ASC242": {
+    "calcium_mg": 25.28,
+    "folate_ug": 14.84,
+    "iron_mg": 0.92,
+    "magnesium_mg": 23.27,
+    "vit_a_ug": 48.98,
+    "vit_c_mg": 11.86,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC244": {
+    "calcium_mg": 12.97,
+    "folate_ug": 13.33,
+    "iron_mg": 0.66,
+    "magnesium_mg": 16.48,
+    "vit_a_ug": 2.7,
+    "vit_c_mg": 14.27,
+    "zinc_mg": 0.39
+  },
+  "indb:ASC245": {
+    "calcium_mg": 16.09,
+    "folate_ug": 14.07,
+    "iron_mg": 0.64,
+    "magnesium_mg": 17.77,
+    "vit_a_ug": 3.52,
+    "vit_c_mg": 8.71,
+    "zinc_mg": 0.49
+  },
+  "indb:ASC246": {
+    "calcium_mg": 52.06,
+    "folate_ug": 15.93,
+    "iron_mg": 1.09,
+    "magnesium_mg": 24.11,
+    "vit_a_ug": 2.63,
+    "vit_c_mg": 8.85,
+    "zinc_mg": 0.53
+  },
+  "indb:ASC250": {
+    "calcium_mg": 115.64,
+    "folate_ug": 8.3,
+    "iron_mg": 0.26,
+    "magnesium_mg": 16.84,
+    "vit_a_ug": 43.9,
+    "vit_c_mg": 2.82,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC251": {
+    "calcium_mg": 31.98,
+    "folate_ug": 13.02,
+    "iron_mg": 1.41,
+    "magnesium_mg": 35.5,
+    "vit_a_ug": 11.51,
+    "vit_c_mg": 2.54,
+    "zinc_mg": 0.63
+  },
+  "indb:ASC252": {
+    "calcium_mg": 37.27,
+    "folate_ug": 11.79,
+    "iron_mg": 0.46,
+    "magnesium_mg": 24.8,
+    "vit_a_ug": 19.21,
+    "vit_c_mg": 8.42,
+    "zinc_mg": 0.43
+  },
+  "indb:ASC253": {
+    "calcium_mg": 103.05,
+    "folate_ug": 26.04,
+    "iron_mg": 0.84,
+    "magnesium_mg": 22.73,
+    "vit_a_ug": 31.24,
+    "vit_c_mg": 9.81,
+    "zinc_mg": 0.61
+  },
+  "indb:ASC254": {
+    "calcium_mg": 34.92,
+    "folate_ug": 32.96,
+    "iron_mg": 1.23,
+    "magnesium_mg": 24.52,
+    "vit_a_ug": 50.62,
+    "vit_c_mg": 15.66,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC255": {
+    "calcium_mg": 66.74,
+    "folate_ug": 26.21,
+    "iron_mg": 0.81,
+    "magnesium_mg": 20.16,
+    "vit_a_ug": 33.49,
+    "vit_c_mg": 17.98,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC256": {
+    "calcium_mg": 36.84,
+    "folate_ug": 30.29,
+    "iron_mg": 1.51,
+    "magnesium_mg": 21.3,
+    "vit_a_ug": 66.85,
+    "vit_c_mg": 11.53,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC257": {
+    "calcium_mg": 61.03,
+    "folate_ug": 31.73,
+    "iron_mg": 1.12,
+    "magnesium_mg": 27.74,
+    "vit_a_ug": 22.41,
+    "vit_c_mg": 13.28,
+    "zinc_mg": 0.65
+  },
+  "indb:ASC258": {
+    "calcium_mg": 51.63,
+    "folate_ug": 62.14,
+    "iron_mg": 2.13,
+    "magnesium_mg": 49.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.02,
+    "zinc_mg": 0.78
+  },
+  "indb:ASC259": {
+    "calcium_mg": 54.56,
+    "folate_ug": 24.42,
+    "iron_mg": 1.45,
+    "magnesium_mg": 22.92,
+    "vit_a_ug": 4.12,
+    "vit_c_mg": 13.67,
+    "zinc_mg": 0.39
+  },
+  "indb:ASC260": {
+    "calcium_mg": 32.37,
+    "folate_ug": 29.23,
+    "iron_mg": 0.86,
+    "magnesium_mg": 17.76,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 25.13,
+    "zinc_mg": 0.23
+  },
+  "indb:ASC261": {
+    "calcium_mg": 65.51,
+    "folate_ug": 40.08,
+    "iron_mg": 1.35,
+    "magnesium_mg": 32.94,
+    "vit_a_ug": 17.41,
+    "vit_c_mg": 17.52,
+    "zinc_mg": 0.67
+  },
+  "indb:ASC262": {
+    "calcium_mg": 25.61,
+    "folate_ug": 22.34,
+    "iron_mg": 0.99,
+    "magnesium_mg": 21.31,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 24.91,
+    "zinc_mg": 0.3
+  },
+  "indb:ASC263": {
+    "calcium_mg": 29.29,
+    "folate_ug": 16.48,
+    "iron_mg": 1.07,
+    "magnesium_mg": 19.23,
+    "vit_a_ug": 29.03,
+    "vit_c_mg": 8.69,
+    "zinc_mg": 0.3
+  },
+  "indb:ASC264": {
+    "calcium_mg": 37.0,
+    "folate_ug": 27.53,
+    "iron_mg": 0.63,
+    "magnesium_mg": 13.13,
+    "vit_a_ug": 22.92,
+    "vit_c_mg": 15.07,
+    "zinc_mg": 0.22
+  },
+  "indb:ASC265": {
+    "calcium_mg": 25.93,
+    "folate_ug": 14.93,
+    "iron_mg": 0.81,
+    "magnesium_mg": 17.56,
+    "vit_a_ug": 14.36,
+    "vit_c_mg": 17.25,
+    "zinc_mg": 0.18
+  },
+  "indb:ASC266": {
+    "calcium_mg": 15.36,
+    "folate_ug": 12.26,
+    "iron_mg": 0.51,
+    "magnesium_mg": 3.69,
+    "vit_a_ug": 58.67,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.21
+  },
+  "indb:ASC267": {
+    "calcium_mg": 6.47,
+    "folate_ug": 4.93,
+    "iron_mg": 0.25,
+    "magnesium_mg": 2.55,
+    "vit_a_ug": 19.3,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.16
+  },
+  "indb:ASC268": {
+    "calcium_mg": 9.11,
+    "folate_ug": 13.54,
+    "iron_mg": 0.45,
+    "magnesium_mg": 6.67,
+    "vit_a_ug": 49.11,
+    "vit_c_mg": 11.83,
+    "zinc_mg": 0.17
+  },
+  "indb:ASC269": {
+    "calcium_mg": 120.62,
+    "folate_ug": 19.57,
+    "iron_mg": 0.26,
+    "magnesium_mg": 18.22,
+    "vit_a_ug": 15.76,
+    "vit_c_mg": 8.47,
+    "zinc_mg": 0.5
+  },
+  "indb:ASC270": {
+    "calcium_mg": 174.6,
+    "folate_ug": 29.9,
+    "iron_mg": 0.74,
+    "magnesium_mg": 49.52,
+    "vit_a_ug": 22.83,
+    "vit_c_mg": 2.11,
+    "zinc_mg": 1.11
+  },
+  "indb:ASC271": {
+    "calcium_mg": 139.44,
+    "folate_ug": 17.68,
+    "iron_mg": 0.86,
+    "magnesium_mg": 18.57,
+    "vit_a_ug": 18.34,
+    "vit_c_mg": 2.35,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC272": {
+    "calcium_mg": 138.26,
+    "folate_ug": 25.87,
+    "iron_mg": 0.23,
+    "magnesium_mg": 17.56,
+    "vit_a_ug": 18.34,
+    "vit_c_mg": 3.12,
+    "zinc_mg": 0.52
+  },
+  "indb:ASC273": {
+    "calcium_mg": 138.58,
+    "folate_ug": 17.63,
+    "iron_mg": 0.29,
+    "magnesium_mg": 20.66,
+    "vit_a_ug": 18.34,
+    "vit_c_mg": 3.7,
+    "zinc_mg": 0.53
+  },
+  "indb:ASC274": {
+    "calcium_mg": 142.57,
+    "folate_ug": 53.76,
+    "iron_mg": 1.04,
+    "magnesium_mg": 38.85,
+    "vit_a_ug": 15.76,
+    "vit_c_mg": 10.86,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC275": {
+    "calcium_mg": 198.22,
+    "folate_ug": 19.7,
+    "iron_mg": 0.37,
+    "magnesium_mg": 22.5,
+    "vit_a_ug": 26.75,
+    "vit_c_mg": 2.81,
+    "zinc_mg": 0.71
+  },
+  "indb:ASC276": {
+    "calcium_mg": 132.31,
+    "folate_ug": 17.14,
+    "iron_mg": 0.34,
+    "magnesium_mg": 21.94,
+    "vit_a_ug": 17.76,
+    "vit_c_mg": 9.72,
+    "zinc_mg": 0.56
+  },
+  "indb:ASC278": {
+    "calcium_mg": 108.91,
+    "folate_ug": 12.97,
+    "iron_mg": 0.21,
+    "magnesium_mg": 16.72,
+    "vit_a_ug": 14.58,
+    "vit_c_mg": 2.71,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC281": {
+    "calcium_mg": 54.74,
+    "folate_ug": 5.61,
+    "iron_mg": 2.71,
+    "magnesium_mg": 46.27,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.54,
+    "zinc_mg": 0.23
+  },
+  "indb:ASC282": {
+    "calcium_mg": 75.57,
+    "folate_ug": 4.87,
+    "iron_mg": 0.17,
+    "magnesium_mg": 7.33,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.26,
+    "zinc_mg": 0.25
+  },
+  "indb:ASC283": {
+    "calcium_mg": 111.64,
+    "folate_ug": 8.55,
+    "iron_mg": 0.28,
+    "magnesium_mg": 13.39,
+    "vit_a_ug": 6.63,
+    "vit_c_mg": 1.82,
+    "zinc_mg": 0.34
+  },
+  "indb:ASC285": {
+    "calcium_mg": 104.8,
+    "folate_ug": 7.01,
+    "iron_mg": 0.3,
+    "magnesium_mg": 10.67,
+    "vit_a_ug": 7.93,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.35
+  },
+  "indb:ASC286": {
+    "calcium_mg": 105.99,
+    "folate_ug": 7.61,
+    "iron_mg": 0.34,
+    "magnesium_mg": 10.71,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.76,
+    "zinc_mg": 0.4
+  },
+  "indb:ASC287": {
+    "calcium_mg": 144.66,
+    "folate_ug": 14.45,
+    "iron_mg": 0.26,
+    "magnesium_mg": 10.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.75,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC288": {
+    "calcium_mg": 102.74,
+    "folate_ug": 13.17,
+    "iron_mg": 0.24,
+    "magnesium_mg": 10.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.82,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC289": {
+    "calcium_mg": 100.12,
+    "folate_ug": 9.66,
+    "iron_mg": 0.28,
+    "magnesium_mg": 10.8,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.57,
+    "zinc_mg": 0.32
+  },
+  "indb:ASC290": {
+    "calcium_mg": 101.75,
+    "folate_ug": 12.11,
+    "iron_mg": 0.3,
+    "magnesium_mg": 11.22,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.86,
+    "zinc_mg": 0.33
+  },
+  "indb:ASC291": {
+    "calcium_mg": 75.66,
+    "folate_ug": 7.97,
+    "iron_mg": 0.28,
+    "magnesium_mg": 11.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.25,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC292": {
+    "calcium_mg": 104.57,
+    "folate_ug": 7.01,
+    "iron_mg": 0.23,
+    "magnesium_mg": 11.53,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.74,
+    "zinc_mg": 0.39
+  },
+  "indb:ASC293": {
+    "calcium_mg": 11.77,
+    "folate_ug": 4.99,
+    "iron_mg": 0.65,
+    "magnesium_mg": 13.08,
+    "vit_a_ug": 115.52,
+    "vit_c_mg": 0.03,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC294": {
+    "calcium_mg": 18.64,
+    "folate_ug": 7.58,
+    "iron_mg": 0.98,
+    "magnesium_mg": 20.88,
+    "vit_a_ug": 187.59,
+    "vit_c_mg": 0.02,
+    "zinc_mg": 0.69
+  },
+  "indb:ASC295": {
+    "calcium_mg": 106.94,
+    "folate_ug": 26.7,
+    "iron_mg": 0.76,
+    "magnesium_mg": 22.98,
+    "vit_a_ug": 54.94,
+    "vit_c_mg": 3.89,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC296": {
+    "calcium_mg": 35.77,
+    "folate_ug": 25.57,
+    "iron_mg": 1.45,
+    "magnesium_mg": 7.93,
+    "vit_a_ug": 159.92,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.69
+  },
+  "indb:ASC297": {
+    "calcium_mg": 14.15,
+    "folate_ug": 13.11,
+    "iron_mg": 0.63,
+    "magnesium_mg": 25.15,
+    "vit_a_ug": 23.34,
+    "vit_c_mg": 18.34,
+    "zinc_mg": 0.3
+  },
+  "indb:ASC298": {
+    "calcium_mg": 24.34,
+    "folate_ug": 17.99,
+    "iron_mg": 0.63,
+    "magnesium_mg": 19.35,
+    "vit_a_ug": 35.68,
+    "vit_c_mg": 5.21,
+    "zinc_mg": 0.25
+  },
+  "indb:ASC299": {
+    "calcium_mg": 110.4,
+    "folate_ug": 36.19,
+    "iron_mg": 1.51,
+    "magnesium_mg": 46.78,
+    "vit_a_ug": 130.49,
+    "vit_c_mg": 0.03,
+    "zinc_mg": 1.05
+  },
+  "indb:ASC300": {
+    "calcium_mg": 88.12,
+    "folate_ug": 15.17,
+    "iron_mg": 0.51,
+    "magnesium_mg": 8.22,
+    "vit_a_ug": 42.67,
+    "vit_c_mg": 1.3,
+    "zinc_mg": 0.49
+  },
+  "indb:ASC301": {
+    "calcium_mg": 95.32,
+    "folate_ug": 16.53,
+    "iron_mg": 0.54,
+    "magnesium_mg": 8.82,
+    "vit_a_ug": 46.48,
+    "vit_c_mg": 1.42,
+    "zinc_mg": 0.53
+  },
+  "indb:ASC302": {
+    "calcium_mg": 95.82,
+    "folate_ug": 14.96,
+    "iron_mg": 0.49,
+    "magnesium_mg": 8.73,
+    "vit_a_ug": 39.68,
+    "vit_c_mg": 1.45,
+    "zinc_mg": 0.49
+  },
+  "indb:ASC304": {
+    "calcium_mg": 84.24,
+    "folate_ug": 11.79,
+    "iron_mg": 0.47,
+    "magnesium_mg": 13.63,
+    "vit_a_ug": 125.74,
+    "vit_c_mg": 1.1,
+    "zinc_mg": 0.49
+  },
+  "indb:ASC305": {
+    "calcium_mg": 67.17,
+    "folate_ug": 31.2,
+    "iron_mg": 0.39,
+    "magnesium_mg": 9.6,
+    "vit_a_ug": 101.48,
+    "vit_c_mg": 9.86,
+    "zinc_mg": 0.35
+  },
+  "indb:ASC307": {
+    "calcium_mg": 93.35,
+    "folate_ug": 4.85,
+    "iron_mg": 0.36,
+    "magnesium_mg": 6.73,
+    "vit_a_ug": 90.58,
+    "vit_c_mg": 1.25,
+    "zinc_mg": 0.26
+  },
+  "indb:ASC308": {
+    "calcium_mg": 87.32,
+    "folate_ug": 9.56,
+    "iron_mg": 0.35,
+    "magnesium_mg": 11.98,
+    "vit_a_ug": 125.11,
+    "vit_c_mg": 1.2,
+    "zinc_mg": 0.43
+  },
+  "indb:ASC309": {
+    "calcium_mg": 59.81,
+    "folate_ug": 13.55,
+    "iron_mg": 0.56,
+    "magnesium_mg": 7.4,
+    "vit_a_ug": 164.56,
+    "vit_c_mg": 5.44,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC310": {
+    "calcium_mg": 59.04,
+    "folate_ug": 15.55,
+    "iron_mg": 0.65,
+    "magnesium_mg": 8.23,
+    "vit_a_ug": 159.84,
+    "vit_c_mg": 7.85,
+    "zinc_mg": 0.4
+  },
+  "indb:ASC311": {
+    "calcium_mg": 70.6,
+    "folate_ug": 14.12,
+    "iron_mg": 0.58,
+    "magnesium_mg": 7.7,
+    "vit_a_ug": 179.31,
+    "vit_c_mg": 0.6,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC312": {
+    "calcium_mg": 71.55,
+    "folate_ug": 14.48,
+    "iron_mg": 0.71,
+    "magnesium_mg": 14.67,
+    "vit_a_ug": 177.27,
+    "vit_c_mg": 0.59,
+    "zinc_mg": 0.55
+  },
+  "indb:ASC313": {
+    "calcium_mg": 67.23,
+    "folate_ug": 14.68,
+    "iron_mg": 0.61,
+    "magnesium_mg": 7.64,
+    "vit_a_ug": 193.07,
+    "vit_c_mg": 0.5,
+    "zinc_mg": 0.48
+  },
+  "indb:ASC314": {
+    "calcium_mg": 33.76,
+    "folate_ug": 9.65,
+    "iron_mg": 0.48,
+    "magnesium_mg": 8.41,
+    "vit_a_ug": 66.99,
+    "vit_c_mg": 3.97,
+    "zinc_mg": 0.28
+  },
+  "indb:ASC315": {
+    "calcium_mg": 54.59,
+    "folate_ug": 15.03,
+    "iron_mg": 0.97,
+    "magnesium_mg": 26.66,
+    "vit_a_ug": 167.28,
+    "vit_c_mg": 0.33,
+    "zinc_mg": 0.68
+  },
+  "indb:ASC316": {
+    "calcium_mg": 51.38,
+    "folate_ug": 39.67,
+    "iron_mg": 0.35,
+    "magnesium_mg": 10.48,
+    "vit_a_ug": 125.16,
+    "vit_c_mg": 15.32,
+    "zinc_mg": 0.2
+  },
+  "indb:ASC317": {
+    "calcium_mg": 35.0,
+    "folate_ug": 11.85,
+    "iron_mg": 0.41,
+    "magnesium_mg": 8.47,
+    "vit_a_ug": 81.63,
+    "vit_c_mg": 22.32,
+    "zinc_mg": 0.12
+  },
+  "indb:ASC318": {
+    "calcium_mg": 34.95,
+    "folate_ug": 11.35,
+    "iron_mg": 0.53,
+    "magnesium_mg": 9.65,
+    "vit_a_ug": 77.08,
+    "vit_c_mg": 9.99,
+    "zinc_mg": 0.27
+  },
+  "indb:ASC319": {
+    "calcium_mg": 48.72,
+    "folate_ug": 9.82,
+    "iron_mg": 0.47,
+    "magnesium_mg": 8.37,
+    "vit_a_ug": 46.81,
+    "vit_c_mg": 6.61,
+    "zinc_mg": 0.31
+  },
+  "indb:ASC320": {
+    "calcium_mg": 101.33,
+    "folate_ug": 13.36,
+    "iron_mg": 0.42,
+    "magnesium_mg": 8.74,
+    "vit_a_ug": 31.13,
+    "vit_c_mg": 1.72,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC321": {
+    "calcium_mg": 111.86,
+    "folate_ug": 6.92,
+    "iron_mg": 0.2,
+    "magnesium_mg": 10.63,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.87,
+    "zinc_mg": 0.35
+  },
+  "indb:ASC322": {
+    "calcium_mg": 21.15,
+    "folate_ug": 14.81,
+    "iron_mg": 0.55,
+    "magnesium_mg": 11.23,
+    "vit_a_ug": 138.8,
+    "vit_c_mg": 20.23,
+    "zinc_mg": 0.23
+  },
+  "indb:ASC323": {
+    "calcium_mg": 85.43,
+    "folate_ug": 11.02,
+    "iron_mg": 0.37,
+    "magnesium_mg": 8.94,
+    "vit_a_ug": 22.1,
+    "vit_c_mg": 1.35,
+    "zinc_mg": 0.41
+  },
+  "indb:ASC324": {
+    "calcium_mg": 226.11,
+    "folate_ug": 50.13,
+    "iron_mg": 0.87,
+    "magnesium_mg": 19.03,
+    "vit_a_ug": 148.35,
+    "vit_c_mg": 0.25,
+    "zinc_mg": 1.53
+  },
+  "indb:ASC325": {
+    "calcium_mg": 64.56,
+    "folate_ug": 10.91,
+    "iron_mg": 0.6,
+    "magnesium_mg": 12.04,
+    "vit_a_ug": 98.78,
+    "vit_c_mg": 0.45,
+    "zinc_mg": 0.39
+  },
+  "indb:ASC326": {
+    "calcium_mg": 105.54,
+    "folate_ug": 17.38,
+    "iron_mg": 0.9,
+    "magnesium_mg": 19.86,
+    "vit_a_ug": 52.72,
+    "vit_c_mg": 1.28,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC327": {
+    "calcium_mg": 78.26,
+    "folate_ug": 14.32,
+    "iron_mg": 0.53,
+    "magnesium_mg": 9.24,
+    "vit_a_ug": 50.24,
+    "vit_c_mg": 2.49,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC328": {
+    "calcium_mg": 26.05,
+    "folate_ug": 11.55,
+    "iron_mg": 0.68,
+    "magnesium_mg": 10.27,
+    "vit_a_ug": 143.99,
+    "vit_c_mg": 7.23,
+    "zinc_mg": 0.35
+  },
+  "indb:ASC329": {
+    "calcium_mg": 34.69,
+    "folate_ug": 14.26,
+    "iron_mg": 1.54,
+    "magnesium_mg": 40.61,
+    "vit_a_ug": 84.78,
+    "vit_c_mg": 2.83,
+    "zinc_mg": 0.75
+  },
+  "indb:ASC330": {
+    "calcium_mg": 49.24,
+    "folate_ug": 3.6,
+    "iron_mg": 0.18,
+    "magnesium_mg": 6.11,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.98,
+    "zinc_mg": 0.17
+  },
+  "indb:ASC331": {
+    "calcium_mg": 9.43,
+    "folate_ug": 1.79,
+    "iron_mg": 0.18,
+    "magnesium_mg": 4.93,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.72,
+    "zinc_mg": 0.06
+  },
+  "indb:ASC332": {
+    "calcium_mg": 53.81,
+    "folate_ug": 25.13,
+    "iron_mg": 1.03,
+    "magnesium_mg": 9.92,
+    "vit_a_ug": 128.26,
+    "vit_c_mg": 5.75,
+    "zinc_mg": 0.65
+  },
+  "indb:ASC333": {
+    "calcium_mg": 60.19,
+    "folate_ug": 21.55,
+    "iron_mg": 1.08,
+    "magnesium_mg": 17.64,
+    "vit_a_ug": 111.78,
+    "vit_c_mg": 0.64,
+    "zinc_mg": 0.73
+  },
+  "indb:ASC334": {
+    "calcium_mg": 63.2,
+    "folate_ug": 22.59,
+    "iron_mg": 0.93,
+    "magnesium_mg": 9.22,
+    "vit_a_ug": 122.73,
+    "vit_c_mg": 0.71,
+    "zinc_mg": 0.66
+  },
+  "indb:ASC335": {
+    "calcium_mg": 355.78,
+    "folate_ug": 54.97,
+    "iron_mg": 1.5,
+    "magnesium_mg": 38.12,
+    "vit_a_ug": 142.89,
+    "vit_c_mg": 0.12,
+    "zinc_mg": 1.43
+  },
+  "indb:ASC336": {
+    "calcium_mg": 272.81,
+    "folate_ug": 46.87,
+    "iron_mg": 1.82,
+    "magnesium_mg": 47.2,
+    "vit_a_ug": 109.67,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.36
+  },
+  "indb:ASC337": {
+    "calcium_mg": 215.85,
+    "folate_ug": 47.22,
+    "iron_mg": 0.93,
+    "magnesium_mg": 24.42,
+    "vit_a_ug": 99.07,
+    "vit_c_mg": 1.5,
+    "zinc_mg": 0.88
+  },
+  "indb:ASC338": {
+    "calcium_mg": 466.48,
+    "folate_ug": 73.38,
+    "iron_mg": 2.12,
+    "magnesium_mg": 57.02,
+    "vit_a_ug": 14.18,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.98
+  },
+  "indb:ASC339": {
+    "calcium_mg": 12.95,
+    "folate_ug": 7.33,
+    "iron_mg": 1.79,
+    "magnesium_mg": 89.83,
+    "vit_a_ug": 144.73,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.58
+  },
+  "indb:ASC340": {
+    "calcium_mg": 160.71,
+    "folate_ug": 84.51,
+    "iron_mg": 1.47,
+    "magnesium_mg": 35.67,
+    "vit_a_ug": 150.41,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.06
+  },
+  "indb:ASC341": {
+    "calcium_mg": 106.42,
+    "folate_ug": 24.15,
+    "iron_mg": 1.73,
+    "magnesium_mg": 32.29,
+    "vit_a_ug": 104.47,
+    "vit_c_mg": 0.11,
+    "zinc_mg": 1.17
+  },
+  "indb:ASC342": {
+    "calcium_mg": 26.72,
+    "folate_ug": 14.32,
+    "iron_mg": 1.83,
+    "magnesium_mg": 34.77,
+    "vit_a_ug": 126.74,
+    "vit_c_mg": 0.14,
+    "zinc_mg": 1.08
+  },
+  "indb:ASC343": {
+    "calcium_mg": 25.35,
+    "folate_ug": 70.32,
+    "iron_mg": 1.51,
+    "magnesium_mg": 26.77,
+    "vit_a_ug": 196.17,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.74
+  },
+  "indb:ASC344": {
+    "calcium_mg": 631.82,
+    "folate_ug": 66.09,
+    "iron_mg": 8.94,
+    "magnesium_mg": 221.36,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 3.74
+  },
+  "indb:ASC345": {
+    "calcium_mg": 266.85,
+    "folate_ug": 51.77,
+    "iron_mg": 0.55,
+    "magnesium_mg": 15.32,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.55
+  },
+  "indb:ASC346": {
+    "calcium_mg": 104.94,
+    "folate_ug": 6.33,
+    "iron_mg": 0.2,
+    "magnesium_mg": 7.48,
+    "vit_a_ug": 43.33,
+    "vit_c_mg": 2.79,
+    "zinc_mg": 0.29
+  },
+  "indb:ASC350": {
+    "calcium_mg": 76.47,
+    "folate_ug": 7.46,
+    "iron_mg": 0.37,
+    "magnesium_mg": 9.18,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.84,
+    "zinc_mg": 0.29
+  },
+  "indb:ASC376": {
+    "calcium_mg": 96.51,
+    "folate_ug": 12.09,
+    "iron_mg": 1.09,
+    "magnesium_mg": 17.36,
+    "vit_a_ug": 22.59,
+    "vit_c_mg": 5.13,
+    "zinc_mg": 0.63
+  },
+  "indb:ASC381": {
+    "calcium_mg": 123.86,
+    "folate_ug": 39.84,
+    "iron_mg": 0.68,
+    "magnesium_mg": 15.85,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 24.55,
+    "zinc_mg": 0.77
+  },
+  "indb:ASC382": {
+    "calcium_mg": 68.03,
+    "folate_ug": 30.37,
+    "iron_mg": 3.22,
+    "magnesium_mg": 108.38,
+    "vit_a_ug": 9.36,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.04
+  },
+  "indb:ASC384": {
+    "calcium_mg": 72.05,
+    "folate_ug": 18.66,
+    "iron_mg": 3.98,
+    "magnesium_mg": 77.6,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.91,
+    "zinc_mg": 0.42
+  },
+  "indb:ASC385": {
+    "calcium_mg": 34.79,
+    "folate_ug": 48.29,
+    "iron_mg": 1.99,
+    "magnesium_mg": 103.32,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.01,
+    "zinc_mg": 1.6
+  },
+  "indb:ASC386": {
+    "calcium_mg": 15.7,
+    "folate_ug": 18.7,
+    "iron_mg": 1.25,
+    "magnesium_mg": 25.07,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 16.32,
+    "zinc_mg": 0.41
+  },
+  "indb:ASC387": {
+    "calcium_mg": 107.45,
+    "folate_ug": 41.42,
+    "iron_mg": 4.76,
+    "magnesium_mg": 62.72,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.75,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC388": {
+    "calcium_mg": 167.17,
+    "folate_ug": 16.34,
+    "iron_mg": 0.25,
+    "magnesium_mg": 18.06,
+    "vit_a_ug": 27.05,
+    "vit_c_mg": 2.25,
+    "zinc_mg": 0.62
+  },
+  "indb:ASC394": {
+    "calcium_mg": 16.9,
+    "folate_ug": 9.31,
+    "iron_mg": 1.02,
+    "magnesium_mg": 18.33,
+    "vit_a_ug": 274.37,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.53
+  },
+  "indb:ASC395": {
+    "calcium_mg": 57.47,
+    "folate_ug": 7.87,
+    "iron_mg": 0.49,
+    "magnesium_mg": 12.99,
+    "vit_a_ug": 100.23,
+    "vit_c_mg": 1.65,
+    "zinc_mg": 0.37
+  },
+  "indb:ASC396": {
+    "calcium_mg": 24.03,
+    "folate_ug": 16.88,
+    "iron_mg": 0.98,
+    "magnesium_mg": 12.99,
+    "vit_a_ug": 221.45,
+    "vit_c_mg": 4.89,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC397": {
+    "calcium_mg": 12.23,
+    "folate_ug": 6.74,
+    "iron_mg": 0.74,
+    "magnesium_mg": 13.27,
+    "vit_a_ug": 198.55,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.39
+  },
+  "indb:ASC398": {
+    "calcium_mg": 13.84,
+    "folate_ug": 18.98,
+    "iron_mg": 0.58,
+    "magnesium_mg": 13.59,
+    "vit_a_ug": 99.53,
+    "vit_c_mg": 27.15,
+    "zinc_mg": 0.21
+  },
+  "indb:ASC399": {
+    "calcium_mg": 12.02,
+    "folate_ug": 8.86,
+    "iron_mg": 0.5,
+    "magnesium_mg": 10.57,
+    "vit_a_ug": 93.09,
+    "vit_c_mg": 8.88,
+    "zinc_mg": 0.26
+  },
+  "indb:ASC400": {
+    "calcium_mg": 100.97,
+    "folate_ug": 11.83,
+    "iron_mg": 0.59,
+    "magnesium_mg": 15.72,
+    "vit_a_ug": 160.42,
+    "vit_c_mg": 9.71,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC401": {
+    "calcium_mg": 108.05,
+    "folate_ug": 36.55,
+    "iron_mg": 0.92,
+    "magnesium_mg": 22.71,
+    "vit_a_ug": 93.83,
+    "vit_c_mg": 10.65,
+    "zinc_mg": 0.98
+  },
+  "indb:ASC402": {
+    "calcium_mg": 18.14,
+    "folate_ug": 19.64,
+    "iron_mg": 1.07,
+    "magnesium_mg": 22.33,
+    "vit_a_ug": 91.19,
+    "vit_c_mg": 10.6,
+    "zinc_mg": 1.11
+  },
+  "indb:ASC403": {
+    "calcium_mg": 16.14,
+    "folate_ug": 6.54,
+    "iron_mg": 0.65,
+    "magnesium_mg": 12.35,
+    "vit_a_ug": 138.71,
+    "vit_c_mg": 1.27,
+    "zinc_mg": 0.33
+  },
+  "indb:ASC404": {
+    "calcium_mg": 16.79,
+    "folate_ug": 11.14,
+    "iron_mg": 0.67,
+    "magnesium_mg": 8.08,
+    "vit_a_ug": 107.89,
+    "vit_c_mg": 3.25,
+    "zinc_mg": 0.38
+  },
+  "indb:ASC405": {
+    "calcium_mg": 55.98,
+    "folate_ug": 12.59,
+    "iron_mg": 0.92,
+    "magnesium_mg": 26.05,
+    "vit_a_ug": 91.86,
+    "vit_c_mg": 0.68,
+    "zinc_mg": 0.66
+  },
+  "indb:ASC406": {
+    "calcium_mg": 19.43,
+    "folate_ug": 15.78,
+    "iron_mg": 0.83,
+    "magnesium_mg": 9.75,
+    "vit_a_ug": 195.65,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC407": {
+    "calcium_mg": 37.93,
+    "folate_ug": 12.15,
+    "iron_mg": 0.58,
+    "magnesium_mg": 8.86,
+    "vit_a_ug": 213.89,
+    "vit_c_mg": 0.28,
+    "zinc_mg": 0.43
+  },
+  "indb:ASC408": {
+    "calcium_mg": 34.21,
+    "folate_ug": 10.84,
+    "iron_mg": 0.68,
+    "magnesium_mg": 13.73,
+    "vit_a_ug": 182.92,
+    "vit_c_mg": 0.24,
+    "zinc_mg": 0.46
+  },
+  "indb:ASC410": {
+    "calcium_mg": 9.28,
+    "folate_ug": 7.35,
+    "iron_mg": 0.83,
+    "magnesium_mg": 14.23,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.4
+  },
+  "indb:ASC411": {
+    "calcium_mg": 19.23,
+    "folate_ug": 12.61,
+    "iron_mg": 0.93,
+    "magnesium_mg": 13.2,
+    "vit_a_ug": 34.77,
+    "vit_c_mg": 1.21,
+    "zinc_mg": 0.98
+  },
+  "indb:ASC412": {
+    "calcium_mg": 126.41,
+    "folate_ug": 30.23,
+    "iron_mg": 0.82,
+    "magnesium_mg": 18.88,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.24,
+    "zinc_mg": 0.93
+  },
+  "indb:ASC413": {
+    "calcium_mg": 169.17,
+    "folate_ug": 22.56,
+    "iron_mg": 0.83,
+    "magnesium_mg": 13.38,
+    "vit_a_ug": 163.87,
+    "vit_c_mg": 0.81,
+    "zinc_mg": 1.02
+  },
+  "indb:ASC414": {
+    "calcium_mg": 56.84,
+    "folate_ug": 21.28,
+    "iron_mg": 0.79,
+    "magnesium_mg": 15.02,
+    "vit_a_ug": 95.78,
+    "vit_c_mg": 8.23,
+    "zinc_mg": 0.56
+  },
+  "indb:ASC415": {
+    "calcium_mg": 58.18,
+    "folate_ug": 19.35,
+    "iron_mg": 0.7,
+    "magnesium_mg": 17.68,
+    "vit_a_ug": 105.7,
+    "vit_c_mg": 0.66,
+    "zinc_mg": 0.65
+  },
+  "indb:ASC416": {
+    "calcium_mg": 80.77,
+    "folate_ug": 68.67,
+    "iron_mg": 1.67,
+    "magnesium_mg": 39.49,
+    "vit_a_ug": 88.54,
+    "vit_c_mg": 12.06,
+    "zinc_mg": 0.61
+  },
+  "indb:ASC417": {
+    "calcium_mg": 41.95,
+    "folate_ug": 16.27,
+    "iron_mg": 1.02,
+    "magnesium_mg": 11.79,
+    "vit_a_ug": 203.9,
+    "vit_c_mg": 0.14,
+    "zinc_mg": 0.61
+  },
+  "indb:ASC418": {
+    "calcium_mg": 38.99,
+    "folate_ug": 13.7,
+    "iron_mg": 0.9,
+    "magnesium_mg": 12.0,
+    "vit_a_ug": 159.67,
+    "vit_c_mg": 1.71,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC419": {
+    "calcium_mg": 39.6,
+    "folate_ug": 16.52,
+    "iron_mg": 1.12,
+    "magnesium_mg": 16.54,
+    "vit_a_ug": 202.59,
+    "vit_c_mg": 0.14,
+    "zinc_mg": 0.67
+  },
+  "indb:ASC420": {
+    "calcium_mg": 41.13,
+    "folate_ug": 15.65,
+    "iron_mg": 1.08,
+    "magnesium_mg": 17.74,
+    "vit_a_ug": 184.42,
+    "vit_c_mg": 0.26,
+    "zinc_mg": 0.65
+  },
+  "indb:ASC421": {
+    "calcium_mg": 29.72,
+    "folate_ug": 17.77,
+    "iron_mg": 1.06,
+    "magnesium_mg": 12.17,
+    "vit_a_ug": 208.55,
+    "vit_c_mg": 3.61,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC422": {
+    "calcium_mg": 45.71,
+    "folate_ug": 13.99,
+    "iron_mg": 0.96,
+    "magnesium_mg": 13.06,
+    "vit_a_ug": 161.81,
+    "vit_c_mg": 4.42,
+    "zinc_mg": 0.53
+  },
+  "indb:ASC423": {
+    "calcium_mg": 23.55,
+    "folate_ug": 17.08,
+    "iron_mg": 1.14,
+    "magnesium_mg": 31.46,
+    "vit_a_ug": 37.32,
+    "vit_c_mg": 1.48,
+    "zinc_mg": 0.76
+  },
+  "indb:ASC424": {
+    "calcium_mg": 42.15,
+    "folate_ug": 16.47,
+    "iron_mg": 1.07,
+    "magnesium_mg": 28.93,
+    "vit_a_ug": 69.36,
+    "vit_c_mg": 0.29,
+    "zinc_mg": 0.66
+  },
+  "indb:ASC425": {
+    "calcium_mg": 40.98,
+    "folate_ug": 16.38,
+    "iron_mg": 1.32,
+    "magnesium_mg": 30.8,
+    "vit_a_ug": 179.3,
+    "vit_c_mg": 8.16,
+    "zinc_mg": 0.77
+  },
+  "indb:ASC426": {
+    "calcium_mg": 28.17,
+    "folate_ug": 10.99,
+    "iron_mg": 0.7,
+    "magnesium_mg": 9.76,
+    "vit_a_ug": 247.61,
+    "vit_c_mg": 7.21,
+    "zinc_mg": 0.41
+  },
+  "indb:ASC427": {
+    "calcium_mg": 212.97,
+    "folate_ug": 12.43,
+    "iron_mg": 0.61,
+    "magnesium_mg": 26.53,
+    "vit_a_ug": 185.5,
+    "vit_c_mg": 2.22,
+    "zinc_mg": 0.87
+  },
+  "indb:ASC428": {
+    "calcium_mg": 30.22,
+    "folate_ug": 28.58,
+    "iron_mg": 1.47,
+    "magnesium_mg": 13.67,
+    "vit_a_ug": 98.51,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.86
+  },
+  "indb:ASC429": {
+    "calcium_mg": 24.11,
+    "folate_ug": 22.71,
+    "iron_mg": 1.19,
+    "magnesium_mg": 10.86,
+    "vit_a_ug": 78.26,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.69
+  },
+  "indb:ASC430": {
+    "calcium_mg": 42.97,
+    "folate_ug": 19.09,
+    "iron_mg": 0.86,
+    "magnesium_mg": 11.42,
+    "vit_a_ug": 133.97,
+    "vit_c_mg": 3.99,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC431": {
+    "calcium_mg": 44.15,
+    "folate_ug": 17.46,
+    "iron_mg": 0.92,
+    "magnesium_mg": 13.57,
+    "vit_a_ug": 131.5,
+    "vit_c_mg": 0.98,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC432": {
+    "calcium_mg": 24.04,
+    "folate_ug": 22.21,
+    "iron_mg": 1.31,
+    "magnesium_mg": 18.1,
+    "vit_a_ug": 69.23,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.73
+  },
+  "indb:ASC433": {
+    "calcium_mg": 49.06,
+    "folate_ug": 15.72,
+    "iron_mg": 0.64,
+    "magnesium_mg": 10.71,
+    "vit_a_ug": 152.05,
+    "vit_c_mg": 5.33,
+    "zinc_mg": 0.48
+  },
+  "indb:ASC434": {
+    "calcium_mg": 1.95,
+    "folate_ug": 0.17,
+    "iron_mg": 0.41,
+    "magnesium_mg": 0.12,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.66,
+    "zinc_mg": 0.08
+  },
+  "indb:ASC436": {
+    "calcium_mg": 2.87,
+    "folate_ug": 0.94,
+    "iron_mg": 0.42,
+    "magnesium_mg": 1.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.57,
+    "zinc_mg": 0.09
+  },
+  "indb:ASC437": {
+    "calcium_mg": 7.05,
+    "folate_ug": 0.53,
+    "iron_mg": 0.14,
+    "magnesium_mg": 2.43,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.17,
+    "zinc_mg": 0.07
+  },
+  "indb:ASC438": {
+    "calcium_mg": 18.62,
+    "folate_ug": 0.0,
+    "iron_mg": 0.4,
+    "magnesium_mg": 1.06,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.06
+  },
+  "indb:ASC439": {
+    "calcium_mg": 36.1,
+    "folate_ug": 16.31,
+    "iron_mg": 1.37,
+    "magnesium_mg": 43.31,
+    "vit_a_ug": 164.28,
+    "vit_c_mg": 0.63,
+    "zinc_mg": 0.9
+  },
+  "indb:ASC440": {
+    "calcium_mg": 24.76,
+    "folate_ug": 11.98,
+    "iron_mg": 1.22,
+    "magnesium_mg": 23.0,
+    "vit_a_ug": 202.7,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.61
+  },
+  "indb:ASC441": {
+    "calcium_mg": 42.88,
+    "folate_ug": 11.92,
+    "iron_mg": 0.92,
+    "magnesium_mg": 14.91,
+    "vit_a_ug": 205.24,
+    "vit_c_mg": 0.23,
+    "zinc_mg": 0.57
+  },
+  "indb:ASC442": {
+    "calcium_mg": 41.51,
+    "folate_ug": 11.96,
+    "iron_mg": 1.14,
+    "magnesium_mg": 23.27,
+    "vit_a_ug": 193.94,
+    "vit_c_mg": 0.22,
+    "zinc_mg": 0.66
+  },
+  "indb:ASC443": {
+    "calcium_mg": 37.81,
+    "folate_ug": 13.41,
+    "iron_mg": 1.32,
+    "magnesium_mg": 28.42,
+    "vit_a_ug": 184.98,
+    "vit_c_mg": 0.18,
+    "zinc_mg": 0.69
+  },
+  "indb:ASC444": {
+    "calcium_mg": 37.24,
+    "folate_ug": 9.51,
+    "iron_mg": 1.05,
+    "magnesium_mg": 18.49,
+    "vit_a_ug": 248.19,
+    "vit_c_mg": 0.31,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC445": {
+    "calcium_mg": 50.58,
+    "folate_ug": 23.79,
+    "iron_mg": 1.34,
+    "magnesium_mg": 42.54,
+    "vit_a_ug": 165.16,
+    "vit_c_mg": 0.19,
+    "zinc_mg": 0.98
+  },
+  "indb:ASC446": {
+    "calcium_mg": 42.7,
+    "folate_ug": 8.65,
+    "iron_mg": 1.13,
+    "magnesium_mg": 27.5,
+    "vit_a_ug": 200.84,
+    "vit_c_mg": 0.25,
+    "zinc_mg": 0.66
+  },
+  "indb:ASC447": {
+    "calcium_mg": 25.71,
+    "folate_ug": 10.02,
+    "iron_mg": 1.23,
+    "magnesium_mg": 26.36,
+    "vit_a_ug": 186.04,
+    "vit_c_mg": 0.12,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC448": {
+    "calcium_mg": 53.73,
+    "folate_ug": 13.33,
+    "iron_mg": 1.32,
+    "magnesium_mg": 25.48,
+    "vit_a_ug": 191.55,
+    "vit_c_mg": 0.95,
+    "zinc_mg": 0.59
+  },
+  "indb:ASC449": {
+    "calcium_mg": 18.5,
+    "folate_ug": 11.85,
+    "iron_mg": 1.04,
+    "magnesium_mg": 15.33,
+    "vit_a_ug": 173.43,
+    "vit_c_mg": 0.71,
+    "zinc_mg": 0.53
+  },
+  "indb:ASC450": {
+    "calcium_mg": 37.92,
+    "folate_ug": 15.66,
+    "iron_mg": 2.12,
+    "magnesium_mg": 31.73,
+    "vit_a_ug": 136.47,
+    "vit_c_mg": 0.29,
+    "zinc_mg": 0.68
+  },
+  "indb:ASC451": {
+    "calcium_mg": 15.97,
+    "folate_ug": 8.08,
+    "iron_mg": 0.98,
+    "magnesium_mg": 16.24,
+    "vit_a_ug": 285.97,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.49
+  },
+  "indb:ASC452": {
+    "calcium_mg": 15.92,
+    "folate_ug": 9.25,
+    "iron_mg": 1.12,
+    "magnesium_mg": 18.17,
+    "vit_a_ug": 204.56,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.54
+  },
+  "indb:ASC453": {
+    "calcium_mg": 48.92,
+    "folate_ug": 17.48,
+    "iron_mg": 1.27,
+    "magnesium_mg": 37.48,
+    "vit_a_ug": 170.76,
+    "vit_c_mg": 0.19,
+    "zinc_mg": 0.86
+  },
+  "indb:ASC454": {
+    "calcium_mg": 30.39,
+    "folate_ug": 21.56,
+    "iron_mg": 1.2,
+    "magnesium_mg": 21.49,
+    "vit_a_ug": 240.43,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.68
+  },
+  "indb:ASC455": {
+    "calcium_mg": 25.97,
+    "folate_ug": 11.8,
+    "iron_mg": 2.2,
+    "magnesium_mg": 17.59,
+    "vit_a_ug": 218.16,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.67
+  },
+  "indb:ASC463": {
+    "calcium_mg": 30.37,
+    "folate_ug": 22.03,
+    "iron_mg": 1.77,
+    "magnesium_mg": 42.94,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.68
+  },
+  "indb:ASC465": {
+    "calcium_mg": 25.2,
+    "folate_ug": 34.55,
+    "iron_mg": 2.3,
+    "magnesium_mg": 84.57,
+    "vit_a_ug": 131.71,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.62
+  },
+  "indb:ASC466": {
+    "calcium_mg": 93.68,
+    "folate_ug": 45.48,
+    "iron_mg": 1.05,
+    "magnesium_mg": 33.14,
+    "vit_a_ug": 21.16,
+    "vit_c_mg": 9.84,
+    "zinc_mg": 0.38
+  },
+  "indb:ASC467": {
+    "calcium_mg": 53.3,
+    "folate_ug": 51.83,
+    "iron_mg": 4.36,
+    "magnesium_mg": 112.97,
+    "vit_a_ug": 58.3,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 2.15
+  },
+  "indb:ASC468": {
+    "calcium_mg": 22.62,
+    "folate_ug": 11.15,
+    "iron_mg": 1.29,
+    "magnesium_mg": 9.46,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.38,
+    "zinc_mg": 0.16
+  },
+  "indb:ASC469": {
+    "calcium_mg": 28.39,
+    "folate_ug": 24.46,
+    "iron_mg": 2.43,
+    "magnesium_mg": 55.63,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.05,
+    "zinc_mg": 0.93
+  },
+  "indb:ASC470": {
+    "calcium_mg": 118.74,
+    "folate_ug": 40.21,
+    "iron_mg": 4.72,
+    "magnesium_mg": 125.58,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.87
+  },
+  "indb:ASC471": {
+    "calcium_mg": 20.67,
+    "folate_ug": 46.17,
+    "iron_mg": 1.63,
+    "magnesium_mg": 47.46,
+    "vit_a_ug": 197.57,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.04
+  },
+  "indb:ASC472": {
+    "calcium_mg": 52.74,
+    "folate_ug": 98.04,
+    "iron_mg": 2.62,
+    "magnesium_mg": 77.03,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 15.48,
+    "zinc_mg": 1.15
+  },
+  "indb:ASC474": {
+    "calcium_mg": 123.21,
+    "folate_ug": 99.92,
+    "iron_mg": 1.39,
+    "magnesium_mg": 40.51,
+    "vit_a_ug": 13.14,
+    "vit_c_mg": 1.71,
+    "zinc_mg": 1.05
+  },
+  "indb:ASC475": {
+    "calcium_mg": 21.36,
+    "folate_ug": 0.0,
+    "iron_mg": 4.58,
+    "magnesium_mg": 45.21,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.01
+  },
+  "indb:ASC476": {
+    "calcium_mg": 49.03,
+    "folate_ug": 27.51,
+    "iron_mg": 4.28,
+    "magnesium_mg": 50.7,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.82
+  },
+  "indb:ASC477": {
+    "calcium_mg": 17.23,
+    "folate_ug": 5.92,
+    "iron_mg": 4.51,
+    "magnesium_mg": 54.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.04
+  },
+  "indb:ASC479": {
+    "calcium_mg": 106.1,
+    "folate_ug": 52.02,
+    "iron_mg": 1.08,
+    "magnesium_mg": 34.51,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 11.43,
+    "zinc_mg": 0.37
+  },
+  "indb:ASC480": {
+    "calcium_mg": 18.1,
+    "folate_ug": 24.54,
+    "iron_mg": 0.63,
+    "magnesium_mg": 20.85,
+    "vit_a_ug": 15.03,
+    "vit_c_mg": 23.2,
+    "zinc_mg": 0.36
+  },
+  "indb:ASC481": {
+    "calcium_mg": 78.64,
+    "folate_ug": 10.32,
+    "iron_mg": 0.23,
+    "magnesium_mg": 15.15,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.9,
+    "zinc_mg": 0.26
+  },
+  "indb:ASC484": {
+    "calcium_mg": 140.9,
+    "folate_ug": 14.74,
+    "iron_mg": 1.61,
+    "magnesium_mg": 36.72,
+    "vit_a_ug": 45.42,
+    "vit_c_mg": 0.68,
+    "zinc_mg": 0.91
+  },
+  "indb:ASC485": {
+    "calcium_mg": 85.41,
+    "folate_ug": 16.44,
+    "iron_mg": 0.38,
+    "magnesium_mg": 22.26,
+    "vit_a_ug": 11.16,
+    "vit_c_mg": 14.23,
+    "zinc_mg": 0.45
+  },
+  "indb:ASC486": {
+    "calcium_mg": 99.18,
+    "folate_ug": 31.95,
+    "iron_mg": 1.98,
+    "magnesium_mg": 36.02,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.16,
+    "zinc_mg": 0.51
+  },
+  "indb:ASC487": {
+    "calcium_mg": 100.54,
+    "folate_ug": 45.51,
+    "iron_mg": 1.09,
+    "magnesium_mg": 41.88,
+    "vit_a_ug": 45.68,
+    "vit_c_mg": 7.1,
+    "zinc_mg": 0.74
+  },
+  "indb:ASC489": {
+    "calcium_mg": 70.53,
+    "folate_ug": 48.24,
+    "iron_mg": 1.25,
+    "magnesium_mg": 45.55,
+    "vit_a_ug": 6.05,
+    "vit_c_mg": 13.07,
+    "zinc_mg": 0.6
+  },
+  "indb:ASC490": {
+    "calcium_mg": 123.04,
+    "folate_ug": 44.8,
+    "iron_mg": 2.17,
+    "magnesium_mg": 35.47,
+    "vit_a_ug": 56.02,
+    "vit_c_mg": 7.3,
+    "zinc_mg": 0.75
+  },
+  "indb:ASC492": {
+    "calcium_mg": 9.25,
+    "folate_ug": 1.74,
+    "iron_mg": 0.18,
+    "magnesium_mg": 4.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.04,
+    "zinc_mg": 0.07
+  },
+  "indb:ASC493": {
+    "calcium_mg": 9.85,
+    "folate_ug": 2.15,
+    "iron_mg": 0.18,
+    "magnesium_mg": 2.79,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.46,
+    "zinc_mg": 0.08
+  },
+  "indb:ASC494": {
+    "calcium_mg": 10.62,
+    "folate_ug": 5.99,
+    "iron_mg": 0.34,
+    "magnesium_mg": 4.35,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.14,
+    "zinc_mg": 0.06
+  },
+  "indb:ASC495": {
+    "calcium_mg": 6.39,
+    "folate_ug": 4.83,
+    "iron_mg": 0.34,
+    "magnesium_mg": 5.43,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.4,
+    "zinc_mg": 0.12
+  },
+  "indb:ASC496": {
+    "calcium_mg": 9.47,
+    "folate_ug": 25.24,
+    "iron_mg": 0.25,
+    "magnesium_mg": 5.05,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.14,
+    "zinc_mg": 0.08
+  },
+  "indb:ASC497": {
+    "calcium_mg": 7.96,
+    "folate_ug": 5.6,
+    "iron_mg": 0.18,
+    "magnesium_mg": 4.85,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 11.19,
+    "zinc_mg": 0.08
+  },
+  "indb:ASC498": {
+    "calcium_mg": 11.18,
+    "folate_ug": 3.56,
+    "iron_mg": 0.52,
+    "magnesium_mg": 12.95,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.88,
+    "zinc_mg": 0.14
+  },
+  "indb:ASC499": {
+    "calcium_mg": 10.84,
+    "folate_ug": 1.52,
+    "iron_mg": 0.21,
+    "magnesium_mg": 4.84,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.78,
+    "zinc_mg": 0.09
+  },
+  "indb:ASC500": {
+    "calcium_mg": 7.5,
+    "folate_ug": 6.87,
+    "iron_mg": 0.2,
+    "magnesium_mg": 4.51,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.09,
+    "zinc_mg": 0.09
+  },
+  "indb:ASC501": {
+    "calcium_mg": 10.47,
+    "folate_ug": 10.59,
+    "iron_mg": 0.24,
+    "magnesium_mg": 8.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.92,
+    "zinc_mg": 0.1
+  },
+  "indb:ASC502": {
+    "calcium_mg": 16.55,
+    "folate_ug": 22.89,
+    "iron_mg": 0.29,
+    "magnesium_mg": 12.2,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 164.62,
+    "zinc_mg": 0.2
+  },
+  "indb:ASC503": {
+    "calcium_mg": 17.59,
+    "folate_ug": 17.08,
+    "iron_mg": 0.63,
+    "magnesium_mg": 9.87,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 56.25,
+    "zinc_mg": 0.08
+  },
+  "indb:ASC504": {
+    "calcium_mg": 15.86,
+    "folate_ug": 8.01,
+    "iron_mg": 0.28,
+    "magnesium_mg": 6.41,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.07,
+    "zinc_mg": 0.12
+  },
+  "indb:ASC505": {
+    "calcium_mg": 16.4,
+    "folate_ug": 0.0,
+    "iron_mg": 0.38,
+    "magnesium_mg": 0.96,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.03
+  },
+  "indb:ASC506": {
+    "calcium_mg": 10.43,
+    "folate_ug": 3.38,
+    "iron_mg": 0.68,
+    "magnesium_mg": 17.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.7,
+    "zinc_mg": 0.17
+  },
+  "indb:ASC507": {
+    "calcium_mg": 48.97,
+    "folate_ug": 19.04,
+    "iron_mg": 1.44,
+    "magnesium_mg": 32.75,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 61.2,
+    "zinc_mg": 0.3
+  },
+  "indb:ASC509": {
+    "calcium_mg": 42.81,
+    "folate_ug": 15.91,
+    "iron_mg": 2.12,
+    "magnesium_mg": 33.01,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 30.37,
+    "zinc_mg": 0.36
+  },
+  "indb:ASC511": {
+    "calcium_mg": 42.57,
+    "folate_ug": 5.18,
+    "iron_mg": 1.02,
+    "magnesium_mg": 21.98,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 22.19,
+    "zinc_mg": 0.13
+  },
+  "indb:ASC512": {
+    "calcium_mg": 12.38,
+    "folate_ug": 7.26,
+    "iron_mg": 0.34,
+    "magnesium_mg": 7.31,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.12,
+    "zinc_mg": 0.13
+  },
+  "indb:ASC513": {
+    "calcium_mg": 25.92,
+    "folate_ug": 14.68,
+    "iron_mg": 0.48,
+    "magnesium_mg": 14.1,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 50.23,
+    "zinc_mg": 0.14
+  },
+  "indb:ASC514": {
+    "calcium_mg": 13.0,
+    "folate_ug": 15.27,
+    "iron_mg": 0.31,
+    "magnesium_mg": 13.26,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 23.16,
+    "zinc_mg": 0.13
+  },
+  "indb:ASC515": {
+    "calcium_mg": 8.91,
+    "folate_ug": 15.24,
+    "iron_mg": 0.22,
+    "magnesium_mg": 12.19,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 25.0,
+    "zinc_mg": 0.11
+  },
+  "indb:BFP001": {
+    "calcium_mg": 609.77,
+    "folate_ug": 20.68,
+    "iron_mg": 14.51,
+    "magnesium_mg": 318.39,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 9.0,
+    "zinc_mg": 3.37
+  },
+  "indb:BFP002": {
+    "calcium_mg": 519.5,
+    "folate_ug": 13.32,
+    "iron_mg": 13.27,
+    "magnesium_mg": 247.9,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.5,
+    "zinc_mg": 2.49
+  },
+  "indb:BFP003": {
+    "calcium_mg": 303.49,
+    "folate_ug": 16.74,
+    "iron_mg": 14.72,
+    "magnesium_mg": 183.44,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.02,
+    "zinc_mg": 2.1
+  },
+  "indb:BFP004": {
+    "calcium_mg": 562.15,
+    "folate_ug": 33.09,
+    "iron_mg": 14.72,
+    "magnesium_mg": 288.95,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 11.65,
+    "zinc_mg": 3.09
+  },
+  "indb:BFP005": {
+    "calcium_mg": 439.95,
+    "folate_ug": 48.87,
+    "iron_mg": 12.63,
+    "magnesium_mg": 247.04,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.29,
+    "zinc_mg": 3.0
+  },
+  "indb:BFP007": {
+    "calcium_mg": 3.19,
+    "folate_ug": 0.32,
+    "iron_mg": 0.07,
+    "magnesium_mg": 3.47,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.02,
+    "zinc_mg": 0.04
+  },
+  "indb:BFP008": {
+    "calcium_mg": 10.4,
+    "folate_ug": 0.63,
+    "iron_mg": 0.06,
+    "magnesium_mg": 3.93,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.15,
+    "zinc_mg": 0.04
+  },
+  "indb:BFP011": {
+    "calcium_mg": 113.63,
+    "folate_ug": 7.04,
+    "iron_mg": 0.33,
+    "magnesium_mg": 14.99,
+    "vit_a_ug": 0.04,
+    "vit_c_mg": 1.9,
+    "zinc_mg": 0.61
+  },
+  "indb:BFP013": {
+    "calcium_mg": 64.43,
+    "folate_ug": 3.8,
+    "iron_mg": 0.14,
+    "magnesium_mg": 8.58,
+    "vit_a_ug": 17.43,
+    "vit_c_mg": 1.02,
+    "zinc_mg": 0.2
+  },
+  "indb:BFP015": {
+    "calcium_mg": 68.3,
+    "folate_ug": 6.1,
+    "iron_mg": 0.14,
+    "magnesium_mg": 8.6,
+    "vit_a_ug": 4.01,
+    "vit_c_mg": 2.06,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP019": {
+    "calcium_mg": 75.05,
+    "folate_ug": 4.44,
+    "iron_mg": 0.11,
+    "magnesium_mg": 5.33,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.27,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP024": {
+    "calcium_mg": 24.72,
+    "folate_ug": 3.2,
+    "iron_mg": 0.84,
+    "magnesium_mg": 12.89,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.59,
+    "zinc_mg": 0.11
+  },
+  "indb:BFP026": {
+    "calcium_mg": 6.33,
+    "folate_ug": 2.92,
+    "iron_mg": 0.21,
+    "magnesium_mg": 3.35,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.88,
+    "zinc_mg": 0.03
+  },
+  "indb:BFP027": {
+    "calcium_mg": 2.1,
+    "folate_ug": 0.82,
+    "iron_mg": 0.05,
+    "magnesium_mg": 0.85,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.49,
+    "zinc_mg": 0.01
+  },
+  "indb:BFP029": {
+    "calcium_mg": 5.82,
+    "folate_ug": 2.12,
+    "iron_mg": 0.17,
+    "magnesium_mg": 3.57,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.3,
+    "zinc_mg": 0.05
+  },
+  "indb:BFP030": {
+    "calcium_mg": 6.26,
+    "folate_ug": 5.19,
+    "iron_mg": 0.22,
+    "magnesium_mg": 4.78,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.4,
+    "zinc_mg": 0.07
+  },
+  "indb:BFP031": {
+    "calcium_mg": 5.21,
+    "folate_ug": 3.47,
+    "iron_mg": 0.22,
+    "magnesium_mg": 6.51,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.95,
+    "zinc_mg": 0.08
+  },
+  "indb:BFP036": {
+    "calcium_mg": 72.96,
+    "folate_ug": 4.92,
+    "iron_mg": 0.2,
+    "magnesium_mg": 7.15,
+    "vit_a_ug": 2.33,
+    "vit_c_mg": 1.22,
+    "zinc_mg": 0.25
+  },
+  "indb:BFP039": {
+    "calcium_mg": 21.57,
+    "folate_ug": 14.24,
+    "iron_mg": 1.1,
+    "magnesium_mg": 21.34,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.37,
+    "zinc_mg": 0.59
+  },
+  "indb:BFP040": {
+    "calcium_mg": 20.3,
+    "folate_ug": 11.89,
+    "iron_mg": 0.93,
+    "magnesium_mg": 21.56,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.37,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP041": {
+    "calcium_mg": 17.57,
+    "folate_ug": 11.24,
+    "iron_mg": 0.67,
+    "magnesium_mg": 19.24,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.37,
+    "zinc_mg": 0.39
+  },
+  "indb:BFP042": {
+    "calcium_mg": 45.22,
+    "folate_ug": 14.86,
+    "iron_mg": 0.82,
+    "magnesium_mg": 18.35,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.37,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP043": {
+    "calcium_mg": 26.68,
+    "folate_ug": 21.42,
+    "iron_mg": 1.35,
+    "magnesium_mg": 33.55,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.12,
+    "zinc_mg": 0.78
+  },
+  "indb:BFP044": {
+    "calcium_mg": 37.67,
+    "folate_ug": 21.91,
+    "iron_mg": 3.01,
+    "magnesium_mg": 66.85,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 12.13,
+    "zinc_mg": 1.07
+  },
+  "indb:BFP045": {
+    "calcium_mg": 28.01,
+    "folate_ug": 22.28,
+    "iron_mg": 1.92,
+    "magnesium_mg": 48.59,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.37,
+    "zinc_mg": 0.81
+  },
+  "indb:BFP046": {
+    "calcium_mg": 39.34,
+    "folate_ug": 35.17,
+    "iron_mg": 2.22,
+    "magnesium_mg": 61.1,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 15.31,
+    "zinc_mg": 0.86
+  },
+  "indb:BFP047": {
+    "calcium_mg": 151.3,
+    "folate_ug": 54.88,
+    "iron_mg": 2.41,
+    "magnesium_mg": 64.32,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 9.31,
+    "zinc_mg": 1.48
+  },
+  "indb:BFP052": {
+    "calcium_mg": 31.9,
+    "folate_ug": 32.43,
+    "iron_mg": 1.14,
+    "magnesium_mg": 17.09,
+    "vit_a_ug": 78.6,
+    "vit_c_mg": 10.76,
+    "zinc_mg": 0.65
+  },
+  "indb:BFP054": {
+    "calcium_mg": 46.35,
+    "folate_ug": 37.93,
+    "iron_mg": 1.58,
+    "magnesium_mg": 13.26,
+    "vit_a_ug": 286.47,
+    "vit_c_mg": 0.7,
+    "zinc_mg": 0.95
+  },
+  "indb:BFP055": {
+    "calcium_mg": 34.96,
+    "folate_ug": 32.45,
+    "iron_mg": 1.2,
+    "magnesium_mg": 8.66,
+    "vit_a_ug": 256.32,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.82
+  },
+  "indb:BFP056": {
+    "calcium_mg": 37.33,
+    "folate_ug": 37.97,
+    "iron_mg": 1.26,
+    "magnesium_mg": 11.03,
+    "vit_a_ug": 256.32,
+    "vit_c_mg": 9.47,
+    "zinc_mg": 0.82
+  },
+  "indb:BFP057": {
+    "calcium_mg": 148.77,
+    "folate_ug": 25.02,
+    "iron_mg": 1.01,
+    "magnesium_mg": 16.69,
+    "vit_a_ug": 242.34,
+    "vit_c_mg": 0.37,
+    "zinc_mg": 1.06
+  },
+  "indb:BFP058": {
+    "calcium_mg": 31.72,
+    "folate_ug": 40.25,
+    "iron_mg": 1.28,
+    "magnesium_mg": 22.27,
+    "vit_a_ug": 159.67,
+    "vit_c_mg": 18.83,
+    "zinc_mg": 0.93
+  },
+  "indb:BFP059": {
+    "calcium_mg": 2.06,
+    "folate_ug": 1.82,
+    "iron_mg": 0.07,
+    "magnesium_mg": 3.07,
+    "vit_a_ug": 5.93,
+    "vit_c_mg": 0.28,
+    "zinc_mg": 0.13
+  },
+  "indb:BFP060": {
+    "calcium_mg": 0.86,
+    "folate_ug": 0.69,
+    "iron_mg": 0.05,
+    "magnesium_mg": 2.41,
+    "vit_a_ug": 6.21,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.12
+  },
+  "indb:BFP062": {
+    "calcium_mg": 1.58,
+    "folate_ug": 1.38,
+    "iron_mg": 0.03,
+    "magnesium_mg": 0.92,
+    "vit_a_ug": 6.26,
+    "vit_c_mg": 0.34,
+    "zinc_mg": 0.02
+  },
+  "indb:BFP088": {
+    "calcium_mg": 8.02,
+    "folate_ug": 6.49,
+    "iron_mg": 0.16,
+    "magnesium_mg": 7.37,
+    "vit_a_ug": 3.8,
+    "vit_c_mg": 3.85,
+    "zinc_mg": 0.07
+  },
+  "indb:BFP089": {
+    "calcium_mg": 4.2,
+    "folate_ug": 2.05,
+    "iron_mg": 0.1,
+    "magnesium_mg": 2.67,
+    "vit_a_ug": 17.45,
+    "vit_c_mg": 3.68,
+    "zinc_mg": 0.02
+  },
+  "indb:BFP090": {
+    "calcium_mg": 31.53,
+    "folate_ug": 12.23,
+    "iron_mg": 0.9,
+    "magnesium_mg": 24.38,
+    "vit_a_ug": 18.19,
+    "vit_c_mg": 7.04,
+    "zinc_mg": 0.57
+  },
+  "indb:BFP091": {
+    "calcium_mg": 160.51,
+    "folate_ug": 43.37,
+    "iron_mg": 1.37,
+    "magnesium_mg": 33.52,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.68,
+    "zinc_mg": 1.1
+  },
+  "indb:BFP096": {
+    "calcium_mg": 28.61,
+    "folate_ug": 5.06,
+    "iron_mg": 1.15,
+    "magnesium_mg": 16.7,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.75,
+    "zinc_mg": 0.16
+  },
+  "indb:BFP097": {
+    "calcium_mg": 110.72,
+    "folate_ug": 10.32,
+    "iron_mg": 0.31,
+    "magnesium_mg": 11.07,
+    "vit_a_ug": 38.13,
+    "vit_c_mg": 2.13,
+    "zinc_mg": 0.36
+  },
+  "indb:BFP108": {
+    "calcium_mg": 24.91,
+    "folate_ug": 21.16,
+    "iron_mg": 1.81,
+    "magnesium_mg": 53.42,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.99,
+    "zinc_mg": 1.15
+  },
+  "indb:BFP110": {
+    "calcium_mg": 65.85,
+    "folate_ug": 31.2,
+    "iron_mg": 2.42,
+    "magnesium_mg": 54.87,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.85,
+    "zinc_mg": 1.04
+  },
+  "indb:BFP122": {
+    "calcium_mg": 77.23,
+    "folate_ug": 29.46,
+    "iron_mg": 0.66,
+    "magnesium_mg": 18.24,
+    "vit_a_ug": 21.7,
+    "vit_c_mg": 14.43,
+    "zinc_mg": 0.71
+  },
+  "indb:BFP124": {
+    "calcium_mg": 44.74,
+    "folate_ug": 12.0,
+    "iron_mg": 0.54,
+    "magnesium_mg": 15.73,
+    "vit_a_ug": 78.05,
+    "vit_c_mg": 1.58,
+    "zinc_mg": 0.62
+  },
+  "indb:BFP125": {
+    "calcium_mg": 127.51,
+    "folate_ug": 14.99,
+    "iron_mg": 0.64,
+    "magnesium_mg": 16.3,
+    "vit_a_ug": 100.44,
+    "vit_c_mg": 8.81,
+    "zinc_mg": 0.66
+  },
+  "indb:BFP132": {
+    "calcium_mg": 36.02,
+    "folate_ug": 26.48,
+    "iron_mg": 1.91,
+    "magnesium_mg": 46.75,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.11,
+    "zinc_mg": 0.88
+  },
+  "indb:BFP133": {
+    "calcium_mg": 3.93,
+    "folate_ug": 2.44,
+    "iron_mg": 0.32,
+    "magnesium_mg": 7.58,
+    "vit_a_ug": 11.32,
+    "vit_c_mg": 0.01,
+    "zinc_mg": 0.28
+  },
+  "indb:BFP134": {
+    "calcium_mg": 7.25,
+    "folate_ug": 5.12,
+    "iron_mg": 0.33,
+    "magnesium_mg": 11.29,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.52,
+    "zinc_mg": 0.36
+  },
+  "indb:BFP136": {
+    "calcium_mg": 18.18,
+    "folate_ug": 23.43,
+    "iron_mg": 0.78,
+    "magnesium_mg": 21.46,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.22,
+    "zinc_mg": 0.6
+  },
+  "indb:BFP137": {
+    "calcium_mg": 19.09,
+    "folate_ug": 23.58,
+    "iron_mg": 0.82,
+    "magnesium_mg": 21.07,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.13,
+    "zinc_mg": 0.59
+  },
+  "indb:BFP138": {
+    "calcium_mg": 16.51,
+    "folate_ug": 22.26,
+    "iron_mg": 0.77,
+    "magnesium_mg": 20.05,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.04,
+    "zinc_mg": 0.57
+  },
+  "indb:BFP141": {
+    "calcium_mg": 49.87,
+    "folate_ug": 5.94,
+    "iron_mg": 1.25,
+    "magnesium_mg": 22.89,
+    "vit_a_ug": 8.22,
+    "vit_c_mg": 0.68,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP142": {
+    "calcium_mg": 32.25,
+    "folate_ug": 5.79,
+    "iron_mg": 0.98,
+    "magnesium_mg": 24.8,
+    "vit_a_ug": 12.17,
+    "vit_c_mg": 0.67,
+    "zinc_mg": 0.51
+  },
+  "indb:BFP143": {
+    "calcium_mg": 14.51,
+    "folate_ug": 10.25,
+    "iron_mg": 0.55,
+    "magnesium_mg": 14.39,
+    "vit_a_ug": 0.77,
+    "vit_c_mg": 8.25,
+    "zinc_mg": 0.8
+  },
+  "indb:BFP144": {
+    "calcium_mg": 5.05,
+    "folate_ug": 4.56,
+    "iron_mg": 0.31,
+    "magnesium_mg": 9.97,
+    "vit_a_ug": 8.03,
+    "vit_c_mg": 0.14,
+    "zinc_mg": 0.22
+  },
+  "indb:BFP147": {
+    "calcium_mg": 93.2,
+    "folate_ug": 25.74,
+    "iron_mg": 2.31,
+    "magnesium_mg": 42.92,
+    "vit_a_ug": 7.94,
+    "vit_c_mg": 0.4,
+    "zinc_mg": 1.56
+  },
+  "indb:BFP148": {
+    "calcium_mg": 19.35,
+    "folate_ug": 25.35,
+    "iron_mg": 1.5,
+    "magnesium_mg": 55.44,
+    "vit_a_ug": 89.5,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.39
+  },
+  "indb:BFP150": {
+    "calcium_mg": 31.79,
+    "folate_ug": 32.21,
+    "iron_mg": 1.21,
+    "magnesium_mg": 36.14,
+    "vit_a_ug": 23.32,
+    "vit_c_mg": 18.77,
+    "zinc_mg": 0.72
+  },
+  "indb:BFP151": {
+    "calcium_mg": 171.23,
+    "folate_ug": 47.77,
+    "iron_mg": 1.27,
+    "magnesium_mg": 39.72,
+    "vit_a_ug": 32.77,
+    "vit_c_mg": 5.83,
+    "zinc_mg": 1.48
+  },
+  "indb:BFP152": {
+    "calcium_mg": 40.86,
+    "folate_ug": 27.96,
+    "iron_mg": 1.23,
+    "magnesium_mg": 41.71,
+    "vit_a_ug": 47.52,
+    "vit_c_mg": 9.04,
+    "zinc_mg": 0.86
+  },
+  "indb:BFP153": {
+    "calcium_mg": 6.36,
+    "folate_ug": 18.05,
+    "iron_mg": 0.83,
+    "magnesium_mg": 23.3,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.68,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP154": {
+    "calcium_mg": 86.86,
+    "folate_ug": 32.5,
+    "iron_mg": 0.75,
+    "magnesium_mg": 27.05,
+    "vit_a_ug": 77.42,
+    "vit_c_mg": 6.51,
+    "zinc_mg": 0.62
+  },
+  "indb:BFP157": {
+    "calcium_mg": 68.28,
+    "folate_ug": 11.85,
+    "iron_mg": 1.85,
+    "magnesium_mg": 22.39,
+    "vit_a_ug": 9.57,
+    "vit_c_mg": 7.25,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP158": {
+    "calcium_mg": 40.82,
+    "folate_ug": 11.34,
+    "iron_mg": 0.71,
+    "magnesium_mg": 15.3,
+    "vit_a_ug": 8.19,
+    "vit_c_mg": 7.93,
+    "zinc_mg": 0.9
+  },
+  "indb:BFP159": {
+    "calcium_mg": 80.73,
+    "folate_ug": 19.84,
+    "iron_mg": 0.55,
+    "magnesium_mg": 15.07,
+    "vit_a_ug": 8.17,
+    "vit_c_mg": 8.89,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP161": {
+    "calcium_mg": 24.61,
+    "folate_ug": 6.35,
+    "iron_mg": 0.49,
+    "magnesium_mg": 8.28,
+    "vit_a_ug": 10.7,
+    "vit_c_mg": 4.52,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP162": {
+    "calcium_mg": 32.89,
+    "folate_ug": 16.32,
+    "iron_mg": 0.57,
+    "magnesium_mg": 13.26,
+    "vit_a_ug": 12.58,
+    "vit_c_mg": 10.24,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP163": {
+    "calcium_mg": 9.89,
+    "folate_ug": 8.57,
+    "iron_mg": 0.64,
+    "magnesium_mg": 16.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 34.84,
+    "zinc_mg": 0.17
+  },
+  "indb:BFP164": {
+    "calcium_mg": 12.27,
+    "folate_ug": 9.74,
+    "iron_mg": 1.07,
+    "magnesium_mg": 18.74,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP165": {
+    "calcium_mg": 15.96,
+    "folate_ug": 13.37,
+    "iron_mg": 1.15,
+    "magnesium_mg": 18.54,
+    "vit_a_ug": 19.17,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.57
+  },
+  "indb:BFP166": {
+    "calcium_mg": 7.69,
+    "folate_ug": 8.59,
+    "iron_mg": 0.52,
+    "magnesium_mg": 16.62,
+    "vit_a_ug": 13.29,
+    "vit_c_mg": 1.03,
+    "zinc_mg": 0.25
+  },
+  "indb:BFP168": {
+    "calcium_mg": 20.45,
+    "folate_ug": 20.2,
+    "iron_mg": 0.63,
+    "magnesium_mg": 16.74,
+    "vit_a_ug": 109.32,
+    "vit_c_mg": 15.89,
+    "zinc_mg": 0.26
+  },
+  "indb:BFP170": {
+    "calcium_mg": 8.29,
+    "folate_ug": 6.2,
+    "iron_mg": 0.85,
+    "magnesium_mg": 9.99,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.52,
+    "zinc_mg": 0.34
+  },
+  "indb:BFP171": {
+    "calcium_mg": 16.4,
+    "folate_ug": 20.46,
+    "iron_mg": 0.83,
+    "magnesium_mg": 28.53,
+    "vit_a_ug": 17.32,
+    "vit_c_mg": 6.54,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP172": {
+    "calcium_mg": 21.81,
+    "folate_ug": 26.26,
+    "iron_mg": 0.89,
+    "magnesium_mg": 23.79,
+    "vit_a_ug": 22.86,
+    "vit_c_mg": 4.66,
+    "zinc_mg": 0.29
+  },
+  "indb:BFP174": {
+    "calcium_mg": 2.99,
+    "folate_ug": 3.18,
+    "iron_mg": 0.18,
+    "magnesium_mg": 3.98,
+    "vit_a_ug": 17.81,
+    "vit_c_mg": 2.81,
+    "zinc_mg": 0.06
+  },
+  "indb:BFP176": {
+    "calcium_mg": 16.56,
+    "folate_ug": 7.36,
+    "iron_mg": 0.59,
+    "magnesium_mg": 14.66,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.43,
+    "zinc_mg": 0.17
+  },
+  "indb:BFP177": {
+    "calcium_mg": 15.56,
+    "folate_ug": 7.33,
+    "iron_mg": 0.52,
+    "magnesium_mg": 13.98,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.0,
+    "zinc_mg": 0.16
+  },
+  "indb:BFP178": {
+    "calcium_mg": 25.04,
+    "folate_ug": 20.06,
+    "iron_mg": 1.0,
+    "magnesium_mg": 32.57,
+    "vit_a_ug": 20.42,
+    "vit_c_mg": 0.21,
+    "zinc_mg": 0.42
+  },
+  "indb:BFP179": {
+    "calcium_mg": 21.45,
+    "folate_ug": 18.22,
+    "iron_mg": 0.71,
+    "magnesium_mg": 20.55,
+    "vit_a_ug": 52.57,
+    "vit_c_mg": 6.44,
+    "zinc_mg": 0.33
+  },
+  "indb:BFP185": {
+    "calcium_mg": 32.03,
+    "folate_ug": 26.18,
+    "iron_mg": 0.95,
+    "magnesium_mg": 23.41,
+    "vit_a_ug": 0.39,
+    "vit_c_mg": 4.56,
+    "zinc_mg": 0.44
+  },
+  "indb:BFP187": {
+    "calcium_mg": 151.08,
+    "folate_ug": 52.81,
+    "iron_mg": 1.89,
+    "magnesium_mg": 37.09,
+    "vit_a_ug": 7.12,
+    "vit_c_mg": 5.24,
+    "zinc_mg": 0.89
+  },
+  "indb:BFP190": {
+    "calcium_mg": 112.25,
+    "folate_ug": 10.29,
+    "iron_mg": 1.39,
+    "magnesium_mg": 10.66,
+    "vit_a_ug": 5.69,
+    "vit_c_mg": 1.27,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP194": {
+    "calcium_mg": 79.07,
+    "folate_ug": 8.68,
+    "iron_mg": 1.09,
+    "magnesium_mg": 8.63,
+    "vit_a_ug": 18.17,
+    "vit_c_mg": 1.51,
+    "zinc_mg": 0.16
+  },
+  "indb:BFP197": {
+    "calcium_mg": 23.84,
+    "folate_ug": 9.08,
+    "iron_mg": 1.01,
+    "magnesium_mg": 18.97,
+    "vit_a_ug": 1.61,
+    "vit_c_mg": 5.53,
+    "zinc_mg": 1.28
+  },
+  "indb:BFP198": {
+    "calcium_mg": 98.67,
+    "folate_ug": 12.03,
+    "iron_mg": 1.41,
+    "magnesium_mg": 9.99,
+    "vit_a_ug": 3.07,
+    "vit_c_mg": 8.26,
+    "zinc_mg": 0.18
+  },
+  "indb:BFP199": {
+    "calcium_mg": 117.44,
+    "folate_ug": 11.78,
+    "iron_mg": 2.19,
+    "magnesium_mg": 19.83,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 8.82,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP201": {
+    "calcium_mg": 12.91,
+    "folate_ug": 11.35,
+    "iron_mg": 0.55,
+    "magnesium_mg": 8.06,
+    "vit_a_ug": 25.09,
+    "vit_c_mg": 1.96,
+    "zinc_mg": 0.56
+  },
+  "indb:BFP204": {
+    "calcium_mg": 89.7,
+    "folate_ug": 19.98,
+    "iron_mg": 1.18,
+    "magnesium_mg": 33.57,
+    "vit_a_ug": 8.44,
+    "vit_c_mg": 4.66,
+    "zinc_mg": 0.62
+  },
+  "indb:BFP205": {
+    "calcium_mg": 21.42,
+    "folate_ug": 20.57,
+    "iron_mg": 0.81,
+    "magnesium_mg": 21.71,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.89,
+    "zinc_mg": 0.37
+  },
+  "indb:BFP206": {
+    "calcium_mg": 20.32,
+    "folate_ug": 23.37,
+    "iron_mg": 0.99,
+    "magnesium_mg": 22.75,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 17.56,
+    "zinc_mg": 0.45
+  },
+  "indb:BFP208": {
+    "calcium_mg": 49.75,
+    "folate_ug": 78.93,
+    "iron_mg": 1.69,
+    "magnesium_mg": 52.12,
+    "vit_a_ug": 12.99,
+    "vit_c_mg": 20.4,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP210": {
+    "calcium_mg": 47.09,
+    "folate_ug": 14.52,
+    "iron_mg": 0.38,
+    "magnesium_mg": 11.15,
+    "vit_a_ug": 5.47,
+    "vit_c_mg": 6.83,
+    "zinc_mg": 0.34
+  },
+  "indb:BFP212": {
+    "calcium_mg": 13.61,
+    "folate_ug": 9.86,
+    "iron_mg": 0.79,
+    "magnesium_mg": 19.34,
+    "vit_a_ug": 60.39,
+    "vit_c_mg": 0.23,
+    "zinc_mg": 0.74
+  },
+  "indb:BFP214": {
+    "calcium_mg": 82.68,
+    "folate_ug": 18.74,
+    "iron_mg": 0.89,
+    "magnesium_mg": 21.76,
+    "vit_a_ug": 20.26,
+    "vit_c_mg": 2.84,
+    "zinc_mg": 0.63
+  },
+  "indb:BFP216": {
+    "calcium_mg": 21.24,
+    "folate_ug": 13.73,
+    "iron_mg": 0.87,
+    "magnesium_mg": 21.29,
+    "vit_a_ug": 3.16,
+    "vit_c_mg": 13.91,
+    "zinc_mg": 0.48
+  },
+  "indb:BFP217": {
+    "calcium_mg": 50.37,
+    "folate_ug": 15.01,
+    "iron_mg": 0.82,
+    "magnesium_mg": 21.54,
+    "vit_a_ug": 27.78,
+    "vit_c_mg": 3.43,
+    "zinc_mg": 0.64
+  },
+  "indb:BFP218": {
+    "calcium_mg": 73.36,
+    "folate_ug": 44.67,
+    "iron_mg": 0.78,
+    "magnesium_mg": 19.27,
+    "vit_a_ug": 61.75,
+    "vit_c_mg": 33.8,
+    "zinc_mg": 0.67
+  },
+  "indb:BFP220": {
+    "calcium_mg": 18.41,
+    "folate_ug": 16.75,
+    "iron_mg": 0.96,
+    "magnesium_mg": 19.98,
+    "vit_a_ug": 2.18,
+    "vit_c_mg": 13.01,
+    "zinc_mg": 0.4
+  },
+  "indb:BFP222": {
+    "calcium_mg": 68.66,
+    "folate_ug": 16.96,
+    "iron_mg": 1.06,
+    "magnesium_mg": 29.57,
+    "vit_a_ug": 8.46,
+    "vit_c_mg": 2.89,
+    "zinc_mg": 0.68
+  },
+  "indb:BFP223": {
+    "calcium_mg": 44.44,
+    "folate_ug": 14.96,
+    "iron_mg": 0.85,
+    "magnesium_mg": 27.62,
+    "vit_a_ug": 11.12,
+    "vit_c_mg": 3.02,
+    "zinc_mg": 0.44
+  },
+  "indb:BFP229": {
+    "calcium_mg": 21.94,
+    "folate_ug": 11.67,
+    "iron_mg": 0.91,
+    "magnesium_mg": 23.46,
+    "vit_a_ug": 6.02,
+    "vit_c_mg": 3.29,
+    "zinc_mg": 0.38
+  },
+  "indb:BFP230": {
+    "calcium_mg": 37.25,
+    "folate_ug": 15.25,
+    "iron_mg": 0.96,
+    "magnesium_mg": 35.67,
+    "vit_a_ug": 0.65,
+    "vit_c_mg": 1.3,
+    "zinc_mg": 0.72
+  },
+  "indb:BFP231": {
+    "calcium_mg": 18.8,
+    "folate_ug": 11.02,
+    "iron_mg": 0.35,
+    "magnesium_mg": 29.35,
+    "vit_a_ug": 37.5,
+    "vit_c_mg": 2.14,
+    "zinc_mg": 0.48
+  },
+  "indb:BFP232": {
+    "calcium_mg": 36.15,
+    "folate_ug": 12.12,
+    "iron_mg": 0.46,
+    "magnesium_mg": 24.55,
+    "vit_a_ug": 43.75,
+    "vit_c_mg": 8.84,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP233": {
+    "calcium_mg": 60.04,
+    "folate_ug": 16.53,
+    "iron_mg": 0.55,
+    "magnesium_mg": 24.23,
+    "vit_a_ug": 56.78,
+    "vit_c_mg": 6.0,
+    "zinc_mg": 0.51
+  },
+  "indb:BFP234": {
+    "calcium_mg": 63.87,
+    "folate_ug": 15.32,
+    "iron_mg": 0.59,
+    "magnesium_mg": 18.5,
+    "vit_a_ug": 82.71,
+    "vit_c_mg": 0.82,
+    "zinc_mg": 0.57
+  },
+  "indb:BFP239": {
+    "calcium_mg": 23.74,
+    "folate_ug": 17.65,
+    "iron_mg": 0.97,
+    "magnesium_mg": 25.3,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.92,
+    "zinc_mg": 0.31
+  },
+  "indb:BFP240": {
+    "calcium_mg": 41.59,
+    "folate_ug": 29.51,
+    "iron_mg": 1.52,
+    "magnesium_mg": 21.72,
+    "vit_a_ug": 65.32,
+    "vit_c_mg": 12.55,
+    "zinc_mg": 0.63
+  },
+  "indb:BFP241": {
+    "calcium_mg": 19.63,
+    "folate_ug": 23.6,
+    "iron_mg": 0.95,
+    "magnesium_mg": 23.16,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 18.73,
+    "zinc_mg": 0.45
+  },
+  "indb:BFP242": {
+    "calcium_mg": 36.36,
+    "folate_ug": 11.79,
+    "iron_mg": 0.47,
+    "magnesium_mg": 15.87,
+    "vit_a_ug": 3.69,
+    "vit_c_mg": 11.32,
+    "zinc_mg": 0.25
+  },
+  "indb:BFP249": {
+    "calcium_mg": 8.35,
+    "folate_ug": 5.79,
+    "iron_mg": 0.31,
+    "magnesium_mg": 8.55,
+    "vit_a_ug": 7.14,
+    "vit_c_mg": 4.81,
+    "zinc_mg": 0.11
+  },
+  "indb:BFP250": {
+    "calcium_mg": 11.36,
+    "folate_ug": 8.43,
+    "iron_mg": 0.24,
+    "magnesium_mg": 8.78,
+    "vit_a_ug": 7.14,
+    "vit_c_mg": 3.66,
+    "zinc_mg": 0.08
+  },
+  "indb:BFP257": {
+    "calcium_mg": 43.67,
+    "folate_ug": 72.22,
+    "iron_mg": 1.59,
+    "magnesium_mg": 49.44,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 23.49,
+    "zinc_mg": 0.33
+  },
+  "indb:BFP258": {
+    "calcium_mg": 131.88,
+    "folate_ug": 38.24,
+    "iron_mg": 2.37,
+    "magnesium_mg": 40.41,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 40.71,
+    "zinc_mg": 0.38
+  },
+  "indb:BFP259": {
+    "calcium_mg": 165.84,
+    "folate_ug": 36.12,
+    "iron_mg": 2.36,
+    "magnesium_mg": 43.74,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 33.57,
+    "zinc_mg": 0.82
+  },
+  "indb:BFP261": {
+    "calcium_mg": 31.54,
+    "folate_ug": 22.86,
+    "iron_mg": 0.98,
+    "magnesium_mg": 20.93,
+    "vit_a_ug": 24.85,
+    "vit_c_mg": 15.26,
+    "zinc_mg": 1.43
+  },
+  "indb:BFP262": {
+    "calcium_mg": 29.82,
+    "folate_ug": 23.38,
+    "iron_mg": 0.95,
+    "magnesium_mg": 26.41,
+    "vit_a_ug": 14.19,
+    "vit_c_mg": 18.48,
+    "zinc_mg": 0.98
+  },
+  "indb:BFP263": {
+    "calcium_mg": 22.77,
+    "folate_ug": 16.33,
+    "iron_mg": 0.68,
+    "magnesium_mg": 25.76,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.04,
+    "zinc_mg": 0.31
+  },
+  "indb:BFP264": {
+    "calcium_mg": 32.08,
+    "folate_ug": 17.32,
+    "iron_mg": 0.99,
+    "magnesium_mg": 35.19,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.63,
+    "zinc_mg": 0.4
+  },
+  "indb:BFP266": {
+    "calcium_mg": 19.63,
+    "folate_ug": 31.52,
+    "iron_mg": 0.63,
+    "magnesium_mg": 22.0,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.65,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP269": {
+    "calcium_mg": 67.88,
+    "folate_ug": 51.27,
+    "iron_mg": 0.88,
+    "magnesium_mg": 52.6,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 17.48,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP272": {
+    "calcium_mg": 44.2,
+    "folate_ug": 47.5,
+    "iron_mg": 0.95,
+    "magnesium_mg": 30.98,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.51,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP273": {
+    "calcium_mg": 17.25,
+    "folate_ug": 40.3,
+    "iron_mg": 0.91,
+    "magnesium_mg": 24.19,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 29.99,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP276": {
+    "calcium_mg": 21.05,
+    "folate_ug": 31.4,
+    "iron_mg": 0.98,
+    "magnesium_mg": 25.64,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 27.98,
+    "zinc_mg": 0.45
+  },
+  "indb:BFP277": {
+    "calcium_mg": 27.11,
+    "folate_ug": 28.31,
+    "iron_mg": 0.68,
+    "magnesium_mg": 22.88,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 25.93,
+    "zinc_mg": 0.24
+  },
+  "indb:BFP278": {
+    "calcium_mg": 13.3,
+    "folate_ug": 15.94,
+    "iron_mg": 0.34,
+    "magnesium_mg": 8.61,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 9.82,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP279": {
+    "calcium_mg": 26.99,
+    "folate_ug": 48.94,
+    "iron_mg": 0.71,
+    "magnesium_mg": 17.1,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 39.6,
+    "zinc_mg": 0.4
+  },
+  "indb:BFP280": {
+    "calcium_mg": 26.4,
+    "folate_ug": 18.72,
+    "iron_mg": 1.26,
+    "magnesium_mg": 28.3,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.5,
+    "zinc_mg": 0.5
+  },
+  "indb:BFP282": {
+    "calcium_mg": 100.19,
+    "folate_ug": 36.64,
+    "iron_mg": 0.92,
+    "magnesium_mg": 20.59,
+    "vit_a_ug": 68.29,
+    "vit_c_mg": 29.63,
+    "zinc_mg": 0.65
+  },
+  "indb:BFP284": {
+    "calcium_mg": 71.83,
+    "folate_ug": 26.17,
+    "iron_mg": 0.66,
+    "magnesium_mg": 13.73,
+    "vit_a_ug": 47.15,
+    "vit_c_mg": 2.54,
+    "zinc_mg": 0.91
+  },
+  "indb:BFP286": {
+    "calcium_mg": 18.1,
+    "folate_ug": 20.28,
+    "iron_mg": 0.76,
+    "magnesium_mg": 20.3,
+    "vit_a_ug": 119.63,
+    "vit_c_mg": 16.84,
+    "zinc_mg": 0.44
+  },
+  "indb:BFP287": {
+    "calcium_mg": 10.38,
+    "folate_ug": 15.08,
+    "iron_mg": 0.57,
+    "magnesium_mg": 23.89,
+    "vit_a_ug": 24.79,
+    "vit_c_mg": 22.46,
+    "zinc_mg": 0.28
+  },
+  "indb:BFP288": {
+    "calcium_mg": 25.72,
+    "folate_ug": 22.35,
+    "iron_mg": 0.81,
+    "magnesium_mg": 20.95,
+    "vit_a_ug": 70.47,
+    "vit_c_mg": 18.04,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP289": {
+    "calcium_mg": 55.25,
+    "folate_ug": 25.88,
+    "iron_mg": 0.87,
+    "magnesium_mg": 25.91,
+    "vit_a_ug": 47.06,
+    "vit_c_mg": 19.57,
+    "zinc_mg": 0.75
+  },
+  "indb:BFP290": {
+    "calcium_mg": 11.43,
+    "folate_ug": 15.2,
+    "iron_mg": 0.55,
+    "magnesium_mg": 22.56,
+    "vit_a_ug": 70.64,
+    "vit_c_mg": 21.95,
+    "zinc_mg": 0.27
+  },
+  "indb:BFP292": {
+    "calcium_mg": 84.97,
+    "folate_ug": 13.34,
+    "iron_mg": 0.36,
+    "magnesium_mg": 12.24,
+    "vit_a_ug": 59.27,
+    "vit_c_mg": 14.13,
+    "zinc_mg": 0.36
+  },
+  "indb:BFP293": {
+    "calcium_mg": 119.69,
+    "folate_ug": 20.68,
+    "iron_mg": 0.57,
+    "magnesium_mg": 15.99,
+    "vit_a_ug": 91.28,
+    "vit_c_mg": 14.91,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP294": {
+    "calcium_mg": 99.48,
+    "folate_ug": 21.5,
+    "iron_mg": 0.58,
+    "magnesium_mg": 19.44,
+    "vit_a_ug": 76.79,
+    "vit_c_mg": 11.34,
+    "zinc_mg": 0.55
+  },
+  "indb:BFP296": {
+    "calcium_mg": 133.69,
+    "folate_ug": 86.09,
+    "iron_mg": 2.15,
+    "magnesium_mg": 53.0,
+    "vit_a_ug": 140.49,
+    "vit_c_mg": 15.11,
+    "zinc_mg": 0.94
+  },
+  "indb:BFP299": {
+    "calcium_mg": 18.13,
+    "folate_ug": 18.49,
+    "iron_mg": 0.55,
+    "magnesium_mg": 6.48,
+    "vit_a_ug": 44.49,
+    "vit_c_mg": 2.7,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP300": {
+    "calcium_mg": 23.25,
+    "folate_ug": 23.36,
+    "iron_mg": 0.9,
+    "magnesium_mg": 19.19,
+    "vit_a_ug": 26.98,
+    "vit_c_mg": 16.43,
+    "zinc_mg": 0.42
+  },
+  "indb:BFP301": {
+    "calcium_mg": 33.71,
+    "folate_ug": 34.85,
+    "iron_mg": 1.27,
+    "magnesium_mg": 19.14,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 26.72,
+    "zinc_mg": 0.28
+  },
+  "indb:BFP302": {
+    "calcium_mg": 45.65,
+    "folate_ug": 52.16,
+    "iron_mg": 0.85,
+    "magnesium_mg": 20.75,
+    "vit_a_ug": 11.14,
+    "vit_c_mg": 33.71,
+    "zinc_mg": 0.59
+  },
+  "indb:BFP303": {
+    "calcium_mg": 68.49,
+    "folate_ug": 18.56,
+    "iron_mg": 0.52,
+    "magnesium_mg": 21.87,
+    "vit_a_ug": 7.3,
+    "vit_c_mg": 5.85,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP305": {
+    "calcium_mg": 17.54,
+    "folate_ug": 18.74,
+    "iron_mg": 0.77,
+    "magnesium_mg": 17.28,
+    "vit_a_ug": 6.41,
+    "vit_c_mg": 21.47,
+    "zinc_mg": 0.36
+  },
+  "indb:BFP306": {
+    "calcium_mg": 37.14,
+    "folate_ug": 15.17,
+    "iron_mg": 0.87,
+    "magnesium_mg": 17.23,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 11.57,
+    "zinc_mg": 0.22
+  },
+  "indb:BFP307": {
+    "calcium_mg": 44.28,
+    "folate_ug": 18.34,
+    "iron_mg": 1.18,
+    "magnesium_mg": 20.76,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 16.86,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP308": {
+    "calcium_mg": 28.61,
+    "folate_ug": 8.97,
+    "iron_mg": 0.41,
+    "magnesium_mg": 7.96,
+    "vit_a_ug": 64.7,
+    "vit_c_mg": 14.36,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP310": {
+    "calcium_mg": 6.98,
+    "folate_ug": 0.97,
+    "iron_mg": 0.48,
+    "magnesium_mg": 4.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.19,
+    "zinc_mg": 0.07
+  },
+  "indb:BFP312": {
+    "calcium_mg": 75.54,
+    "folate_ug": 4.87,
+    "iron_mg": 0.27,
+    "magnesium_mg": 6.83,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.11,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP313": {
+    "calcium_mg": 194.59,
+    "folate_ug": 18.84,
+    "iron_mg": 0.18,
+    "magnesium_mg": 19.93,
+    "vit_a_ug": 26.77,
+    "vit_c_mg": 2.55,
+    "zinc_mg": 0.69
+  },
+  "indb:BFP316": {
+    "calcium_mg": 146.72,
+    "folate_ug": 20.3,
+    "iron_mg": 0.55,
+    "magnesium_mg": 22.13,
+    "vit_a_ug": 17.76,
+    "vit_c_mg": 4.92,
+    "zinc_mg": 0.57
+  },
+  "indb:BFP318": {
+    "calcium_mg": 130.11,
+    "folate_ug": 18.64,
+    "iron_mg": 0.33,
+    "magnesium_mg": 17.42,
+    "vit_a_ug": 16.47,
+    "vit_c_mg": 4.18,
+    "zinc_mg": 0.47
+  },
+  "indb:BFP320": {
+    "calcium_mg": 191.01,
+    "folate_ug": 33.23,
+    "iron_mg": 1.68,
+    "magnesium_mg": 48.55,
+    "vit_a_ug": 21.03,
+    "vit_c_mg": 4.55,
+    "zinc_mg": 0.92
+  },
+  "indb:BFP321": {
+    "calcium_mg": 142.96,
+    "folate_ug": 79.07,
+    "iron_mg": 1.61,
+    "magnesium_mg": 54.45,
+    "vit_a_ug": 13.78,
+    "vit_c_mg": 16.2,
+    "zinc_mg": 0.59
+  },
+  "indb:BFP322": {
+    "calcium_mg": 206.31,
+    "folate_ug": 30.12,
+    "iron_mg": 1.46,
+    "magnesium_mg": 35.47,
+    "vit_a_ug": 13.78,
+    "vit_c_mg": 21.49,
+    "zinc_mg": 0.85
+  },
+  "indb:BFP325": {
+    "calcium_mg": 134.53,
+    "folate_ug": 17.45,
+    "iron_mg": 0.27,
+    "magnesium_mg": 18.8,
+    "vit_a_ug": 17.63,
+    "vit_c_mg": 12.52,
+    "zinc_mg": 0.5
+  },
+  "indb:BFP326": {
+    "calcium_mg": 133.23,
+    "folate_ug": 17.36,
+    "iron_mg": 0.31,
+    "magnesium_mg": 24.32,
+    "vit_a_ug": 17.63,
+    "vit_c_mg": 3.61,
+    "zinc_mg": 0.51
+  },
+  "indb:BFP327": {
+    "calcium_mg": 136.06,
+    "folate_ug": 37.55,
+    "iron_mg": 0.34,
+    "magnesium_mg": 19.01,
+    "vit_a_ug": 17.63,
+    "vit_c_mg": 11.45,
+    "zinc_mg": 0.5
+  },
+  "indb:BFP328": {
+    "calcium_mg": 136.93,
+    "folate_ug": 21.09,
+    "iron_mg": 0.28,
+    "magnesium_mg": 19.61,
+    "vit_a_ug": 17.63,
+    "vit_c_mg": 68.43,
+    "zinc_mg": 0.54
+  },
+  "indb:BFP329": {
+    "calcium_mg": 134.52,
+    "folate_ug": 14.4,
+    "iron_mg": 0.26,
+    "magnesium_mg": 17.07,
+    "vit_a_ug": 17.63,
+    "vit_c_mg": 6.64,
+    "zinc_mg": 0.48
+  },
+  "indb:BFP334": {
+    "calcium_mg": 94.18,
+    "folate_ug": 13.4,
+    "iron_mg": 0.23,
+    "magnesium_mg": 11.57,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.32,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP336": {
+    "calcium_mg": 95.61,
+    "folate_ug": 10.07,
+    "iron_mg": 0.24,
+    "magnesium_mg": 11.48,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.01,
+    "zinc_mg": 0.31
+  },
+  "indb:BFP338": {
+    "calcium_mg": 75.67,
+    "folate_ug": 4.93,
+    "iron_mg": 0.18,
+    "magnesium_mg": 8.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.75,
+    "zinc_mg": 0.25
+  },
+  "indb:BFP345": {
+    "calcium_mg": 90.59,
+    "folate_ug": 15.61,
+    "iron_mg": 0.53,
+    "magnesium_mg": 8.42,
+    "vit_a_ug": 43.9,
+    "vit_c_mg": 1.34,
+    "zinc_mg": 0.5
+  },
+  "indb:BFP346": {
+    "calcium_mg": 81.27,
+    "folate_ug": 6.15,
+    "iron_mg": 0.1,
+    "magnesium_mg": 6.63,
+    "vit_a_ug": 158.46,
+    "vit_c_mg": 1.36,
+    "zinc_mg": 0.25
+  },
+  "indb:BFP347": {
+    "calcium_mg": 77.42,
+    "folate_ug": 12.13,
+    "iron_mg": 0.34,
+    "magnesium_mg": 7.41,
+    "vit_a_ug": 165.01,
+    "vit_c_mg": 1.18,
+    "zinc_mg": 0.38
+  },
+  "indb:BFP348": {
+    "calcium_mg": 77.08,
+    "folate_ug": 12.1,
+    "iron_mg": 0.34,
+    "magnesium_mg": 7.36,
+    "vit_a_ug": 164.33,
+    "vit_c_mg": 1.17,
+    "zinc_mg": 0.39
+  },
+  "indb:BFP350": {
+    "calcium_mg": 73.22,
+    "folate_ug": 12.09,
+    "iron_mg": 0.51,
+    "magnesium_mg": 14.52,
+    "vit_a_ug": 151.22,
+    "vit_c_mg": 1.07,
+    "zinc_mg": 0.47
+  },
+  "indb:BFP351": {
+    "calcium_mg": 67.38,
+    "folate_ug": 12.19,
+    "iron_mg": 0.89,
+    "magnesium_mg": 37.5,
+    "vit_a_ug": 125.06,
+    "vit_c_mg": 0.9,
+    "zinc_mg": 0.8
+  },
+  "indb:BFP352": {
+    "calcium_mg": 56.67,
+    "folate_ug": 5.22,
+    "iron_mg": 0.24,
+    "magnesium_mg": 12.33,
+    "vit_a_ug": 112.13,
+    "vit_c_mg": 1.37,
+    "zinc_mg": 0.27
+  },
+  "indb:BFP353": {
+    "calcium_mg": 18.8,
+    "folate_ug": 3.8,
+    "iron_mg": 1.13,
+    "magnesium_mg": 53.0,
+    "vit_a_ug": 95.8,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.74
+  },
+  "indb:BFP354": {
+    "calcium_mg": 95.72,
+    "folate_ug": 4.33,
+    "iron_mg": 0.15,
+    "magnesium_mg": 9.79,
+    "vit_a_ug": 44.08,
+    "vit_c_mg": 1.3,
+    "zinc_mg": 0.31
+  },
+  "indb:BFP355": {
+    "calcium_mg": 60.61,
+    "folate_ug": 5.53,
+    "iron_mg": 0.22,
+    "magnesium_mg": 8.57,
+    "vit_a_ug": 109.17,
+    "vit_c_mg": 1.39,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP356": {
+    "calcium_mg": 72.26,
+    "folate_ug": 9.99,
+    "iron_mg": 0.26,
+    "magnesium_mg": 12.96,
+    "vit_a_ug": 184.22,
+    "vit_c_mg": 1.14,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP358": {
+    "calcium_mg": 60.55,
+    "folate_ug": 5.14,
+    "iron_mg": 0.11,
+    "magnesium_mg": 6.9,
+    "vit_a_ug": 126.27,
+    "vit_c_mg": 1.31,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP359": {
+    "calcium_mg": 56.34,
+    "folate_ug": 4.29,
+    "iron_mg": 0.16,
+    "magnesium_mg": 6.04,
+    "vit_a_ug": 99.37,
+    "vit_c_mg": 1.69,
+    "zinc_mg": 0.18
+  },
+  "indb:BFP360": {
+    "calcium_mg": 24.82,
+    "folate_ug": 0.87,
+    "iron_mg": 0.45,
+    "magnesium_mg": 6.7,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.12,
+    "zinc_mg": 0.04
+  },
+  "indb:BFP361": {
+    "calcium_mg": 17.4,
+    "folate_ug": 13.92,
+    "iron_mg": 0.53,
+    "magnesium_mg": 8.95,
+    "vit_a_ug": 24.73,
+    "vit_c_mg": 28.81,
+    "zinc_mg": 0.05
+  },
+  "indb:BFP362": {
+    "calcium_mg": 43.52,
+    "folate_ug": 8.59,
+    "iron_mg": 0.23,
+    "magnesium_mg": 12.73,
+    "vit_a_ug": 54.24,
+    "vit_c_mg": 5.04,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP363": {
+    "calcium_mg": 26.4,
+    "folate_ug": 8.77,
+    "iron_mg": 0.31,
+    "magnesium_mg": 9.95,
+    "vit_a_ug": 75.76,
+    "vit_c_mg": 9.03,
+    "zinc_mg": 0.2
+  },
+  "indb:BFP364": {
+    "calcium_mg": 71.69,
+    "folate_ug": 5.67,
+    "iron_mg": 0.15,
+    "magnesium_mg": 6.93,
+    "vit_a_ug": 46.67,
+    "vit_c_mg": 2.26,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP365": {
+    "calcium_mg": 45.25,
+    "folate_ug": 16.31,
+    "iron_mg": 0.96,
+    "magnesium_mg": 26.51,
+    "vit_a_ug": 196.5,
+    "vit_c_mg": 0.37,
+    "zinc_mg": 0.67
+  },
+  "indb:BFP366": {
+    "calcium_mg": 55.03,
+    "folate_ug": 12.88,
+    "iron_mg": 0.53,
+    "magnesium_mg": 6.74,
+    "vit_a_ug": 160.82,
+    "vit_c_mg": 3.57,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP367": {
+    "calcium_mg": 55.45,
+    "folate_ug": 14.01,
+    "iron_mg": 0.57,
+    "magnesium_mg": 7.19,
+    "vit_a_ug": 161.66,
+    "vit_c_mg": 4.18,
+    "zinc_mg": 0.4
+  },
+  "indb:BFP368": {
+    "calcium_mg": 57.13,
+    "folate_ug": 13.29,
+    "iron_mg": 0.54,
+    "magnesium_mg": 6.79,
+    "vit_a_ug": 171.05,
+    "vit_c_mg": 0.82,
+    "zinc_mg": 0.42
+  },
+  "indb:BFP369": {
+    "calcium_mg": 62.47,
+    "folate_ug": 13.01,
+    "iron_mg": 0.52,
+    "magnesium_mg": 6.94,
+    "vit_a_ug": 165.25,
+    "vit_c_mg": 0.55,
+    "zinc_mg": 0.43
+  },
+  "indb:BFP370": {
+    "calcium_mg": 62.91,
+    "folate_ug": 13.36,
+    "iron_mg": 0.68,
+    "magnesium_mg": 14.94,
+    "vit_a_ug": 160.8,
+    "vit_c_mg": 0.54,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP371": {
+    "calcium_mg": 5.94,
+    "folate_ug": 3.6,
+    "iron_mg": 0.21,
+    "magnesium_mg": 5.87,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.06,
+    "zinc_mg": 0.06
+  },
+  "indb:BFP372": {
+    "calcium_mg": 26.37,
+    "folate_ug": 5.02,
+    "iron_mg": 0.73,
+    "magnesium_mg": 8.64,
+    "vit_a_ug": 104.79,
+    "vit_c_mg": 0.64,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP373": {
+    "calcium_mg": 23.0,
+    "folate_ug": 5.3,
+    "iron_mg": 0.25,
+    "magnesium_mg": 6.3,
+    "vit_a_ug": 121.36,
+    "vit_c_mg": 6.57,
+    "zinc_mg": 0.13
+  },
+  "indb:BFP379": {
+    "calcium_mg": 38.49,
+    "folate_ug": 8.01,
+    "iron_mg": 1.05,
+    "magnesium_mg": 10.25,
+    "vit_a_ug": 97.51,
+    "vit_c_mg": 3.66,
+    "zinc_mg": 0.22
+  },
+  "indb:BFP380": {
+    "calcium_mg": 67.76,
+    "folate_ug": 10.84,
+    "iron_mg": 0.85,
+    "magnesium_mg": 25.73,
+    "vit_a_ug": 201.93,
+    "vit_c_mg": 0.76,
+    "zinc_mg": 0.64
+  },
+  "indb:BFP382": {
+    "calcium_mg": 48.77,
+    "folate_ug": 17.04,
+    "iron_mg": 0.55,
+    "magnesium_mg": 9.2,
+    "vit_a_ug": 100.54,
+    "vit_c_mg": 10.64,
+    "zinc_mg": 0.33
+  },
+  "indb:BFP388": {
+    "calcium_mg": 62.58,
+    "folate_ug": 3.27,
+    "iron_mg": 0.13,
+    "magnesium_mg": 5.13,
+    "vit_a_ug": 0.19,
+    "vit_c_mg": 0.86,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP389": {
+    "calcium_mg": 62.58,
+    "folate_ug": 3.27,
+    "iron_mg": 0.13,
+    "magnesium_mg": 5.13,
+    "vit_a_ug": 0.19,
+    "vit_c_mg": 0.86,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP390": {
+    "calcium_mg": 62.58,
+    "folate_ug": 3.27,
+    "iron_mg": 0.13,
+    "magnesium_mg": 5.13,
+    "vit_a_ug": 0.19,
+    "vit_c_mg": 0.86,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP391": {
+    "calcium_mg": 63.23,
+    "folate_ug": 3.82,
+    "iron_mg": 0.17,
+    "magnesium_mg": 6.42,
+    "vit_a_ug": 0.19,
+    "vit_c_mg": 0.86,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP392": {
+    "calcium_mg": 57.09,
+    "folate_ug": 2.98,
+    "iron_mg": 0.12,
+    "magnesium_mg": 4.68,
+    "vit_a_ug": 0.18,
+    "vit_c_mg": 0.79,
+    "zinc_mg": 0.19
+  },
+  "indb:BFP393": {
+    "calcium_mg": 62.31,
+    "folate_ug": 3.56,
+    "iron_mg": 0.15,
+    "magnesium_mg": 5.86,
+    "vit_a_ug": 0.19,
+    "vit_c_mg": 0.85,
+    "zinc_mg": 0.22
+  },
+  "indb:BFP396": {
+    "calcium_mg": 309.84,
+    "folate_ug": 52.94,
+    "iron_mg": 2.1,
+    "magnesium_mg": 54.94,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.56
+  },
+  "indb:BFP397": {
+    "calcium_mg": 107.53,
+    "folate_ug": 6.97,
+    "iron_mg": 0.24,
+    "magnesium_mg": 11.91,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.41,
+    "zinc_mg": 0.38
+  },
+  "indb:BFP401": {
+    "calcium_mg": 14.86,
+    "folate_ug": 6.86,
+    "iron_mg": 1.01,
+    "magnesium_mg": 11.53,
+    "vit_a_ug": 147.69,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.61
+  },
+  "indb:BFP403": {
+    "calcium_mg": 21.76,
+    "folate_ug": 19.1,
+    "iron_mg": 0.79,
+    "magnesium_mg": 23.61,
+    "vit_a_ug": 19.17,
+    "vit_c_mg": 5.01,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP404": {
+    "calcium_mg": 358.61,
+    "folate_ug": 60.69,
+    "iron_mg": 2.25,
+    "magnesium_mg": 69.26,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.04,
+    "zinc_mg": 1.81
+  },
+  "indb:BFP406": {
+    "calcium_mg": 35.27,
+    "folate_ug": 48.1,
+    "iron_mg": 2.39,
+    "magnesium_mg": 44.21,
+    "vit_a_ug": 228.6,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.12
+  },
+  "indb:BFP407": {
+    "calcium_mg": 18.04,
+    "folate_ug": 12.77,
+    "iron_mg": 1.81,
+    "magnesium_mg": 29.99,
+    "vit_a_ug": 220.4,
+    "vit_c_mg": 0.08,
+    "zinc_mg": 1.1
+  },
+  "indb:BFP412": {
+    "calcium_mg": 150.73,
+    "folate_ug": 67.53,
+    "iron_mg": 4.8,
+    "magnesium_mg": 109.57,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.79
+  },
+  "indb:BFP413": {
+    "calcium_mg": 63.3,
+    "folate_ug": 8.23,
+    "iron_mg": 3.3,
+    "magnesium_mg": 74.94,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP439": {
+    "calcium_mg": 5.31,
+    "folate_ug": 16.29,
+    "iron_mg": 0.58,
+    "magnesium_mg": 11.46,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.19,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP440": {
+    "calcium_mg": 66.58,
+    "folate_ug": 53.84,
+    "iron_mg": 1.05,
+    "magnesium_mg": 25.8,
+    "vit_a_ug": 6.59,
+    "vit_c_mg": 6.37,
+    "zinc_mg": 0.7
+  },
+  "indb:BFP442": {
+    "calcium_mg": 23.63,
+    "folate_ug": 13.96,
+    "iron_mg": 1.08,
+    "magnesium_mg": 20.73,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 22.2,
+    "zinc_mg": 0.17
+  },
+  "indb:BFP443": {
+    "calcium_mg": 47.59,
+    "folate_ug": 26.12,
+    "iron_mg": 2.06,
+    "magnesium_mg": 32.52,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 21.53,
+    "zinc_mg": 0.25
+  },
+  "indb:BFP444": {
+    "calcium_mg": 39.8,
+    "folate_ug": 18.85,
+    "iron_mg": 1.63,
+    "magnesium_mg": 27.59,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 22.42,
+    "zinc_mg": 0.24
+  },
+  "indb:BFP445": {
+    "calcium_mg": 46.4,
+    "folate_ug": 13.91,
+    "iron_mg": 1.22,
+    "magnesium_mg": 22.58,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 30.18,
+    "zinc_mg": 0.22
+  },
+  "indb:BFP446": {
+    "calcium_mg": 119.57,
+    "folate_ug": 37.38,
+    "iron_mg": 1.77,
+    "magnesium_mg": 100.09,
+    "vit_a_ug": 8.47,
+    "vit_c_mg": 10.75,
+    "zinc_mg": 1.72
+  },
+  "indb:BFP447": {
+    "calcium_mg": 15.17,
+    "folate_ug": 1.54,
+    "iron_mg": 0.7,
+    "magnesium_mg": 14.01,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.01,
+    "zinc_mg": 0.08
+  },
+  "indb:BFP448": {
+    "calcium_mg": 68.87,
+    "folate_ug": 102.54,
+    "iron_mg": 5.14,
+    "magnesium_mg": 166.84,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.11,
+    "zinc_mg": 2.96
+  },
+  "indb:BFP450": {
+    "calcium_mg": 73.55,
+    "folate_ug": 98.84,
+    "iron_mg": 5.44,
+    "magnesium_mg": 101.68,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.41,
+    "zinc_mg": 2.15
+  },
+  "indb:BFP451": {
+    "calcium_mg": 172.79,
+    "folate_ug": 23.74,
+    "iron_mg": 0.82,
+    "magnesium_mg": 25.58,
+    "vit_a_ug": 21.24,
+    "vit_c_mg": 9.96,
+    "zinc_mg": 0.61
+  },
+  "indb:BFP452": {
+    "calcium_mg": 129.58,
+    "folate_ug": 20.78,
+    "iron_mg": 0.37,
+    "magnesium_mg": 17.18,
+    "vit_a_ug": 16.78,
+    "vit_c_mg": 16.28,
+    "zinc_mg": 0.51
+  },
+  "indb:BFP453": {
+    "calcium_mg": 91.42,
+    "folate_ug": 16.42,
+    "iron_mg": 0.28,
+    "magnesium_mg": 11.86,
+    "vit_a_ug": 75.73,
+    "vit_c_mg": 10.69,
+    "zinc_mg": 0.37
+  },
+  "indb:BFP455": {
+    "calcium_mg": 76.75,
+    "folate_ug": 21.92,
+    "iron_mg": 1.15,
+    "magnesium_mg": 22.08,
+    "vit_a_ug": 60.83,
+    "vit_c_mg": 9.04,
+    "zinc_mg": 0.43
+  },
+  "indb:BFP456": {
+    "calcium_mg": 150.9,
+    "folate_ug": 21.95,
+    "iron_mg": 0.88,
+    "magnesium_mg": 19.26,
+    "vit_a_ug": 97.59,
+    "vit_c_mg": 11.61,
+    "zinc_mg": 0.7
+  },
+  "indb:BFP457": {
+    "calcium_mg": 100.73,
+    "folate_ug": 26.2,
+    "iron_mg": 1.24,
+    "magnesium_mg": 18.82,
+    "vit_a_ug": 142.26,
+    "vit_c_mg": 5.97,
+    "zinc_mg": 0.71
+  },
+  "indb:BFP458": {
+    "calcium_mg": 95.35,
+    "folate_ug": 29.91,
+    "iron_mg": 1.32,
+    "magnesium_mg": 50.4,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.66,
+    "zinc_mg": 0.97
+  },
+  "indb:BFP459": {
+    "calcium_mg": 114.99,
+    "folate_ug": 31.82,
+    "iron_mg": 1.7,
+    "magnesium_mg": 34.02,
+    "vit_a_ug": 97.59,
+    "vit_c_mg": 3.57,
+    "zinc_mg": 0.7
+  },
+  "indb:BFP460": {
+    "calcium_mg": 154.53,
+    "folate_ug": 41.11,
+    "iron_mg": 1.51,
+    "magnesium_mg": 34.25,
+    "vit_a_ug": 7.28,
+    "vit_c_mg": 0.36,
+    "zinc_mg": 0.78
+  },
+  "indb:BFP461": {
+    "calcium_mg": 78.45,
+    "folate_ug": 19.5,
+    "iron_mg": 1.12,
+    "magnesium_mg": 21.74,
+    "vit_a_ug": 14.32,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.68
+  },
+  "indb:BFP463": {
+    "calcium_mg": 117.68,
+    "folate_ug": 25.48,
+    "iron_mg": 1.23,
+    "magnesium_mg": 17.8,
+    "vit_a_ug": 155.95,
+    "vit_c_mg": 4.11,
+    "zinc_mg": 0.56
+  },
+  "indb:BFP466": {
+    "calcium_mg": 157.85,
+    "folate_ug": 24.43,
+    "iron_mg": 1.05,
+    "magnesium_mg": 23.81,
+    "vit_a_ug": 143.63,
+    "vit_c_mg": 10.63,
+    "zinc_mg": 0.83
+  },
+  "indb:BFP467": {
+    "calcium_mg": 188.02,
+    "folate_ug": 23.15,
+    "iron_mg": 1.11,
+    "magnesium_mg": 23.8,
+    "vit_a_ug": 264.51,
+    "vit_c_mg": 0.14,
+    "zinc_mg": 0.95
+  },
+  "indb:BFP468": {
+    "calcium_mg": 72.35,
+    "folate_ug": 18.69,
+    "iron_mg": 1.23,
+    "magnesium_mg": 13.19,
+    "vit_a_ug": 58.34,
+    "vit_c_mg": 11.03,
+    "zinc_mg": 0.48
+  },
+  "indb:BFP470": {
+    "calcium_mg": 256.25,
+    "folate_ug": 23.52,
+    "iron_mg": 1.22,
+    "magnesium_mg": 23.29,
+    "vit_a_ug": 80.73,
+    "vit_c_mg": 1.08,
+    "zinc_mg": 1.15
+  },
+  "indb:BFP471": {
+    "calcium_mg": 114.07,
+    "folate_ug": 31.85,
+    "iron_mg": 1.28,
+    "magnesium_mg": 16.08,
+    "vit_a_ug": 86.74,
+    "vit_c_mg": 4.66,
+    "zinc_mg": 0.83
+  },
+  "indb:BFP472": {
+    "calcium_mg": 77.13,
+    "folate_ug": 29.96,
+    "iron_mg": 1.27,
+    "magnesium_mg": 17.99,
+    "vit_a_ug": 112.76,
+    "vit_c_mg": 2.72,
+    "zinc_mg": 0.79
+  },
+  "indb:BFP473": {
+    "calcium_mg": 65.13,
+    "folate_ug": 13.07,
+    "iron_mg": 0.8,
+    "magnesium_mg": 14.48,
+    "vit_a_ug": 46.6,
+    "vit_c_mg": 1.95,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP476": {
+    "calcium_mg": 33.99,
+    "folate_ug": 28.26,
+    "iron_mg": 1.81,
+    "magnesium_mg": 36.21,
+    "vit_a_ug": 93.84,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.1
+  },
+  "indb:BFP478": {
+    "calcium_mg": 42.79,
+    "folate_ug": 18.82,
+    "iron_mg": 1.08,
+    "magnesium_mg": 24.88,
+    "vit_a_ug": 210.55,
+    "vit_c_mg": 0.4,
+    "zinc_mg": 0.73
+  },
+  "indb:BFP479": {
+    "calcium_mg": 16.39,
+    "folate_ug": 12.85,
+    "iron_mg": 0.6,
+    "magnesium_mg": 3.7,
+    "vit_a_ug": 169.25,
+    "vit_c_mg": 2.55,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP480": {
+    "calcium_mg": 0.0,
+    "folate_ug": 0.0,
+    "iron_mg": 0.0,
+    "magnesium_mg": 0.0,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.0
+  },
+  "indb:BFP482": {
+    "calcium_mg": 50.7,
+    "folate_ug": 19.77,
+    "iron_mg": 1.44,
+    "magnesium_mg": 38.78,
+    "vit_a_ug": 140.81,
+    "vit_c_mg": 0.29,
+    "zinc_mg": 0.95
+  },
+  "indb:BFP483": {
+    "calcium_mg": 47.2,
+    "folate_ug": 19.43,
+    "iron_mg": 0.94,
+    "magnesium_mg": 11.05,
+    "vit_a_ug": 152.18,
+    "vit_c_mg": 0.31,
+    "zinc_mg": 0.63
+  },
+  "indb:BFP484": {
+    "calcium_mg": 41.69,
+    "folate_ug": 18.94,
+    "iron_mg": 0.89,
+    "magnesium_mg": 10.77,
+    "vit_a_ug": 102.11,
+    "vit_c_mg": 13.14,
+    "zinc_mg": 0.45
+  },
+  "indb:BFP485": {
+    "calcium_mg": 46.79,
+    "folate_ug": 16.75,
+    "iron_mg": 1.09,
+    "magnesium_mg": 26.03,
+    "vit_a_ug": 124.73,
+    "vit_c_mg": 218.94,
+    "zinc_mg": 0.72
+  },
+  "indb:BFP489": {
+    "calcium_mg": 32.77,
+    "folate_ug": 14.75,
+    "iron_mg": 0.91,
+    "magnesium_mg": 10.65,
+    "vit_a_ug": 256.52,
+    "vit_c_mg": 4.01,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP491": {
+    "calcium_mg": 58.11,
+    "folate_ug": 15.29,
+    "iron_mg": 1.57,
+    "magnesium_mg": 19.42,
+    "vit_a_ug": 199.79,
+    "vit_c_mg": 0.12,
+    "zinc_mg": 0.63
+  },
+  "indb:BFP492": {
+    "calcium_mg": 36.25,
+    "folate_ug": 13.51,
+    "iron_mg": 0.86,
+    "magnesium_mg": 9.92,
+    "vit_a_ug": 244.02,
+    "vit_c_mg": 0.12,
+    "zinc_mg": 0.52
+  },
+  "indb:BFP495": {
+    "calcium_mg": 185.38,
+    "folate_ug": 12.84,
+    "iron_mg": 0.95,
+    "magnesium_mg": 51.12,
+    "vit_a_ug": 147.71,
+    "vit_c_mg": 2.33,
+    "zinc_mg": 1.11
+  },
+  "indb:BFP496": {
+    "calcium_mg": 205.84,
+    "folate_ug": 13.83,
+    "iron_mg": 0.52,
+    "magnesium_mg": 26.13,
+    "vit_a_ug": 170.55,
+    "vit_c_mg": 3.5,
+    "zinc_mg": 0.87
+  },
+  "indb:BFP498": {
+    "calcium_mg": 26.75,
+    "folate_ug": 6.35,
+    "iron_mg": 2.04,
+    "magnesium_mg": 87.44,
+    "vit_a_ug": 200.1,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.23
+  },
+  "indb:BFP499": {
+    "calcium_mg": 12.48,
+    "folate_ug": 0.0,
+    "iron_mg": 0.14,
+    "magnesium_mg": 2.12,
+    "vit_a_ug": 295.68,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.1
+  },
+  "indb:BFP500": {
+    "calcium_mg": 31.87,
+    "folate_ug": 6.27,
+    "iron_mg": 1.85,
+    "magnesium_mg": 87.55,
+    "vit_a_ug": 246.91,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.22
+  },
+  "indb:BFP502": {
+    "calcium_mg": 44.05,
+    "folate_ug": 12.26,
+    "iron_mg": 1.11,
+    "magnesium_mg": 23.88,
+    "vit_a_ug": 210.06,
+    "vit_c_mg": 0.16,
+    "zinc_mg": 0.66
+  },
+  "indb:BFP505": {
+    "calcium_mg": 20.35,
+    "folate_ug": 8.43,
+    "iron_mg": 0.77,
+    "magnesium_mg": 9.64,
+    "vit_a_ug": 132.34,
+    "vit_c_mg": 2.24,
+    "zinc_mg": 0.37
+  },
+  "indb:BFP506": {
+    "calcium_mg": 41.35,
+    "folate_ug": 13.81,
+    "iron_mg": 1.59,
+    "magnesium_mg": 20.44,
+    "vit_a_ug": 126.89,
+    "vit_c_mg": 10.26,
+    "zinc_mg": 0.69
+  },
+  "indb:BFP507": {
+    "calcium_mg": 57.09,
+    "folate_ug": 23.05,
+    "iron_mg": 1.48,
+    "magnesium_mg": 48.6,
+    "vit_a_ug": 182.44,
+    "vit_c_mg": 0.21,
+    "zinc_mg": 1.01
+  },
+  "indb:BFP508": {
+    "calcium_mg": 29.07,
+    "folate_ug": 11.69,
+    "iron_mg": 1.2,
+    "magnesium_mg": 16.46,
+    "vit_a_ug": 186.46,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.69
+  },
+  "indb:BFP509": {
+    "calcium_mg": 29.71,
+    "folate_ug": 11.5,
+    "iron_mg": 1.21,
+    "magnesium_mg": 16.47,
+    "vit_a_ug": 175.85,
+    "vit_c_mg": 10.36,
+    "zinc_mg": 0.66
+  },
+  "indb:BFP510": {
+    "calcium_mg": 32.0,
+    "folate_ug": 11.67,
+    "iron_mg": 1.22,
+    "magnesium_mg": 16.59,
+    "vit_a_ug": 185.9,
+    "vit_c_mg": 0.01,
+    "zinc_mg": 0.69
+  },
+  "indb:BFP511": {
+    "calcium_mg": 22.75,
+    "folate_ug": 7.25,
+    "iron_mg": 0.96,
+    "magnesium_mg": 15.78,
+    "vit_a_ug": 103.96,
+    "vit_c_mg": 0.01,
+    "zinc_mg": 0.49
+  },
+  "indb:BFP512": {
+    "calcium_mg": 35.04,
+    "folate_ug": 11.76,
+    "iron_mg": 1.18,
+    "magnesium_mg": 16.38,
+    "vit_a_ug": 175.85,
+    "vit_c_mg": 7.34,
+    "zinc_mg": 0.66
+  },
+  "indb:BFP513": {
+    "calcium_mg": 28.53,
+    "folate_ug": 10.53,
+    "iron_mg": 1.08,
+    "magnesium_mg": 20.27,
+    "vit_a_ug": 226.89,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.6
+  },
+  "indb:BFP516": {
+    "calcium_mg": 36.46,
+    "folate_ug": 9.46,
+    "iron_mg": 1.19,
+    "magnesium_mg": 29.4,
+    "vit_a_ug": 200.63,
+    "vit_c_mg": 0.14,
+    "zinc_mg": 0.7
+  },
+  "indb:BFP517": {
+    "calcium_mg": 46.27,
+    "folate_ug": 14.14,
+    "iron_mg": 1.31,
+    "magnesium_mg": 30.43,
+    "vit_a_ug": 152.42,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.71
+  },
+  "indb:BFP518": {
+    "calcium_mg": 160.64,
+    "folate_ug": 24.36,
+    "iron_mg": 1.29,
+    "magnesium_mg": 21.19,
+    "vit_a_ug": 310.8,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.13
+  },
+  "indb:BFP519": {
+    "calcium_mg": 202.49,
+    "folate_ug": 21.62,
+    "iron_mg": 1.09,
+    "magnesium_mg": 20.46,
+    "vit_a_ug": 274.62,
+    "vit_c_mg": 0.21,
+    "zinc_mg": 1.2
+  },
+  "indb:BFP521": {
+    "calcium_mg": 21.85,
+    "folate_ug": 13.62,
+    "iron_mg": 1.15,
+    "magnesium_mg": 19.16,
+    "vit_a_ug": 295.66,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.6
+  },
+  "indb:BFP522": {
+    "calcium_mg": 19.28,
+    "folate_ug": 7.3,
+    "iron_mg": 0.61,
+    "magnesium_mg": 11.26,
+    "vit_a_ug": 151.58,
+    "vit_c_mg": 0.71,
+    "zinc_mg": 0.31
+  },
+  "indb:BFP523": {
+    "calcium_mg": 27.9,
+    "folate_ug": 19.0,
+    "iron_mg": 0.93,
+    "magnesium_mg": 9.77,
+    "vit_a_ug": 179.36,
+    "vit_c_mg": 10.83,
+    "zinc_mg": 0.47
+  },
+  "indb:BFP527": {
+    "calcium_mg": 19.64,
+    "folate_ug": 10.88,
+    "iron_mg": 0.63,
+    "magnesium_mg": 12.89,
+    "vit_a_ug": 182.93,
+    "vit_c_mg": 4.67,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP529": {
+    "calcium_mg": 21.23,
+    "folate_ug": 8.23,
+    "iron_mg": 0.79,
+    "magnesium_mg": 21.52,
+    "vit_a_ug": 110.9,
+    "vit_c_mg": 2.29,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP531": {
+    "calcium_mg": 34.43,
+    "folate_ug": 9.65,
+    "iron_mg": 0.61,
+    "magnesium_mg": 10.86,
+    "vit_a_ug": 190.86,
+    "vit_c_mg": 1.34,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP532": {
+    "calcium_mg": 30.34,
+    "folate_ug": 13.06,
+    "iron_mg": 0.62,
+    "magnesium_mg": 11.03,
+    "vit_a_ug": 146.46,
+    "vit_c_mg": 12.15,
+    "zinc_mg": 0.32
+  },
+  "indb:BFP534": {
+    "calcium_mg": 45.27,
+    "folate_ug": 11.14,
+    "iron_mg": 0.5,
+    "magnesium_mg": 8.47,
+    "vit_a_ug": 220.82,
+    "vit_c_mg": 0.39,
+    "zinc_mg": 0.41
+  },
+  "indb:BFP535": {
+    "calcium_mg": 68.83,
+    "folate_ug": 10.87,
+    "iron_mg": 1.19,
+    "magnesium_mg": 17.43,
+    "vit_a_ug": 148.0,
+    "vit_c_mg": 1.08,
+    "zinc_mg": 0.63
+  },
+  "indb:BFP536": {
+    "calcium_mg": 44.67,
+    "folate_ug": 10.91,
+    "iron_mg": 0.51,
+    "magnesium_mg": 8.68,
+    "vit_a_ug": 219.13,
+    "vit_c_mg": 2.49,
+    "zinc_mg": 0.4
+  },
+  "indb:BFP541": {
+    "calcium_mg": 30.93,
+    "folate_ug": 7.64,
+    "iron_mg": 0.44,
+    "magnesium_mg": 9.61,
+    "vit_a_ug": 325.75,
+    "vit_c_mg": 0.43,
+    "zinc_mg": 0.31
+  },
+  "indb:BFP542": {
+    "calcium_mg": 121.83,
+    "folate_ug": 11.51,
+    "iron_mg": 0.63,
+    "magnesium_mg": 14.28,
+    "vit_a_ug": 184.28,
+    "vit_c_mg": 3.12,
+    "zinc_mg": 0.65
+  },
+  "indb:BFP544": {
+    "calcium_mg": 129.9,
+    "folate_ug": 31.04,
+    "iron_mg": 0.79,
+    "magnesium_mg": 18.29,
+    "vit_a_ug": 169.37,
+    "vit_c_mg": 3.28,
+    "zinc_mg": 0.96
+  },
+  "indb:BFP545": {
+    "calcium_mg": 18.96,
+    "folate_ug": 19.74,
+    "iron_mg": 0.87,
+    "magnesium_mg": 20.62,
+    "vit_a_ug": 147.41,
+    "vit_c_mg": 12.03,
+    "zinc_mg": 0.47
+  },
+  "indb:BFP546": {
+    "calcium_mg": 118.52,
+    "folate_ug": 48.28,
+    "iron_mg": 5.67,
+    "magnesium_mg": 143.55,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 2.28
+  },
+  "indb:BFP547": {
+    "calcium_mg": 54.4,
+    "folate_ug": 40.8,
+    "iron_mg": 5.39,
+    "magnesium_mg": 127.5,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 2.01
+  },
+  "indb:BFP548": {
+    "calcium_mg": 21.4,
+    "folate_ug": 19.18,
+    "iron_mg": 1.18,
+    "magnesium_mg": 32.77,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.5,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP549": {
+    "calcium_mg": 14.93,
+    "folate_ug": 18.17,
+    "iron_mg": 1.29,
+    "magnesium_mg": 28.72,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.61
+  },
+  "indb:BFP550": {
+    "calcium_mg": 13.78,
+    "folate_ug": 13.0,
+    "iron_mg": 1.02,
+    "magnesium_mg": 23.11,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.33
+  },
+  "indb:BFP552": {
+    "calcium_mg": 12.61,
+    "folate_ug": 22.01,
+    "iron_mg": 1.19,
+    "magnesium_mg": 34.43,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.8
+  },
+  "indb:BFP553": {
+    "calcium_mg": 74.93,
+    "folate_ug": 20.9,
+    "iron_mg": 1.9,
+    "magnesium_mg": 65.75,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.02,
+    "zinc_mg": 0.6
+  },
+  "indb:BFP554": {
+    "calcium_mg": 50.46,
+    "folate_ug": 35.6,
+    "iron_mg": 2.76,
+    "magnesium_mg": 100.09,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.45
+  },
+  "indb:BFP555": {
+    "calcium_mg": 44.74,
+    "folate_ug": 10.74,
+    "iron_mg": 1.22,
+    "magnesium_mg": 30.44,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.4,
+    "zinc_mg": 0.47
+  },
+  "indb:BFP556": {
+    "calcium_mg": 10.43,
+    "folate_ug": 18.74,
+    "iron_mg": 0.65,
+    "magnesium_mg": 23.26,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.02,
+    "zinc_mg": 0.42
+  },
+  "indb:BFP557": {
+    "calcium_mg": 90.06,
+    "folate_ug": 36.84,
+    "iron_mg": 2.27,
+    "magnesium_mg": 68.98,
+    "vit_a_ug": 5.6,
+    "vit_c_mg": 8.48,
+    "zinc_mg": 0.65
+  },
+  "indb:BFP558": {
+    "calcium_mg": 26.28,
+    "folate_ug": 6.65,
+    "iron_mg": 0.52,
+    "magnesium_mg": 10.67,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.35,
+    "zinc_mg": 0.2
+  },
+  "indb:BFP559": {
+    "calcium_mg": 17.02,
+    "folate_ug": 14.11,
+    "iron_mg": 1.11,
+    "magnesium_mg": 31.35,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.78,
+    "zinc_mg": 0.43
+  },
+  "indb:BFP560": {
+    "calcium_mg": 40.95,
+    "folate_ug": 68.63,
+    "iron_mg": 1.61,
+    "magnesium_mg": 56.97,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 12.62,
+    "zinc_mg": 0.53
+  },
+  "indb:BFP561": {
+    "calcium_mg": 16.44,
+    "folate_ug": 39.64,
+    "iron_mg": 0.62,
+    "magnesium_mg": 13.65,
+    "vit_a_ug": 56.45,
+    "vit_c_mg": 0.98,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP563": {
+    "calcium_mg": 54.95,
+    "folate_ug": 40.0,
+    "iron_mg": 2.16,
+    "magnesium_mg": 53.73,
+    "vit_a_ug": 23.05,
+    "vit_c_mg": 1.55,
+    "zinc_mg": 0.44
+  },
+  "indb:BFP565": {
+    "calcium_mg": 298.06,
+    "folate_ug": 37.52,
+    "iron_mg": 5.73,
+    "magnesium_mg": 151.07,
+    "vit_a_ug": 105.67,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 2.55
+  },
+  "indb:BFP569": {
+    "calcium_mg": 81.25,
+    "folate_ug": 48.12,
+    "iron_mg": 4.47,
+    "magnesium_mg": 102.97,
+    "vit_a_ug": 122.52,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.2
+  },
+  "indb:BFP570": {
+    "calcium_mg": 64.75,
+    "folate_ug": 80.83,
+    "iron_mg": 2.68,
+    "magnesium_mg": 70.42,
+    "vit_a_ug": 153.03,
+    "vit_c_mg": 6.81,
+    "zinc_mg": 1.61
+  },
+  "indb:BFP571": {
+    "calcium_mg": 127.29,
+    "folate_ug": 36.14,
+    "iron_mg": 4.01,
+    "magnesium_mg": 124.38,
+    "vit_a_ug": 95.38,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 2.23
+  },
+  "indb:BFP573": {
+    "calcium_mg": 66.66,
+    "folate_ug": 77.02,
+    "iron_mg": 1.6,
+    "magnesium_mg": 38.17,
+    "vit_a_ug": 3.54,
+    "vit_c_mg": 6.63,
+    "zinc_mg": 0.88
+  },
+  "indb:BFP574": {
+    "calcium_mg": 17.07,
+    "folate_ug": 23.4,
+    "iron_mg": 1.56,
+    "magnesium_mg": 57.29,
+    "vit_a_ug": 89.23,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.1
+  },
+  "indb:BFP575": {
+    "calcium_mg": 53.42,
+    "folate_ug": 71.35,
+    "iron_mg": 3.85,
+    "magnesium_mg": 114.51,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 8.02,
+    "zinc_mg": 2.11
+  },
+  "indb:BFP576": {
+    "calcium_mg": 30.41,
+    "folate_ug": 18.16,
+    "iron_mg": 1.0,
+    "magnesium_mg": 27.73,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.15,
+    "zinc_mg": 0.51
+  },
+  "indb:BFP577": {
+    "calcium_mg": 35.98,
+    "folate_ug": 5.39,
+    "iron_mg": 2.99,
+    "magnesium_mg": 4.34,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.86,
+    "zinc_mg": 0.06
+  },
+  "indb:BFP578": {
+    "calcium_mg": 36.78,
+    "folate_ug": 27.93,
+    "iron_mg": 2.76,
+    "magnesium_mg": 44.1,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.51,
+    "zinc_mg": 1.66
+  },
+  "indb:BFP579": {
+    "calcium_mg": 100.85,
+    "folate_ug": 58.64,
+    "iron_mg": 2.34,
+    "magnesium_mg": 53.71,
+    "vit_a_ug": 8.86,
+    "vit_c_mg": 5.43,
+    "zinc_mg": 1.57
+  },
+  "indb:BFP580": {
+    "calcium_mg": 18.18,
+    "folate_ug": 16.31,
+    "iron_mg": 2.1,
+    "magnesium_mg": 55.64,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.81,
+    "zinc_mg": 1.25
+  },
+  "indb:BFP583": {
+    "calcium_mg": 7.89,
+    "folate_ug": 1.01,
+    "iron_mg": 0.15,
+    "magnesium_mg": 3.36,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.19,
+    "zinc_mg": 0.06
+  },
+  "indb:BFP585": {
+    "calcium_mg": 9.84,
+    "folate_ug": 6.49,
+    "iron_mg": 0.34,
+    "magnesium_mg": 4.35,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.24,
+    "zinc_mg": 0.05
+  },
+  "indb:BFP589": {
+    "calcium_mg": 6.9,
+    "folate_ug": 3.57,
+    "iron_mg": 0.16,
+    "magnesium_mg": 2.97,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.56,
+    "zinc_mg": 0.08
+  },
+  "indb:BFP595": {
+    "calcium_mg": 20.05,
+    "folate_ug": 7.93,
+    "iron_mg": 0.55,
+    "magnesium_mg": 23.19,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 36.87,
+    "zinc_mg": 0.13
+  },
+  "indb:BFP597": {
+    "calcium_mg": 37.28,
+    "folate_ug": 28.93,
+    "iron_mg": 2.16,
+    "magnesium_mg": 40.36,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.54,
+    "zinc_mg": 0.46
+  },
+  "indb:BFP598": {
+    "calcium_mg": 15.18,
+    "folate_ug": 16.34,
+    "iron_mg": 0.54,
+    "magnesium_mg": 21.26,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.93,
+    "zinc_mg": 0.2
+  },
+  "indb:BFP599": {
+    "calcium_mg": 54.31,
+    "folate_ug": 24.64,
+    "iron_mg": 2.32,
+    "magnesium_mg": 36.57,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.18,
+    "zinc_mg": 0.51
+  },
+  "indb:BFP601": {
+    "calcium_mg": 25.34,
+    "folate_ug": 10.87,
+    "iron_mg": 0.96,
+    "magnesium_mg": 17.52,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.29,
+    "zinc_mg": 0.23
+  },
+  "indb:BFP602": {
+    "calcium_mg": 15.33,
+    "folate_ug": 15.85,
+    "iron_mg": 0.36,
+    "magnesium_mg": 14.66,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 21.64,
+    "zinc_mg": 0.16
+  },
+  "indb:BFP604": {
+    "calcium_mg": 16.72,
+    "folate_ug": 45.33,
+    "iron_mg": 1.29,
+    "magnesium_mg": 28.1,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 41.0,
+    "zinc_mg": 0.35
+  },
+  "indb:BFP605": {
+    "calcium_mg": 6.78,
+    "folate_ug": 6.81,
+    "iron_mg": 0.28,
+    "magnesium_mg": 7.81,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.35,
+    "zinc_mg": 0.1
+  },
+  "indb:BFP606": {
+    "calcium_mg": 122.3,
+    "folate_ug": 83.11,
+    "iron_mg": 1.89,
+    "magnesium_mg": 51.53,
+    "vit_a_ug": 71.53,
+    "vit_c_mg": 16.12,
+    "zinc_mg": 0.7
+  },
+  "indb:BFP607": {
+    "calcium_mg": 69.36,
+    "folate_ug": 13.64,
+    "iron_mg": 0.15,
+    "magnesium_mg": 6.62,
+    "vit_a_ug": 4.01,
+    "vit_c_mg": 4.99,
+    "zinc_mg": 0.21
+  },
+  "indb:BFP608": {
+    "calcium_mg": 68.78,
+    "folate_ug": 6.13,
+    "iron_mg": 0.12,
+    "magnesium_mg": 6.54,
+    "vit_a_ug": 4.01,
+    "vit_c_mg": 5.39,
+    "zinc_mg": 0.2
+  },
+  "indb:BFP609": {
+    "calcium_mg": 69.8,
+    "folate_ug": 6.28,
+    "iron_mg": 0.19,
+    "magnesium_mg": 6.35,
+    "vit_a_ug": 4.01,
+    "vit_c_mg": 6.13,
+    "zinc_mg": 0.2
+  },
+  "indb:OSR001": {
+    "calcium_mg": 11.85,
+    "folate_ug": 1.61,
+    "iron_mg": 0.12,
+    "magnesium_mg": 5.23,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.23,
+    "zinc_mg": 0.07
+  },
+  "indb:OSR002": {
+    "calcium_mg": 1.59,
+    "folate_ug": 4.77,
+    "iron_mg": 0.17,
+    "magnesium_mg": 3.17,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.1
+  },
+  "indb:OSR004": {
+    "calcium_mg": 9.11,
+    "folate_ug": 1.65,
+    "iron_mg": 0.18,
+    "magnesium_mg": 4.29,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.13,
+    "zinc_mg": 0.08
+  },
+  "indb:OSR005": {
+    "calcium_mg": 112.31,
+    "folate_ug": 7.18,
+    "iron_mg": 0.6,
+    "magnesium_mg": 25.58,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.44,
+    "zinc_mg": 0.48
+  },
+  "indb:OSR006": {
+    "calcium_mg": 6.49,
+    "folate_ug": 6.15,
+    "iron_mg": 0.18,
+    "magnesium_mg": 7.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.23,
+    "zinc_mg": 0.07
+  },
+  "indb:OSR007": {
+    "calcium_mg": 88.89,
+    "folate_ug": 11.36,
+    "iron_mg": 0.5,
+    "magnesium_mg": 23.55,
+    "vit_a_ug": 10.91,
+    "vit_c_mg": 0.86,
+    "zinc_mg": 0.57
+  },
+  "indb:OSR008": {
+    "calcium_mg": 2.67,
+    "folate_ug": 0.21,
+    "iron_mg": 0.05,
+    "magnesium_mg": 0.61,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.89,
+    "zinc_mg": 0.02
+  },
+  "indb:OSR009": {
+    "calcium_mg": 8.26,
+    "folate_ug": 4.5,
+    "iron_mg": 0.36,
+    "magnesium_mg": 11.57,
+    "vit_a_ug": 3.5,
+    "vit_c_mg": 2.5,
+    "zinc_mg": 0.25
+  },
+  "indb:OSR010": {
+    "calcium_mg": 110.88,
+    "folate_ug": 6.84,
+    "iron_mg": 0.21,
+    "magnesium_mg": 10.54,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.84,
+    "zinc_mg": 0.34
+  },
+  "indb:OSR011": {
+    "calcium_mg": 94.89,
+    "folate_ug": 5.42,
+    "iron_mg": 0.46,
+    "magnesium_mg": 6.8,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.55,
+    "zinc_mg": 0.27
+  },
+  "indb:OSR012": {
+    "calcium_mg": 89.52,
+    "folate_ug": 7.59,
+    "iron_mg": 0.53,
+    "magnesium_mg": 23.26,
+    "vit_a_ug": 12.11,
+    "vit_c_mg": 1.88,
+    "zinc_mg": 0.38
+  },
+  "indb:OSR013": {
+    "calcium_mg": 102.11,
+    "folate_ug": 6.48,
+    "iron_mg": 0.31,
+    "magnesium_mg": 16.81,
+    "vit_a_ug": 40.82,
+    "vit_c_mg": 1.78,
+    "zinc_mg": 0.42
+  },
+  "indb:OSR014": {
+    "calcium_mg": 7.7,
+    "folate_ug": 4.84,
+    "iron_mg": 0.69,
+    "magnesium_mg": 16.01,
+    "vit_a_ug": 104.34,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.52
+  },
+  "indb:OSR015": {
+    "calcium_mg": 6.11,
+    "folate_ug": 4.56,
+    "iron_mg": 0.38,
+    "magnesium_mg": 12.93,
+    "vit_a_ug": 68.93,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.53
+  },
+  "indb:OSR016": {
+    "calcium_mg": 10.64,
+    "folate_ug": 28.17,
+    "iron_mg": 0.7,
+    "magnesium_mg": 20.34,
+    "vit_a_ug": 281.8,
+    "vit_c_mg": 9.68,
+    "zinc_mg": 0.43
+  },
+  "indb:OSR017": {
+    "calcium_mg": 84.86,
+    "folate_ug": 24.2,
+    "iron_mg": 0.58,
+    "magnesium_mg": 25.11,
+    "vit_a_ug": 0.89,
+    "vit_c_mg": 7.9,
+    "zinc_mg": 0.47
+  },
+  "indb:OSR018": {
+    "calcium_mg": 62.2,
+    "folate_ug": 39.53,
+    "iron_mg": 1.45,
+    "magnesium_mg": 36.13,
+    "vit_a_ug": 40.19,
+    "vit_c_mg": 12.47,
+    "zinc_mg": 0.81
+  },
+  "indb:OSR019": {
+    "calcium_mg": 128.58,
+    "folate_ug": 29.56,
+    "iron_mg": 2.46,
+    "magnesium_mg": 96.12,
+    "vit_a_ug": 38.26,
+    "vit_c_mg": 0.09,
+    "zinc_mg": 1.73
+  },
+  "indb:OSR020": {
+    "calcium_mg": 82.84,
+    "folate_ug": 49.4,
+    "iron_mg": 1.8,
+    "magnesium_mg": 105.76,
+    "vit_a_ug": 169.56,
+    "vit_c_mg": 0.02,
+    "zinc_mg": 0.6
+  },
+  "indb:OSR021": {
+    "calcium_mg": 144.58,
+    "folate_ug": 21.69,
+    "iron_mg": 6.47,
+    "magnesium_mg": 231.95,
+    "vit_a_ug": 126.07,
+    "vit_c_mg": 0.08,
+    "zinc_mg": 1.88
+  },
+  "indb:OSR022": {
+    "calcium_mg": 295.29,
+    "folate_ug": 57.47,
+    "iron_mg": 1.41,
+    "magnesium_mg": 65.71,
+    "vit_a_ug": 12.42,
+    "vit_c_mg": 0.13,
+    "zinc_mg": 2.27
+  },
+  "indb:OSR023": {
+    "calcium_mg": 30.94,
+    "folate_ug": 12.66,
+    "iron_mg": 0.84,
+    "magnesium_mg": 31.24,
+    "vit_a_ug": 42.13,
+    "vit_c_mg": 14.81,
+    "zinc_mg": 0.57
+  },
+  "indb:OSR024": {
+    "calcium_mg": 183.02,
+    "folate_ug": 16.56,
+    "iron_mg": 0.17,
+    "magnesium_mg": 18.36,
+    "vit_a_ug": 25.33,
+    "vit_c_mg": 0.92,
+    "zinc_mg": 0.66
+  },
+  "indb:OSR025": {
+    "calcium_mg": 111.87,
+    "folate_ug": 7.4,
+    "iron_mg": 0.29,
+    "magnesium_mg": 15.0,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.86,
+    "zinc_mg": 0.42
+  },
+  "indb:OSR026": {
+    "calcium_mg": 77.42,
+    "folate_ug": 34.75,
+    "iron_mg": 0.67,
+    "magnesium_mg": 20.44,
+    "vit_a_ug": 124.14,
+    "vit_c_mg": 1.12,
+    "zinc_mg": 0.55
+  },
+  "indb:OSR027": {
+    "calcium_mg": 75.53,
+    "folate_ug": 22.37,
+    "iron_mg": 1.11,
+    "magnesium_mg": 38.95,
+    "vit_a_ug": 3.25,
+    "vit_c_mg": 5.52,
+    "zinc_mg": 0.97
+  },
+  "indb:OSR028": {
+    "calcium_mg": 98.16,
+    "folate_ug": 22.43,
+    "iron_mg": 0.99,
+    "magnesium_mg": 19.07,
+    "vit_a_ug": 119.47,
+    "vit_c_mg": 4.13,
+    "zinc_mg": 0.47
+  },
+  "indb:OSR029": {
+    "calcium_mg": 47.28,
+    "folate_ug": 15.07,
+    "iron_mg": 0.69,
+    "magnesium_mg": 16.13,
+    "vit_a_ug": 7.7,
+    "vit_c_mg": 1.49,
+    "zinc_mg": 0.4
+  },
+  "indb:OSR030": {
+    "calcium_mg": 166.63,
+    "folate_ug": 89.19,
+    "iron_mg": 1.64,
+    "magnesium_mg": 43.64,
+    "vit_a_ug": 11.99,
+    "vit_c_mg": 2.22,
+    "zinc_mg": 1.32
+  },
+  "indb:OSR031": {
+    "calcium_mg": 207.04,
+    "folate_ug": 18.41,
+    "iron_mg": 2.54,
+    "magnesium_mg": 78.66,
+    "vit_a_ug": 288.7,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.41
+  },
+  "indb:OSR032": {
+    "calcium_mg": 67.16,
+    "folate_ug": 8.74,
+    "iron_mg": 0.77,
+    "magnesium_mg": 17.22,
+    "vit_a_ug": 202.83,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.57
+  },
+  "indb:OSR033": {
+    "calcium_mg": 72.04,
+    "folate_ug": 6.88,
+    "iron_mg": 0.69,
+    "magnesium_mg": 12.5,
+    "vit_a_ug": 283.51,
+    "vit_c_mg": 0.96,
+    "zinc_mg": 0.64
+  },
+  "indb:OSR034": {
+    "calcium_mg": 56.34,
+    "folate_ug": 11.73,
+    "iron_mg": 0.81,
+    "magnesium_mg": 19.3,
+    "vit_a_ug": 151.7,
+    "vit_c_mg": 5.27,
+    "zinc_mg": 0.52
+  },
+  "indb:OSR035": {
+    "calcium_mg": 13.81,
+    "folate_ug": 4.48,
+    "iron_mg": 0.6,
+    "magnesium_mg": 9.21,
+    "vit_a_ug": 244.48,
+    "vit_c_mg": 0.03,
+    "zinc_mg": 0.3
+  },
+  "indb:OSR036": {
+    "calcium_mg": 19.36,
+    "folate_ug": 9.13,
+    "iron_mg": 0.52,
+    "magnesium_mg": 8.86,
+    "vit_a_ug": 47.0,
+    "vit_c_mg": 1.48,
+    "zinc_mg": 0.27
+  },
+  "indb:OSR037": {
+    "calcium_mg": 48.45,
+    "folate_ug": 37.23,
+    "iron_mg": 1.47,
+    "magnesium_mg": 45.08,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 22.15,
+    "zinc_mg": 1.01
+  },
+  "indb:OSR039": {
+    "calcium_mg": 25.21,
+    "folate_ug": 15.99,
+    "iron_mg": 1.41,
+    "magnesium_mg": 34.43,
+    "vit_a_ug": 235.19,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.97
+  },
+  "indb:OSR040": {
+    "calcium_mg": 47.43,
+    "folate_ug": 22.68,
+    "iron_mg": 1.29,
+    "magnesium_mg": 50.12,
+    "vit_a_ug": 211.34,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.8
+  },
+  "indb:OSR041": {
+    "calcium_mg": 251.59,
+    "folate_ug": 15.65,
+    "iron_mg": 0.75,
+    "magnesium_mg": 32.61,
+    "vit_a_ug": 289.81,
+    "vit_c_mg": 1.63,
+    "zinc_mg": 1.13
+  },
+  "indb:OSR042": {
+    "calcium_mg": 36.16,
+    "folate_ug": 9.26,
+    "iron_mg": 0.71,
+    "magnesium_mg": 11.53,
+    "vit_a_ug": 144.93,
+    "vit_c_mg": 2.97,
+    "zinc_mg": 0.41
+  },
+  "indb:OSR043": {
+    "calcium_mg": 10.76,
+    "folate_ug": 4.81,
+    "iron_mg": 1.37,
+    "magnesium_mg": 9.54,
+    "vit_a_ug": 218.74,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.31
+  },
+  "indb:OSR045": {
+    "calcium_mg": 23.81,
+    "folate_ug": 13.98,
+    "iron_mg": 1.96,
+    "magnesium_mg": 60.37,
+    "vit_a_ug": 200.06,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.4
+  },
+  "indb:OSR046": {
+    "calcium_mg": 9.03,
+    "folate_ug": 4.32,
+    "iron_mg": 0.33,
+    "magnesium_mg": 5.14,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.28,
+    "zinc_mg": 0.1
+  },
+  "indb:OSR047": {
+    "calcium_mg": 6.57,
+    "folate_ug": 3.68,
+    "iron_mg": 0.23,
+    "magnesium_mg": 5.64,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.63,
+    "zinc_mg": 0.07
+  },
+  "indb:OSR048": {
+    "calcium_mg": 5.24,
+    "folate_ug": 2.66,
+    "iron_mg": 0.2,
+    "magnesium_mg": 4.09,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 10.86,
+    "zinc_mg": 0.1
+  },
+  "indb:OSR049": {
+    "calcium_mg": 31.17,
+    "folate_ug": 8.96,
+    "iron_mg": 1.04,
+    "magnesium_mg": 23.0,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 20.84,
+    "zinc_mg": 0.27
+  },
+  "indb:OSR050": {
+    "calcium_mg": 137.73,
+    "folate_ug": 0.49,
+    "iron_mg": 20.57,
+    "magnesium_mg": 57.68,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.14,
+    "zinc_mg": 0.01
+  },
+  "indb:OSR051": {
+    "calcium_mg": 41.49,
+    "folate_ug": 11.41,
+    "iron_mg": 1.96,
+    "magnesium_mg": 39.25,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.51,
+    "zinc_mg": 0.46
+  },
+  "indb:OSR053": {
+    "calcium_mg": 16.62,
+    "folate_ug": 16.98,
+    "iron_mg": 0.69,
+    "magnesium_mg": 11.25,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.59,
+    "zinc_mg": 0.44
+  },
+  "indb:OSR054": {
+    "calcium_mg": 11.99,
+    "folate_ug": 3.52,
+    "iron_mg": 0.33,
+    "magnesium_mg": 5.64,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.05,
+    "zinc_mg": 0.09
+  },
+  "indb:OSR055": {
+    "calcium_mg": 81.44,
+    "folate_ug": 46.87,
+    "iron_mg": 1.22,
+    "magnesium_mg": 22.63,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 25.68,
+    "zinc_mg": 0.29
+  },
+  "indb:OSR056": {
+    "calcium_mg": 31.95,
+    "folate_ug": 15.06,
+    "iron_mg": 1.2,
+    "magnesium_mg": 9.18,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 17.27,
+    "zinc_mg": 0.45
+  },
+  "indb:OSR057": {
+    "calcium_mg": 14.22,
+    "folate_ug": 11.25,
+    "iron_mg": 0.77,
+    "magnesium_mg": 16.01,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 12.91,
+    "zinc_mg": 0.21
+  },
+  "indb:OSR058": {
+    "calcium_mg": 15.96,
+    "folate_ug": 9.09,
+    "iron_mg": 0.19,
+    "magnesium_mg": 6.13,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 6.41,
+    "zinc_mg": 0.06
+  },
+  "indb:OSR061": {
+    "calcium_mg": 16.55,
+    "folate_ug": 7.5,
+    "iron_mg": 0.33,
+    "magnesium_mg": 7.64,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 26.12,
+    "zinc_mg": 0.11
+  },
+  "indb:OSR062": {
+    "calcium_mg": 35.14,
+    "folate_ug": 10.81,
+    "iron_mg": 1.04,
+    "magnesium_mg": 28.36,
+    "vit_a_ug": 10.63,
+    "vit_c_mg": 1.86,
+    "zinc_mg": 0.79
+  },
+  "indb:OSR064": {
+    "calcium_mg": 34.86,
+    "folate_ug": 15.0,
+    "iron_mg": 0.83,
+    "magnesium_mg": 33.88,
+    "vit_a_ug": 74.09,
+    "vit_c_mg": 6.22,
+    "zinc_mg": 0.5
+  },
+  "indb:OSR065": {
+    "calcium_mg": 26.52,
+    "folate_ug": 10.34,
+    "iron_mg": 1.28,
+    "magnesium_mg": 16.57,
+    "vit_a_ug": 13.09,
+    "vit_c_mg": 2.33,
+    "zinc_mg": 0.53
+  },
+  "indb:OSR066": {
+    "calcium_mg": 26.85,
+    "folate_ug": 8.82,
+    "iron_mg": 0.93,
+    "magnesium_mg": 18.15,
+    "vit_a_ug": 5.11,
+    "vit_c_mg": 0.64,
+    "zinc_mg": 0.54
+  },
+  "indb:OSR067": {
+    "calcium_mg": 17.4,
+    "folate_ug": 10.89,
+    "iron_mg": 0.95,
+    "magnesium_mg": 19.91,
+    "vit_a_ug": 21.47,
+    "vit_c_mg": 3.12,
+    "zinc_mg": 0.74
+  },
+  "indb:OSR068": {
+    "calcium_mg": 18.66,
+    "folate_ug": 9.55,
+    "iron_mg": 0.4,
+    "magnesium_mg": 29.57,
+    "vit_a_ug": 74.26,
+    "vit_c_mg": 4.35,
+    "zinc_mg": 0.5
+  },
+  "indb:OSR069": {
+    "calcium_mg": 71.94,
+    "folate_ug": 63.9,
+    "iron_mg": 1.31,
+    "magnesium_mg": 20.55,
+    "vit_a_ug": 49.4,
+    "vit_c_mg": 49.39,
+    "zinc_mg": 0.53
+  },
+  "indb:OSR070": {
+    "calcium_mg": 48.25,
+    "folate_ug": 49.87,
+    "iron_mg": 1.76,
+    "magnesium_mg": 12.83,
+    "vit_a_ug": 187.11,
+    "vit_c_mg": 5.77,
+    "zinc_mg": 1.18
+  },
+  "indb:OSR071": {
+    "calcium_mg": 140.31,
+    "folate_ug": 46.58,
+    "iron_mg": 1.6,
+    "magnesium_mg": 19.41,
+    "vit_a_ug": 188.91,
+    "vit_c_mg": 1.95,
+    "zinc_mg": 1.35
+  },
+  "indb:OSR072": {
+    "calcium_mg": 96.22,
+    "folate_ug": 42.04,
+    "iron_mg": 1.34,
+    "magnesium_mg": 17.36,
+    "vit_a_ug": 201.49,
+    "vit_c_mg": 1.49,
+    "zinc_mg": 1.22
+  },
+  "indb:OSR073": {
+    "calcium_mg": 156.98,
+    "folate_ug": 26.6,
+    "iron_mg": 0.53,
+    "magnesium_mg": 18.93,
+    "vit_a_ug": 74.0,
+    "vit_c_mg": 27.13,
+    "zinc_mg": 1.17
+  },
+  "indb:OSR074": {
+    "calcium_mg": 57.22,
+    "folate_ug": 15.37,
+    "iron_mg": 0.45,
+    "magnesium_mg": 17.05,
+    "vit_a_ug": 49.84,
+    "vit_c_mg": 7.25,
+    "zinc_mg": 0.43
+  },
+  "indb:OSR075": {
+    "calcium_mg": 3.18,
+    "folate_ug": 4.08,
+    "iron_mg": 0.2,
+    "magnesium_mg": 3.5,
+    "vit_a_ug": 0.47,
+    "vit_c_mg": 3.83,
+    "zinc_mg": 0.07
+  },
+  "indb:OSR076": {
+    "calcium_mg": 12.37,
+    "folate_ug": 4.39,
+    "iron_mg": 0.3,
+    "magnesium_mg": 5.75,
+    "vit_a_ug": 0.73,
+    "vit_c_mg": 3.21,
+    "zinc_mg": 0.08
+  },
+  "indb:OSR077": {
+    "calcium_mg": 55.56,
+    "folate_ug": 14.81,
+    "iron_mg": 0.56,
+    "magnesium_mg": 19.63,
+    "vit_a_ug": 20.93,
+    "vit_c_mg": 7.19,
+    "zinc_mg": 0.42
+  },
+  "indb:OSR078": {
+    "calcium_mg": 24.47,
+    "folate_ug": 42.84,
+    "iron_mg": 0.95,
+    "magnesium_mg": 22.2,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 43.9,
+    "zinc_mg": 0.29
+  },
+  "indb:OSR079": {
+    "calcium_mg": 40.2,
+    "folate_ug": 47.51,
+    "iron_mg": 1.01,
+    "magnesium_mg": 45.13,
+    "vit_a_ug": 33.47,
+    "vit_c_mg": 6.79,
+    "zinc_mg": 0.59
+  },
+  "indb:OSR080": {
+    "calcium_mg": 63.51,
+    "folate_ug": 21.19,
+    "iron_mg": 3.26,
+    "magnesium_mg": 50.97,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 7.18,
+    "zinc_mg": 0.58
+  },
+  "indb:OSR081": {
+    "calcium_mg": 35.46,
+    "folate_ug": 21.01,
+    "iron_mg": 1.96,
+    "magnesium_mg": 35.17,
+    "vit_a_ug": 2.06,
+    "vit_c_mg": 3.48,
+    "zinc_mg": 0.6
+  },
+  "indb:OSR082": {
+    "calcium_mg": 523.0,
+    "folate_ug": 34.76,
+    "iron_mg": 13.37,
+    "magnesium_mg": 253.0,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.6,
+    "zinc_mg": 3.16
+  },
+  "indb:OSR083": {
+    "calcium_mg": 28.5,
+    "folate_ug": 32.46,
+    "iron_mg": 1.19,
+    "magnesium_mg": 37.83,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.39,
+    "zinc_mg": 0.53
+  },
+  "indb:OSR085": {
+    "calcium_mg": 28.72,
+    "folate_ug": 6.54,
+    "iron_mg": 1.19,
+    "magnesium_mg": 29.16,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.29,
+    "zinc_mg": 0.26
+  },
+  "indb:OSR086": {
+    "calcium_mg": 43.19,
+    "folate_ug": 14.37,
+    "iron_mg": 1.23,
+    "magnesium_mg": 58.53,
+    "vit_a_ug": 21.31,
+    "vit_c_mg": 1.99,
+    "zinc_mg": 0.98
+  },
+  "indb:OSR087": {
+    "calcium_mg": 35.7,
+    "folate_ug": 21.54,
+    "iron_mg": 0.77,
+    "magnesium_mg": 18.72,
+    "vit_a_ug": 56.35,
+    "vit_c_mg": 13.75,
+    "zinc_mg": 0.57
+  },
+  "indb:OSR088": {
+    "calcium_mg": 118.49,
+    "folate_ug": 23.15,
+    "iron_mg": 0.19,
+    "magnesium_mg": 15.55,
+    "vit_a_ug": 35.11,
+    "vit_c_mg": 12.19,
+    "zinc_mg": 0.39
+  },
+  "indb:OSR089": {
+    "calcium_mg": 138.31,
+    "folate_ug": 16.54,
+    "iron_mg": 0.25,
+    "magnesium_mg": 14.73,
+    "vit_a_ug": 11.89,
+    "vit_c_mg": 3.19,
+    "zinc_mg": 0.48
+  },
+  "indb:OSR090": {
+    "calcium_mg": 163.8,
+    "folate_ug": 20.53,
+    "iron_mg": 0.3,
+    "magnesium_mg": 20.55,
+    "vit_a_ug": 21.92,
+    "vit_c_mg": 5.39,
+    "zinc_mg": 0.63
+  },
+  "indb:OSR091": {
+    "calcium_mg": 193.58,
+    "folate_ug": 18.36,
+    "iron_mg": 0.21,
+    "magnesium_mg": 20.12,
+    "vit_a_ug": 26.77,
+    "vit_c_mg": 4.19,
+    "zinc_mg": 0.69
+  },
+  "indb:OSR092": {
+    "calcium_mg": 109.11,
+    "folate_ug": 65.96,
+    "iron_mg": 1.3,
+    "magnesium_mg": 32.2,
+    "vit_a_ug": 19.22,
+    "vit_c_mg": 56.82,
+    "zinc_mg": 0.48
+  },
+  "indb:OSR093": {
+    "calcium_mg": 114.32,
+    "folate_ug": 29.7,
+    "iron_mg": 1.4,
+    "magnesium_mg": 21.0,
+    "vit_a_ug": 145.35,
+    "vit_c_mg": 2.4,
+    "zinc_mg": 0.65
+  },
+  "indb:OSR094": {
+    "calcium_mg": 103.68,
+    "folate_ug": 24.5,
+    "iron_mg": 0.74,
+    "magnesium_mg": 18.3,
+    "vit_a_ug": 89.79,
+    "vit_c_mg": 25.77,
+    "zinc_mg": 0.82
+  },
+  "indb:OSR095": {
+    "calcium_mg": 61.71,
+    "folate_ug": 14.72,
+    "iron_mg": 0.63,
+    "magnesium_mg": 12.25,
+    "vit_a_ug": 145.91,
+    "vit_c_mg": 1.23,
+    "zinc_mg": 0.56
+  },
+  "indb:OSR096": {
+    "calcium_mg": 40.3,
+    "folate_ug": 4.9,
+    "iron_mg": 1.95,
+    "magnesium_mg": 32.91,
+    "vit_a_ug": 2.55,
+    "vit_c_mg": 0.81,
+    "zinc_mg": 0.22
+  },
+  "indb:OSR097": {
+    "calcium_mg": 588.91,
+    "folate_ug": 18.84,
+    "iron_mg": 12.84,
+    "magnesium_mg": 269.44,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 5.49,
+    "zinc_mg": 2.6
+  },
+  "indb:OSR098": {
+    "calcium_mg": 112.74,
+    "folate_ug": 63.65,
+    "iron_mg": 4.58,
+    "magnesium_mg": 73.93,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 30.13,
+    "zinc_mg": 0.97
+  },
+  "indb:OSR099": {
+    "calcium_mg": 15.13,
+    "folate_ug": 12.6,
+    "iron_mg": 0.86,
+    "magnesium_mg": 27.71,
+    "vit_a_ug": 45.87,
+    "vit_c_mg": 4.94,
+    "zinc_mg": 0.39
+  },
+  "indb:OSR100": {
+    "calcium_mg": 28.38,
+    "folate_ug": 66.61,
+    "iron_mg": 2.19,
+    "magnesium_mg": 27.71,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.32,
+    "zinc_mg": 0.65
+  },
+  "indb:OSR101": {
+    "calcium_mg": 10.32,
+    "folate_ug": 7.19,
+    "iron_mg": 1.07,
+    "magnesium_mg": 14.39,
+    "vit_a_ug": 12.78,
+    "vit_c_mg": 3.41,
+    "zinc_mg": 0.32
+  },
+  "indb:OSR102": {
+    "calcium_mg": 21.27,
+    "folate_ug": 13.87,
+    "iron_mg": 2.14,
+    "magnesium_mg": 57.11,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.73,
+    "zinc_mg": 1.29
+  },
+  "indb:OSR103": {
+    "calcium_mg": 36.44,
+    "folate_ug": 53.91,
+    "iron_mg": 3.38,
+    "magnesium_mg": 86.95,
+    "vit_a_ug": 66.96,
+    "vit_c_mg": 5.59,
+    "zinc_mg": 1.47
+  },
+  "indb:OSR104": {
+    "calcium_mg": 73.51,
+    "folate_ug": 41.88,
+    "iron_mg": 4.52,
+    "magnesium_mg": 83.17,
+    "vit_a_ug": 4.71,
+    "vit_c_mg": 2.92,
+    "zinc_mg": 1.8
+  },
+  "indb:OSR105": {
+    "calcium_mg": 4.96,
+    "folate_ug": 1.16,
+    "iron_mg": 0.42,
+    "magnesium_mg": 8.0,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 0.07
+  },
+  "indb:OSR106": {
+    "calcium_mg": 11.32,
+    "folate_ug": 3.23,
+    "iron_mg": 0.69,
+    "magnesium_mg": 16.71,
+    "vit_a_ug": 185.79,
+    "vit_c_mg": 0.64,
+    "zinc_mg": 0.79
+  },
+  "indb:OSR107": {
+    "calcium_mg": 24.59,
+    "folate_ug": 25.95,
+    "iron_mg": 1.12,
+    "magnesium_mg": 25.3,
+    "vit_a_ug": 9.78,
+    "vit_c_mg": 2.87,
+    "zinc_mg": 0.52
+  },
+  "indb:OSR108": {
+    "calcium_mg": 24.49,
+    "folate_ug": 37.46,
+    "iron_mg": 1.26,
+    "magnesium_mg": 27.23,
+    "vit_a_ug": 0.22,
+    "vit_c_mg": 5.59,
+    "zinc_mg": 0.51
+  },
+  "indb:OSR112": {
+    "calcium_mg": 24.86,
+    "folate_ug": 29.34,
+    "iron_mg": 0.97,
+    "magnesium_mg": 12.69,
+    "vit_a_ug": 40.06,
+    "vit_c_mg": 13.16,
+    "zinc_mg": 0.18
+  },
+  "indb:OSR115": {
+    "calcium_mg": 31.17,
+    "folate_ug": 15.23,
+    "iron_mg": 2.52,
+    "magnesium_mg": 28.69,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.65,
+    "zinc_mg": 1.09
+  },
+  "indb:OSR120": {
+    "calcium_mg": 98.91,
+    "folate_ug": 11.37,
+    "iron_mg": 1.08,
+    "magnesium_mg": 39.22,
+    "vit_a_ug": 174.67,
+    "vit_c_mg": 1.14,
+    "zinc_mg": 1.02
+  },
+  "indb:OSR121": {
+    "calcium_mg": 55.1,
+    "folate_ug": 39.43,
+    "iron_mg": 0.53,
+    "magnesium_mg": 13.97,
+    "vit_a_ug": 41.19,
+    "vit_c_mg": 14.31,
+    "zinc_mg": 0.36
+  },
+  "indb:OSR122": {
+    "calcium_mg": 156.1,
+    "folate_ug": 17.07,
+    "iron_mg": 1.03,
+    "magnesium_mg": 39.07,
+    "vit_a_ug": 44.02,
+    "vit_c_mg": 3.12,
+    "zinc_mg": 1.04
+  },
+  "indb:OSR123": {
+    "calcium_mg": 128.28,
+    "folate_ug": 15.97,
+    "iron_mg": 1.36,
+    "magnesium_mg": 39.58,
+    "vit_a_ug": 101.81,
+    "vit_c_mg": 1.6,
+    "zinc_mg": 1.08
+  },
+  "indb:OSR124": {
+    "calcium_mg": 118.38,
+    "folate_ug": 11.57,
+    "iron_mg": 1.35,
+    "magnesium_mg": 49.57,
+    "vit_a_ug": 112.0,
+    "vit_c_mg": 0.78,
+    "zinc_mg": 0.98
+  },
+  "indb:OSR125": {
+    "calcium_mg": 50.86,
+    "folate_ug": 6.15,
+    "iron_mg": 0.46,
+    "magnesium_mg": 9.73,
+    "vit_a_ug": 3.93,
+    "vit_c_mg": 0.32,
+    "zinc_mg": 0.45
+  },
+  "indb:OSR126": {
+    "calcium_mg": 81.29,
+    "folate_ug": 15.94,
+    "iron_mg": 1.29,
+    "magnesium_mg": 52.9,
+    "vit_a_ug": 157.18,
+    "vit_c_mg": 0.54,
+    "zinc_mg": 0.94
+  },
+  "indb:OSR127": {
+    "calcium_mg": 61.41,
+    "folate_ug": 9.01,
+    "iron_mg": 0.62,
+    "magnesium_mg": 14.16,
+    "vit_a_ug": 6.27,
+    "vit_c_mg": 0.22,
+    "zinc_mg": 0.47
+  },
+  "indb:OSR128": {
+    "calcium_mg": 20.52,
+    "folate_ug": 68.78,
+    "iron_mg": 0.88,
+    "magnesium_mg": 22.97,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.79,
+    "zinc_mg": 1.2
+  },
+  "indb:OSR129": {
+    "calcium_mg": 164.92,
+    "folate_ug": 15.09,
+    "iron_mg": 0.55,
+    "magnesium_mg": 19.08,
+    "vit_a_ug": 1.65,
+    "vit_c_mg": 1.14,
+    "zinc_mg": 0.81
+  },
+  "indb:OSR130": {
+    "calcium_mg": 15.14,
+    "folate_ug": 17.87,
+    "iron_mg": 0.26,
+    "magnesium_mg": 5.92,
+    "vit_a_ug": 2.29,
+    "vit_c_mg": 2.03,
+    "zinc_mg": 0.1
+  },
+  "indb:OSR131": {
+    "calcium_mg": 106.56,
+    "folate_ug": 8.15,
+    "iron_mg": 0.27,
+    "magnesium_mg": 12.65,
+    "vit_a_ug": 64.97,
+    "vit_c_mg": 3.62,
+    "zinc_mg": 0.58
+  },
+  "indb:OSR132": {
+    "calcium_mg": 12.17,
+    "folate_ug": 11.22,
+    "iron_mg": 0.19,
+    "magnesium_mg": 5.38,
+    "vit_a_ug": 4.57,
+    "vit_c_mg": 3.61,
+    "zinc_mg": 0.06
+  },
+  "indb:OSR133": {
+    "calcium_mg": 3.72,
+    "folate_ug": 12.78,
+    "iron_mg": 0.41,
+    "magnesium_mg": 11.22,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 2.63,
+    "zinc_mg": 0.14
+  },
+  "indb:OSR134": {
+    "calcium_mg": 82.76,
+    "folate_ug": 17.44,
+    "iron_mg": 0.3,
+    "magnesium_mg": 6.55,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 1.24,
+    "zinc_mg": 0.47
+  },
+  "indb:OSR137": {
+    "calcium_mg": 102.57,
+    "folate_ug": 25.66,
+    "iron_mg": 3.47,
+    "magnesium_mg": 54.52,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 17.69,
+    "zinc_mg": 0.79
+  },
+  "indb:OSR138": {
+    "calcium_mg": 60.55,
+    "folate_ug": 15.17,
+    "iron_mg": 0.73,
+    "magnesium_mg": 18.08,
+    "vit_a_ug": 121.25,
+    "vit_c_mg": 7.72,
+    "zinc_mg": 0.34
+  },
+  "indb:OSR139": {
+    "calcium_mg": 20.62,
+    "folate_ug": 21.27,
+    "iron_mg": 1.23,
+    "magnesium_mg": 27.39,
+    "vit_a_ug": 30.85,
+    "vit_c_mg": 2.6,
+    "zinc_mg": 0.48
+  },
+  "indb:OSR141": {
+    "calcium_mg": 54.28,
+    "folate_ug": 52.09,
+    "iron_mg": 2.1,
+    "magnesium_mg": 43.25,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 13.89,
+    "zinc_mg": 0.77
+  },
+  "indb:OSR142": {
+    "calcium_mg": 21.99,
+    "folate_ug": 35.41,
+    "iron_mg": 1.92,
+    "magnesium_mg": 29.5,
+    "vit_a_ug": 31.95,
+    "vit_c_mg": 4.58,
+    "zinc_mg": 0.77
+  },
+  "indb:OSR143": {
+    "calcium_mg": 38.22,
+    "folate_ug": 23.86,
+    "iron_mg": 1.3,
+    "magnesium_mg": 23.01,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 3.87,
+    "zinc_mg": 0.39
+  },
+  "indb:OSR144": {
+    "calcium_mg": 23.05,
+    "folate_ug": 26.45,
+    "iron_mg": 1.42,
+    "magnesium_mg": 32.49,
+    "vit_a_ug": 44.44,
+    "vit_c_mg": 2.82,
+    "zinc_mg": 0.66
+  },
+  "indb:OSR145": {
+    "calcium_mg": 14.54,
+    "folate_ug": 13.46,
+    "iron_mg": 0.79,
+    "magnesium_mg": 23.63,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.82,
+    "zinc_mg": 0.45
+  },
+  "indb:OSR146": {
+    "calcium_mg": 68.21,
+    "folate_ug": 53.71,
+    "iron_mg": 2.03,
+    "magnesium_mg": 47.32,
+    "vit_a_ug": 4.92,
+    "vit_c_mg": 4.51,
+    "zinc_mg": 1.25
+  },
+  "indb:OSR151": {
+    "calcium_mg": 19.46,
+    "folate_ug": 29.13,
+    "iron_mg": 2.03,
+    "magnesium_mg": 71.56,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 0.0,
+    "zinc_mg": 1.27
+  },
+  "indb:OSR153": {
+    "calcium_mg": 15.67,
+    "folate_ug": 25.16,
+    "iron_mg": 1.26,
+    "magnesium_mg": 28.77,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 14.98,
+    "zinc_mg": 0.61
+  },
+  "indb:OSR155": {
+    "calcium_mg": 68.65,
+    "folate_ug": 126.32,
+    "iron_mg": 5.97,
+    "magnesium_mg": 123.32,
+    "vit_a_ug": 57.57,
+    "vit_c_mg": 1.76,
+    "zinc_mg": 3.08
+  },
+  "indb:OSR156": {
+    "calcium_mg": 13.93,
+    "folate_ug": 119.6,
+    "iron_mg": 0.96,
+    "magnesium_mg": 18.79,
+    "vit_a_ug": 0.0,
+    "vit_c_mg": 4.16,
+    "zinc_mg": 0.61
+  },
+  "usda:169097": {
+    "b12_ug": 0,
+    "calcium_mg": 40,
+    "folate_ug": 30,
+    "iron_mg": 0.1,
+    "magnesium_mg": 10,
+    "vit_a_ug": 11,
+    "vit_c_mg": 53.2,
+    "vit_d_ug": 0,
+    "zinc_mg": 0.07
+  },
+  "usda:169910": {
+    "b12_ug": 0,
+    "calcium_mg": 11,
+    "folate_ug": 43,
+    "iron_mg": 0.16,
+    "magnesium_mg": 10,
+    "vit_a_ug": 54,
+    "vit_c_mg": 36.4,
+    "vit_d_ug": 0,
+    "zinc_mg": 0.09
+  },
+  "usda:170567": {
+    "b12_ug": 0,
+    "calcium_mg": 269,
+    "folate_ug": 44,
+    "iron_mg": 3.71,
+    "magnesium_mg": 270,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "zinc_mg": 3.12
+  },
+  "usda:171265": {
+    "b12_ug": 0.45,
+    "calcium_mg": 113,
+    "folate_ug": 5,
+    "iron_mg": 0.03,
+    "magnesium_mg": 10,
+    "vit_a_ug": 46,
+    "vit_c_mg": 0,
+    "vit_d_ug": 1.3,
+    "zinc_mg": 0.37
+  },
+  "usda:171267": {
+    "b12_ug": 0.53,
+    "calcium_mg": 120,
+    "folate_ug": 5,
+    "iron_mg": 0.03,
+    "magnesium_mg": 11,
+    "vit_a_ug": 55,
+    "vit_c_mg": 0,
+    "vit_d_ug": 1.2,
+    "zinc_mg": 0.48
+  },
+  "usda:171284": {
+    "b12_ug": 0.37,
+    "calcium_mg": 121,
+    "folate_ug": 7,
+    "iron_mg": 0.05,
+    "magnesium_mg": 12,
+    "vit_a_ug": 27,
+    "vit_c_mg": 0.5,
+    "vit_d_ug": 0.1,
+    "zinc_mg": 0.59
+  },
+  "usda:171477": {
+    "b12_ug": 0.34,
+    "calcium_mg": 15,
+    "folate_ug": 4,
+    "iron_mg": 1.04,
+    "magnesium_mg": 29,
+    "vit_a_ug": 6,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0.1,
+    "zinc_mg": 1.0
+  },
+  "usda:171688": {
+    "b12_ug": 0,
+    "calcium_mg": 6,
+    "folate_ug": 3,
+    "iron_mg": 0.12,
+    "magnesium_mg": 5,
+    "vit_a_ug": 3,
+    "vit_c_mg": 4.6,
+    "vit_d_ug": 0,
+    "zinc_mg": 0.04
+  },
+  "usda:172183": {
+    "b12_ug": 0.09,
+    "calcium_mg": 7,
+    "folate_ug": 4,
+    "iron_mg": 0.08,
+    "magnesium_mg": 11,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "zinc_mg": 0.03
+  },
+  "usda:172475": {
+    "b12_ug": 0,
+    "calcium_mg": 683,
+    "folate_ug": 27,
+    "iron_mg": 2.66,
+    "magnesium_mg": 58,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0.2,
+    "vit_d_ug": 0,
+    "zinc_mg": 1.57
+  },
+  "usda:172688": {
+    "b12_ug": 0,
+    "calcium_mg": 163,
+    "folate_ug": 42,
+    "iron_mg": 2.47,
+    "magnesium_mg": 76,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "zinc_mg": 1.8
+  },
+  "usda:173424": {
+    "b12_ug": 1.11,
+    "calcium_mg": 50,
+    "folate_ug": 44,
+    "iron_mg": 1.19,
+    "magnesium_mg": 10,
+    "vit_a_ug": 149,
+    "vit_c_mg": 0,
+    "vit_d_ug": 2.2,
+    "zinc_mg": 1.05
+  },
+  "usda:173757": {
+    "b12_ug": 0,
+    "calcium_mg": 49,
+    "folate_ug": 172,
+    "iron_mg": 2.89,
+    "magnesium_mg": 48,
+    "vit_a_ug": 1,
+    "vit_c_mg": 1.3,
+    "vit_d_ug": 0,
+    "zinc_mg": 1.53
+  },
+  "usda:173806": {
+    "b12_ug": 0,
+    "calcium_mg": 54,
+    "folate_ug": 97,
+    "iron_mg": 1.52,
+    "magnesium_mg": 176,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "zinc_mg": 3.31
+  },
+  "usda:173904": {
+    "b12_ug": 0,
+    "calcium_mg": 52,
+    "folate_ug": 32,
+    "iron_mg": 4.25,
+    "magnesium_mg": 138,
+    "vit_a_ug": 0,
+    "vit_c_mg": 0,
+    "vit_d_ug": 0,
+    "zinc_mg": 3.64
+  },
+  "usda:173944": {
+    "b12_ug": 0,
+    "calcium_mg": 5,
+    "folate_ug": 20,
+    "iron_mg": 0.26,
+    "magnesium_mg": 27,
+    "vit_a_ug": 3,
+    "vit_c_mg": 8.7,
+    "vit_d_ug": 0,
+    "zinc_mg": 0.15
+  }
+}

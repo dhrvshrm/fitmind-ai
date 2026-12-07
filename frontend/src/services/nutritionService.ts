@@ -1,3 +1,4 @@
+import type { MicrosSummary } from '../types/micros';
 import type { Recipe, RecipeRequest } from '../types/recipe';
 import { apiClient } from '../lib/apiClient';
 import { NUTRITION_ENDPOINTS } from '../constants/api';
@@ -84,6 +85,11 @@ export const nutritionService = {
   },
 
   /** Estimates nutrition for a meal described in words. Saves nothing. */
+  async micros(): Promise<MicrosSummary> {
+    const { data } = await apiClient.get<ApiEnvelope<MicrosSummary>>(NUTRITION_ENDPOINTS.MICROS);
+    return data.data;
+  },
+
   async recipe(request: RecipeRequest): Promise<Recipe> {
     const { data } = await apiClient.post<ApiEnvelope<Recipe>>(NUTRITION_ENDPOINTS.RECIPE, request);
     return data.data;

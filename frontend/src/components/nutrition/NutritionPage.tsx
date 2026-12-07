@@ -5,6 +5,7 @@ import { MyFoods } from "./MyFoods";
 import { CalorieProgressBar } from "./CalorieProgressBar";
 import { MacroPieChart } from "./MacroPieChart";
 import { WaterIntakeTracker } from "./WaterIntakeTracker";
+import { MicrosCard } from './MicrosCard';
 import { MealHistory } from "./MealHistory";
 import { useNutritionToday } from "../../hooks/queries/useNutritionQueries";
 import { queryErrorMessage } from "../../hooks/queries/queryHelpers";
@@ -52,6 +53,7 @@ export function NutritionPage() {
                 <MacroPieChart percentages={summary.macro_percentages} totals={summary.totals} />
                 <WaterIntakeTracker waterMl={summary.water_ml} goalMl={summary.water_goal_ml} />
               </Box>
+              <MicrosCard />
               <MealHistory meals={summary.meals} />
             </>
           )}

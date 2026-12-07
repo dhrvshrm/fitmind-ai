@@ -511,3 +511,13 @@ async def recipe(user_id: str, dish: str, grams: Optional[float] = None,
     user = await User.get_by_id(user_id)
     diet = diet_text(user.food_preferences if user else None)
     return await recipes.recipe_for(user_id, dish.strip(), grams, food_id, diet, oil_tsp)
+
+
+async def micros_summary(user_id: str, log_date: Optional[str] = None) -> Dict[str, Any]:
+    """Vitamins and minerals in a day's logged food, against the user's daily targets."""
+    from app.nutrition import micros
+
+    day = log_date or local_today_iso()
+    meals = await Meal.get_by_date(user_id, day)
+    user = await User.get_by_id(user_id)
+    return {"date": day, **micros.day_summary([m.public_dict() for m in meals], user.gender if user else None)}

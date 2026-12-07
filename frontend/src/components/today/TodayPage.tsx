@@ -1,3 +1,4 @@
+import { WelcomeTour } from './WelcomeTour';
 import { useEffect, useState } from 'react';
 import { Box, Typography } from '@mui/material';
 import {
@@ -121,6 +122,7 @@ export function TodayPage() {
         {formatToday()}
       </Typography>
       <PageHeader title={S.greeting[dayPart()](name)} subtitle={S.subtitle} />
+      <WelcomeTour />
 
       {statusError && (
         <Box sx={styles.section}>

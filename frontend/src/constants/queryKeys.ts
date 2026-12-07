@@ -33,6 +33,7 @@ export const QUERY_KEYS = {
     recipe: (dish: string, grams: number | null) => ['recipe', dish, grams] as const,
     all: ['nutrition'] as const,
     today: ['nutrition', 'today'] as const,
+    micros: ['nutrition', 'micros'] as const,
     recent: ['nutrition', 'recent'] as const,
     savedMeals: ['nutrition', 'saved-meals'] as const,
     userFoods: ['nutrition', 'my-foods'] as const,

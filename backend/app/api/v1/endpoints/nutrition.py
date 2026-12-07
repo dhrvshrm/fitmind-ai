@@ -235,6 +235,13 @@ async def get_today_nutrition(current_user: User = Depends(get_current_user)) ->
     }
 
 
+@router.get("/micros", response_model=SuccessResponse)
+async def get_micros(current_user: User = Depends(get_current_user)) -> dict:
+    """Today's vitamins and minerals from logged food, against daily targets (ICMR-NIN 2020)."""
+    data = await nutrition_service.micros_summary(current_user.id)
+    return {"success": True, "message": "Vitamins and minerals", "data": data}
+
+
 @router.get("/history", response_model=SuccessResponse)
 async def get_nutrition_history(
     days: int = Query(30, ge=1, le=365),
