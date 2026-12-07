@@ -129,7 +129,7 @@ export function ProgressPostcard() {
   return (
     <Box sx={styles.postcard}>
       <Box sx={styles.postStamp} aria-hidden>
-        <Box component="img" src="/favicon.svg" alt="" sx={styles.postStampImg} />
+        <Box component="img" src="/favicon.png" alt="" sx={styles.postStampImg} />
       </Box>
       <Typography sx={styles.postTitle}>{n.postcardTitle}</Typography>
       <Box component="svg" viewBox="0 0 200 50" sx={styles.spark} aria-hidden>
