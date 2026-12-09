@@ -60,6 +60,10 @@ export function noteText(note: PlanNote, fastingMode?: string | null): string {
       const season = text(v.season) as keyof typeof SEASON_STRINGS.tips;
       return SEASON_STRINGS.tips[season] ?? "";
     }
+    case "run_long":
+      return SPORT_STRINGS.mealNotes.run_long(Number(v.kcal) || 0);
+    case "run_quality":
+      return SPORT_STRINGS.mealNotes.run_quality(Number(v.kcal) || 0);
     case "match_day":
       return SPORT_STRINGS.mealNotes.match_day;
     case "pre_match":

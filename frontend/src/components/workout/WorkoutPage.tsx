@@ -9,6 +9,7 @@ import { QuickSessionCard } from './QuickSessionCard';
 import { TrainingCoachCard } from './TrainingCoachCard';
 import { FoundationCard } from './FoundationCard';
 import { SportCard } from './SportCard';
+import { RunPlanCard } from './RunPlanCard';
 import { SPORT_STRINGS } from '../../constants/sportStrings';
 import { StepsCard } from '../activity/StepsCard';
 import { ExerciseLibrary } from '../exercises/ExerciseLibrary';
@@ -151,6 +152,19 @@ export function WorkoutPage() {
             {SPORT_STRINGS.changed}
           </Alert>
         )}
+        {plan.data?.run_week_changed && (
+          <Alert
+            severity="info"
+            action={
+              <Button color="inherit" size="small" onClick={handleGenerate} disabled={isGenerating}>
+                {S.generate}
+              </Button>
+            }
+          >
+            {SPORT_STRINGS.run.weekChanged}
+          </Alert>
+        )}
+        {plan.data?.meta?.run && <RunPlanCard run={plan.data.meta.run} />}
         {plan.data?.meta?.foundation && <FoundationCard info={plan.data.meta.foundation} />}
         {plan.data && <WeeklyPlanView week={plan.data.week} meta={plan.data.meta} />}
 

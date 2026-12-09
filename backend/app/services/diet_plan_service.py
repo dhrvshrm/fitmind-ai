@@ -19,7 +19,7 @@ from app.nutrition.food_db import Food
 from app.services import nutrition_service, user_service
 from app.nutrition import fasting, grocery  # Phase 8: fasting modes and grocery list
 from app.nutrition import seasons
-from app.workouts import sports
+from app.workouts import running, sports
 from app.services import fasting_service
 from app.services import workout_service
 from app.services import analytics_service
@@ -71,6 +71,13 @@ async def _context(user_id: str) -> _Context:
     targets = await user_service.get_targets(user)
     if not targets:
         raise DietPlanError("Add your age, sex, height and weight in your profile to get a meal plan")
+    # A long or hard run today: part of its energy is added, all of it as carbs.
+    run_goal = (sports.setup_of(getattr(user, "sport", None)) or {}).get("run_goal")
+    run_day = running.day_kind(run_goal, local_today())
+    run_kcal = running.extra_kcal(run_goal, local_today(), user.weight_kg)
+    if run_kcal:
+        targets = {**targets, "calories": targets["calories"] + run_kcal,
+                   "carbs": targets.get("carbs", 0) + round(run_kcal / 4)}
     rules = DietRules.from_preferences(user.food_preferences)
     # An active fasting or festival mode adds its food rules, like an allergy would.
     fasting_mode = await fasting_service.active_mode(user_id)
@@ -91,6 +98,8 @@ async def _context(user_id: str) -> _Context:
     ctx.simple = simple
     ctx.ramp = protein_ramp(user)
     # A match today or tomorrow shapes where the carbs go.
+    ctx.run_day = run_day
+    ctx.run_kcal = run_kcal
     ctx.match = sports.match_status(sports.setup_of(getattr(user, "sport", None)), local_today().weekday())
     # Mess mode: shelf foods can be planned and swapped in even when they aren't
     # everyday plan foods (a whey shake).
@@ -155,6 +164,9 @@ def _notes(meals: List[dict], plan_targets: Dict[str, int], ctx: _Context,
         notes.append({"code": "medical_advice", "values": {}})
     notes += [n for n in getattr(ctx, "health_notes", []) if n["code"] not in {x["code"] for x in notes}]
     notes += [n for n in _mode_notes(getattr(ctx, "fasting_mode", None)) if n["code"] not in {x["code"] for x in notes}]
+    run_day = getattr(ctx, "run_day", None)
+    if run_day in running.RUN_DAY_PROMPTS:
+        notes.append({"code": f"run_{run_day}", "values": {"kcal": getattr(ctx, "run_kcal", 0)}})
     match = getattr(ctx, "match", None)
     if match:
         notes.append({"code": "match_day" if match == "match" else "pre_match", "values": {}})
@@ -290,6 +302,9 @@ def _season_lines(ctx: "_Context") -> List[str]:
     lines = season.prompt_lines() if season else []
     if getattr(ctx, "simple", False):
         lines.append(meal_planner.BEGINNER_PROMPT)
+    run_day = getattr(ctx, "run_day", None)
+    if run_day in running.RUN_DAY_PROMPTS:
+        lines.append(running.RUN_DAY_PROMPTS[run_day])
     match = getattr(ctx, "match", None)
     if match == "match":
         lines.append(sports.MATCH_DAY_PROMPT)

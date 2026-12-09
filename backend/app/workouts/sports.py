@@ -124,7 +124,15 @@ def setup_of(raw: Optional[dict]) -> Optional[dict]:
     phase = raw.get("phase") if raw.get("phase") in PHASES else "off_season"
     match_day = raw.get("match_day")
     match_day = match_day if isinstance(match_day, int) and 0 <= match_day <= 6 else None
-    return {"sport": sport, "phase": phase, "match_day": match_day}
+    setup = {"sport": sport, "phase": phase, "match_day": match_day}
+    if sport == "running":
+        from app.workouts import running
+
+        goal = running.goal_of(raw.get("run_goal"))
+        if goal:
+            # A time goal: the week is built around runs (see app/workouts/running.py).
+            setup["run_goal"] = goal
+    return setup
 
 
 def strength_days(setup: dict, chosen: int) -> int:

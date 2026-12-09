@@ -1,7 +1,7 @@
 /** Workout types, aligned with the backend workout schemas. */
 
 import type { MuscleGroup } from './exercise';
-import type { SportSetup } from './sport';
+import type { RunSummary, SportSetup } from './sport';
 
 /**
  * A single exercise within a day. `reps`/`rest` are display strings
@@ -110,6 +110,8 @@ export type WorkoutDay = {
   walk_minutes?: number;
   /** The match itself (a sport week). */
   match?: boolean;
+  /** A run from a running goal: easy, quality, long or a time trial. */
+  run?: { kind: 'easy' | 'quality' | 'long' | 'time_trial'; minutes: number };
 };
 
 export type PlanNoteCode =
@@ -146,6 +148,8 @@ export type PlanMeta = {
   foundation?: FoundationInfo | null;
   /** The sport the plan was built for. */
   sport?: SportSetup | null;
+  /** A running goal: fitness, paces, timeline and this week's number. */
+  run?: RunSummary | null;
   notes: PlanNoteCode[];
   variant: number;
   protected_joints: string[];
@@ -160,6 +164,8 @@ export type WeeklyPlan = {
   scan_changed?: boolean;
   /** The sport, season phase or match day changed since the plan was made. */
   sport_changed?: boolean;
+  /** A running plan moved on to a new week: its runs are ready. */
+  run_week_changed?: boolean;
 };
 
 /** normal, light (fewer sets after poor recovery) or rest (mobility instead). */

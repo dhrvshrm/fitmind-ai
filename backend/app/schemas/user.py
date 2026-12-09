@@ -1,4 +1,5 @@
-from typing import List, Literal, Optional
+from datetime import date
+from typing import List, Literal, Optional, Union
 
 from pydantic import BaseModel, EmailStr, Field, field_validator, model_validator
 
@@ -124,12 +125,30 @@ SportKey = Literal["none", "football", "cricket", "running", "badminton", "baske
 SportPhase = Literal["off_season", "pre_season", "in_season"]
 
 
+class RunGoal(BaseModel):
+    """A running time goal: today's time and the target over one distance (seconds)."""
+
+    distance_km: Literal[5.0, 10.0, 21.1, 42.2]
+    current_seconds: int = Field(..., ge=600, le=8 * 3600)
+    target_seconds: int = Field(..., ge=600, le=8 * 3600)
+    runs_per_week: Literal[3, 4, 5] = 4
+    long_run_day: Literal[5, 6] = 6
+    race_date: Optional[date] = None
+
+    @field_validator("race_date")
+    @classmethod
+    def _race_ahead(cls, value: Optional[date]) -> Optional[date]:
+        return value if value is None or value >= date.today() else None
+
+
 class SportSetup(BaseModel):
     """The sport someone trains for; "none" switches it off. match_day: 0 = Monday ... 6 = Sunday, -1 = none."""
 
     sport: Optional[SportKey] = None
     phase: Optional[SportPhase] = None
     match_day: Optional[int] = Field(None, ge=-1, le=6)
+    # Running only: a time goal that builds the week around runs; "none" removes it.
+    run_goal: Optional[Union[RunGoal, Literal["none"]]] = None
 
 
 class Lifestyle(BaseModel):

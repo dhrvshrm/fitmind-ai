@@ -169,7 +169,7 @@ export function WeeklyPlanView({ week, meta }: WeeklyPlanViewProps) {
                   <Box sx={styles.dialogList}>
                   {selected.exercises.map((exercise, index) => (
                     <Reveal key={`${exercise.name}-${index}`} index={index}>
-                      {exercise.pattern === "conditioning" ? (
+                      {exercise.pattern === "conditioning" || exercise.pattern === "run" ? (
                         <DrillCard drill={exercise} />
                       ) : (
                       <ExerciseCard

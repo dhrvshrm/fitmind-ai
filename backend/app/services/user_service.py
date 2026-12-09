@@ -7,6 +7,7 @@ from app.models.user import PERSONALISATION_FIELDS, PROFILE_FIELDS, User
 from app.models.weight import log_weight
 from app.nutrition.targets import TargetInputs, Targets, calculate_targets, canonical_goal
 from app.utils.helpers import calculate_bmi
+from app.utils.time import local_today_iso
 from app.activity.steps import effective_level as effective_activity_level
 
 logger = logging.getLogger(__name__)
@@ -90,6 +91,23 @@ async def _save_with_targets(user: User, updates: Dict[str, Any], action: str) -
     return user
 
 
+# Changing these starts the running plan over at week 1; a new current time (after a
+# time trial) keeps the weeks counting.
+RUN_GOAL_RESTART = ("distance_km", "target_seconds", "runs_per_week")
+
+
+def _run_goal_update(saved: Optional[Dict[str, Any]], incoming: Any) -> Optional[Dict[str, Any]]:
+    """The running goal to store: dates as text, and the day the plan started."""
+    if incoming == "none" or not isinstance(incoming, dict):
+        return None
+    goal = dict(incoming)
+    if goal.get("race_date") is not None:
+        goal["race_date"] = goal["race_date"].isoformat() if hasattr(goal["race_date"], "isoformat") else goal["race_date"]
+    same_plan = saved and all(saved.get(k) == goal.get(k) for k in RUN_GOAL_RESTART)
+    goal["started_on"] = saved.get("started_on") if same_plan and saved.get("started_on") else local_today_iso()
+    return goal
+
+
 def _merge_sections(user: User, data: Dict[str, Any]) -> Dict[str, Any]:
     """Merge provided section answers into the stored ones (unanswered stays unanswered)."""
     updates: Dict[str, Any] = {}
@@ -98,6 +116,9 @@ def _merge_sections(user: User, data: Dict[str, Any]) -> Dict[str, Any]:
         if incoming is None:
             continue
         current = dict(getattr(user, section) or {})
+        if section == "sport" and "run_goal" in incoming:
+            incoming = {**incoming, "run_goal": _run_goal_update(current.get("run_goal"), incoming["run_goal"])}
+            current.pop("run_goal", None)
         current.update({k: v for k, v in incoming.items() if v is not None})
         updates[section] = current
     for field in GOAL_DETAIL_FIELDS:
