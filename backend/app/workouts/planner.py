@@ -7,9 +7,10 @@ can do (equipment, injuries, level), rotated across the week for variety.
 Sets, reps and rest come from ``programming``.
 """
 from collections import Counter
+from datetime import date
 from typing import Dict, List, Optional, Sequence
 
-from app.workouts import catalog, foundation, programming, sports, technique
+from app.workouts import catalog, foundation, programming, running, sports, technique
 from app.workouts.catalog import Exercise
 
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
@@ -329,6 +330,7 @@ def build_week(
     foundation_week: Optional[int] = None,
     doctor_check: bool = False,
     sport: Optional[dict] = None,
+    today: Optional[date] = None,
 ) -> dict:
     """The weekly plan: days with exercises, plus how it was built.
 
@@ -373,13 +375,25 @@ def build_week(
     setup = sports.setup_of(sport)
     special: Dict[int, str] = {}
     sport_days: set = set()
-    if setup:
+    run_goal = setup.get("run_goal") if setup else None
+    run_days: Dict[int, dict] = {}
+    if run_goal:
+        # A running time goal: the runs set the week and strength fits around them.
+        today = today or date.today()
+        run_days = running.week_runs(run_goal, today)
+        strength = running.strength_days(run_goal)
+        schedule = dict(zip(strength, [s for _, s in SPLITS[len(strength)]]))
+        walk_days, special, sport_days = set(), {}, set()
+    elif setup:
         schedule, walk_days, special, sport_days = _sport_week(setup, days, level)
 
     week = []
     mobility_day_used = False
     for index, day in enumerate(DAYS):
         session = schedule.get(index)
+        if session is None and index in run_days:
+            week.append(_run_day(day, run_days[index]))
+            continue
         if session is None and index in special:
             week.append(_match_week_day(day, special[index], goal, level, joints, variant))
             continue
@@ -460,6 +474,11 @@ def build_week(
             # In season, strength stays short so legs are fresh for practice and matches.
             entries = [{**e, "sets": max(sports.MIN_SETS, e["sets"] - sports.IN_SEASON_SET_CUT)} for e in entries]
         day_plan = {"day": day, "workout_type": "strength", "focus": SESSION_LABELS[session], "exercises": entries}
+        if index in run_days:
+            # Five runs a week: strength comes after the easy run on the same day.
+            run = run_days[index]
+            day_plan = {**day_plan, "focus": f"{run['focus']} + {SESSION_LABELS[session]}",
+                        "exercises": run["exercises"] + entries, "run": {"kind": run["kind"], "minutes": run["minutes"]}}
         if focus.get("conditioning"):
             day_plan["finisher"] = {"minutes": FINISHER_MINUTES, "gym": "full_gym" in owned}
         week.append(day_plan)
@@ -495,8 +514,15 @@ def build_week(
             } if focus.get("scan_id") else None,
             # The sport the plan was built for (a change flags the plan).
             "sport": setup,
+            # A running goal: fitness, paces, timeline and which week of the plan this is.
+            "run": running.summary(run_goal, today) if run_goal else None,
         },
     }
+
+
+def _run_day(day: str, run: dict) -> dict:
+    return {"day": day, "workout_type": "cardio", "focus": run["focus"], "sport": "running",
+            "run": {"kind": run["kind"], "minutes": run["minutes"]}, "exercises": run["exercises"]}
 
 
 def _sport_week(setup: dict, days: int, level: str) -> tuple:

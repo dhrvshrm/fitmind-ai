@@ -41,6 +41,8 @@ export type FastingNoteCode =
   | "season_tip"
   | "protein_ramp"
   | "match_day"
+  | "run_long"
+  | "run_quality"
   | "pre_match";
 
 export type PlanNote =

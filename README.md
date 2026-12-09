@@ -64,6 +64,14 @@ Beginners start on machines, cables and simple dumbbell moves that are easy to l
 
 Play a sport? Pick football, cricket, running, badminton, basketball, kabaddi, tennis or swimming, your season and your match day. Gym days add what the sport needs, the other days carry sprints, agility and injury-prevention drills, in season the gym stays short, there is no gym the day before a match and a recovery day after, and match-day meals put the carbs where you need them.
 
+**Running for a time.** Runs 5 km in 30:00 and wants 22:00? Enter your time now and the time you want, for 5 km, 10 km, a half or a full marathon, with 3 to 5 runs a week and an optional race date.
+
+- **Paces:** worked out from your current fitness (Jack Daniels' VDOT): easy, tempo, interval and fast repeats. Training is at today's paces, not goal pace, because running goal pace too early is how runners get hurt.
+- **An honest timeline:** how many weeks the gap usually takes, a milestone time every couple of months, and a realistic time for race day when the race is sooner than that.
+- **The week:** about 80% easy running, one or two harder sessions (intervals or a tempo run, fartlek for newer runners), a long run on Saturday or Sunday, and two full-body strength days that include calf and hip work, never the day before the long run.
+- **Four-week blocks:** three weeks build the running a little at a time, and the fourth is lighter and ends with a time trial. Enter the new time and the paces move up.
+- **Food:** long and hard run days get extra calories as carbs, with a light snack before and carbs and protein after.
+
 Someone heavier, older or inactive starts with a six-week foundation phase: walking is the main workout with a daily step target that starts low and grows each week, three short gentle strength sessions (wall push-ups, sit-to-stands from a chair, glute bridges) on non-consecutive days, and moves that get harder only when the easy version feels easy. Steps show on the workout page for everyone, because walking is part of training.
 
 Food starts simple for beginners too: everyday home food, and a protein target that builds up over the first month (80%, then 90%, then the full amount) with calories unchanged.

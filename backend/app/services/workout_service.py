@@ -75,6 +75,7 @@ async def generate_workout_plan(
         foundation_week=foundation_week,
         # Training for a sport: its strength needs, drills, season phase and match day.
         sport=getattr(user, "sport", None),
+        today=local_today(),
         doctor_check=bool(foundation_week) and foundation.needs_doctor_check(user.age, user.weight_kg, user.height_cm),
     )
     plan = WorkoutPlan(
@@ -111,6 +112,17 @@ def sport_changed(plan: WorkoutPlan, user: User) -> bool:
     """True when the sport setup moved on since the plan was made (a new sport, phase or match day)."""
     made_for = (plan.meta or {}).get("sport")
     return sports.setup_of(getattr(user, "sport", None)) != made_for
+
+
+def run_week_changed(plan: WorkoutPlan, user: User) -> bool:
+    """True when a running plan's week has moved on: next week's runs are ready."""
+    from app.workouts import running
+
+    setup = sports.setup_of(getattr(user, "sport", None))
+    made = (plan.meta or {}).get("run")
+    if not setup or not setup.get("run_goal") or not made:
+        return False
+    return running.week_number(setup["run_goal"], local_today()) != made.get("week")
 
 
 async def scan_changed(plan: WorkoutPlan, user: User) -> bool:

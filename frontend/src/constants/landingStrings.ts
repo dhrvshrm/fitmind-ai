@@ -270,6 +270,10 @@ export const LANDING_STRINGS = {
         a: 'Yes. Pick your sport, season and match day. Gym sessions add what your sport needs, other days carry conditioning and injury-prevention drills, there is no heavy training before a match, and match-day meals time your carbs.',
       },
       {
+        q: 'I run 5 km in 30 minutes. Can it get me to 22?',
+        a: 'Tell it your time now and the time you want, for 5 km, 10 km, a half or a full marathon. You get your training paces, an honest timeline with milestones, easy runs, intervals or tempo, a long run and two strength days, extra carbs on hard days, and a time trial every fourth week that moves the plan up.',
+      },
+      {
         q: 'What equipment do I need?',
         a: 'None. Workouts are built from what you have, from no equipment at all to a full gym, and any exercise can be swapped.',
       },
